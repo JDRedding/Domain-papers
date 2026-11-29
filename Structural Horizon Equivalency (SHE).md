@@ -1,4 +1,5 @@
-# Local Horizons, Realizations, and Admissible Relational Structures
+# Structural Horizon Equivalency (SHE)
+Local Horizons, Realizations, and Admissible Relational Structures
 
 ## Abstract
 
