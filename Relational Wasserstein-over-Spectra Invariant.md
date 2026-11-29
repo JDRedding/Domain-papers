@@ -685,6 +685,103 @@ RDG-compatible reading:
 
     relational geometry discrepancy
 
+## Appendix: Connes Spectral Distance
+
+### Purpose
+
+Connes spectral distance is a metric defined within noncommutative geometry. It reconstructs geometric distance from spectral data encoded in a spectral triple rather than assuming geometry as a primitive notion.
+
+---
+
+### Spectral Triple
+
+The standard spectral triple consists of:
+
+    (A,H,D)
+
+where:
+
+    A = algebra
+
+    H = Hilbert space
+
+    D = Dirac operator
+
+These objects encode geometric information spectrally. 
+
+---
+
+### Connes Distance
+
+For states
+
+    phi
+
+and
+
+    psi
+
+the spectral distance is defined through bounded observables whose commutators with D satisfy an appropriate norm constraint.  The distance is determined by the maximal observable distinction between phi and psi under those constraints.
+
+---
+
+### Relation To Geometry
+
+For ordinary Riemannian manifolds, Connes distance reproduces the usual geodesic distance from spectral data alone. This establishes a correspondence:
+
+    spectral data
+        ->
+    metric geometry
+
+rather than
+
+    metric geometry
+        ->
+    spectral data
+
+---
+
+### Relation To Optimal Transport
+
+Connes spectral distance is closely related to the Kantorovich dual formulation of the Wasserstein-1 distance and has been studied as a generalization of Wasserstein geometry into noncommutative settings.
+
+---
+
+### Relation To RDG
+
+The current RDG specification defines
+
+    W_sigma(G,H)
+      = W1(mu_G,mu_H)
+
+using spectral measures derived from L39. Connes spectral distance does not replace W_sigma. Instead, it provides an example of a framework in which geometry may be recovered from spectral information. 
+
+Conceptually:
+
+    geometry
+        -> spectrum
+
+corresponds to the spectral compilation side of RDG,
+
+while
+
+    spectrum
+        -> geometry
+
+corresponds to a recovery process.
+
+---
+
+### Conceptual Interpretation
+
+Classical reading:
+
+    spectral reconstruction of geometry
+
+RDG-compatible reading:
+
+    spectral-to-geometric recovery
+
 ## Appendix: Undefined Symbols and Primitive Objects
 
 ### Purpose
