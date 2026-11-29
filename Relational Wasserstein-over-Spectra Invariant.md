@@ -9,6 +9,10 @@ $W_\sigma$ is the universal residual functional of SID closure geometry.
 
 All three arise as specializations of spectral transport residuals under SID closure, PED flux mediation, admissibility filtering ($Q$), projection ($\Pi$), and recovery ($\Gamma$).
 
+## Introduction
+
+The Relational Wasserstein-over-Spectra Invariant (`W_sigma`) is a transport-theoretic measure of discrepancy between relational structures based on the Wasserstein distance between their spectral measures. Mathematically, the construction rests on established results from optimal transport, spectral geometry, graph Laplacians, and probability measures over spectra. Given a relational geometry `G = (Obj, Rel)`, a relational Laplacian `L39(G)` induces a spectrum and corresponding spectral measure `mu_G`; the invariant `W_sigma(G,H) = W1(mu_G, mu_H)` then quantifies the minimal transport cost required to transform one spectral distribution into another. In the classical mathematical reading, `W_sigma` is simply a spectral discrepancy metric between relational structures. Within Relational Dynamic Geometry (RDG), the same quantity is interpreted as a closure residual: the remaining discrepancy after admissibility filtering (`Q`), projection (`Pi`), and recovery (`Gamma`). This interpretation allows a single formal object to appear across multiple regimes: as a contextual residual in Relational Quantum Dynamics (RQD), as a perspectival residual in Relational Quantum Mechanics (RQM), and as a cosmological residual in Relational Invariant Theory (RIT). The mathematical definition of `W_sigma` is independent of these interpretations; the RDG framework supplies the semantic layer that treats spectral transport cost as a measure of unresolved relational closure across scales.
+
 ## Purpose
 
 This document defines the Relational Wasserstein-over-Spectra Invariant ($W_\sigma$) within the Relational Dynamic Geometry (RDG) framework. The invariant serves as a universal residual functional over SID closure geometry and provides a common mathematical substrate for:
