@@ -40,6 +40,7 @@ $$
 This is **not** a claim of ontological identity. Rather, it is a claim of directional equivalence. The two expressions preserve the same admissible relational invariants within a given horizon while supporting opposite directions of traversal.
 
 ## Directional Interpretation
+Under finite relational constraints, every realization is partial, every recovery is horizon-limited, and the meso layer provides the reversible coupling that makes the correspondence well-defined.
 
 ### Constructive Traversal
 
@@ -245,6 +246,64 @@ The preserved relations under the projection-recovery pair remain primary.
 
 The goal is not reconstruction of the original language but recovery of the underlying admissible relational architecture.
 
+## Appendix: Constructive and Reductive Traversals
+
+The correspondence
+
+$$
+X_i(\pi_i,\Gamma_i)
+\;\leftrightarrow\;
+\Xi(\pi_i,\Gamma_i)
+$$
+
+admits two complementary readings. Neither direction is privileged; each represents a traversal of the same admissible relational content.
+
+| Constructive Traversal | Reductive Traversal |
+|-----------------------|---------------------|
+| $$\Xi(\pi_i,\Gamma_i) \rightarrow X_i(\pi_i,\Gamma_i)$$ | $$X_i(\pi_i,\Gamma_i) \rightarrow \Xi(\pi_i,\Gamma_i)$$ |
+| Generator → Instance | Instance → Generator |
+| One → Many | Many → One |
+| Structure → Realization | Realization → Structure |
+| Micro → Meso → Macro | Macro → Meso → Micro |
+| Outward traversal | Inward traversal |
+| Construction | Recovery |
+| Synthesis | Analysis |
+
+In the constructive reading, admissible relational structure generates local realizations. In the reductive reading, local realizations are analyzed to recover the admissible relational structure from which they arise.
+
+The correspondence itself remains fixed. What changes is the direction of traversal.
+
+```text
+Constructive
+
+Ξ
+↓
+Micro
+↓
+Meso
+↓
+Macro
+↓
+X_i
 
 
-Under finite relational constraints, every realization is partial, every recovery is horizon-limited, and the meso layer provides the reversible coupling that makes the correspondence well-defined.
+Reductive
+
+X_i
+↓
+Macro
+↓
+Meso
+↓
+Micro
+↓
+Ξ
+```
+
+The meso layer licenses both directions:
+
+```text
+Micro ↔ Meso ↔ Macro
+```
+
+The meso domain is therefore not merely an intermediate scale. It is the coupling layer through which relational invariants are preserved across construction and recovery. Because the meso layer tracks the invariants preserved under the projection-recovery pair $(\pi_i,\Gamma_i)$, the correspondence remains reversible even though every realization remains partial and every recovery remains horizon-limited.
