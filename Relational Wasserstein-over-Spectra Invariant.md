@@ -596,20 +596,6 @@ $$
 G \to \mathrm{SID} \to L_{39} \to \mathrm{spec} \to \mu \to W_\sigma \to \Gamma \to G'
 $$
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ## Appendix: Undefined Symbols and Primitive Objects
 
 ### Purpose
@@ -1067,3 +1053,329 @@ as primitive operators.
 
 Future derivations may reduce these to deeper structures, but within the current RDG specification they serve as foundational
 objects.
+
+## Appendix C - Notation Glossary
+
+### Relational Objects
+
+G
+
+    Relational geometry.
+
+Obj
+
+    Relational loci.
+
+Rel
+
+    Relational links.
+
+---
+
+### SID Geometry
+
+SID(G)
+
+    SID decomposition of G.
+
+S
+
+    Structure layer.
+
+I
+
+    Interaction layer.
+
+D
+
+    Dynamics layer.
+
+Omega(G)
+
+    Triadic closure condition.
+
+---
+
+### PED Geometry
+
+PED
+
+    Flux-side triad.
+
+P
+
+    Power component.
+
+Eval
+
+    Evaluation component.
+
+Dslice
+
+    Local dynamics component.
+
+---
+
+### Admissibility
+
+Q
+
+    Admissibility horizon.
+
+Qslice
+
+    Local admissibility section.
+
+Xi
+
+    Admissibility-transform operator.
+
+---
+
+### Projection and Closure
+
+Pi
+
+    Projection operator.
+
+Gamma
+
+    Closure operator.
+
+Gamma_dyn
+
+    Dynamic closure operator.
+
+---
+
+### Spectral Objects
+
+L39
+
+    Relational Laplacian.
+
+spec(L39)
+
+    Spectrum of the relational Laplacian.
+
+lambda_i
+
+    Spectral eigenvalue.
+
+mu_G
+
+    Spectral measure of G.
+
+delta(lambda_i)
+
+    Dirac mass located at lambda_i.
+
+---
+
+### Wasserstein Objects
+
+W1
+
+    First Wasserstein distance.
+
+Wsigma
+
+    Wasserstein-over-spectra invariant.
+
+Pi(mu,nu)
+
+    Set of admissible transport plans.
+
+F^-1
+
+    Quantile function (inverse CDF).
+
+---
+
+### Contextual Objects (RQD)
+
+C
+
+    Measurement context.
+
+G_C
+
+    Local contextual geometry.
+
+mu_C
+
+    Contextual spectral measure.
+
+mu_glob
+
+    Candidate global spectral measure.
+
+---
+
+### Relative-State Objects (RQM)
+
+F
+
+    Observer locus.
+
+W
+
+    Second observer locus.
+
+S|F
+
+    System S relative to observer F.
+
+mu(S|F)
+
+    Relative spectral measure.
+
+---
+
+### Cosmological Objects (RIT)
+
+G_gal
+
+    Galactic closure geometry.
+
+G_bg
+
+    Background closure geometry.
+
+mu_gal
+
+    Galactic spectral measure.
+
+mu_bg
+
+    Background spectral measure.
+
+---
+
+### Relational Geometry Objects
+
+d_rel
+
+    Relational distance.
+
+L(r_rel)
+
+    Relational shell.
+
+A_rel(r_rel)
+
+    Relational area.
+
+r_rel
+
+    Relational radius.
+
+---
+
+### Flux Objects
+
+Phi
+
+    Flux.
+
+I_eff
+
+    Effective flux intensity.
+
+alpha
+
+    Spectral coupling coefficient.
+
+---
+
+### Residual Objects
+
+Res_D
+
+    Dynamical residual.
+
+eta
+
+    Residual viscosity.
+
+eta_0
+
+    Baseline viscosity.
+
+Res_c
+
+    Critical residual scale.
+
+phi_c
+
+    Critical closure angle.
+
+---
+
+### Structural Maps
+
+phi_SI
+
+    Structure -> Interaction map.
+
+phi_ID
+
+    Interaction -> Dynamics map.
+
+sigma
+
+    Structure compilation map.
+
+rho
+
+    Relational aggregation map.
+
+omega
+
+    Dynamic recompilation map.
+
+kappa
+
+    Closure feedback map.
+
+---
+
+### Interpretation Shortcuts
+
+Wsigma = 0
+
+    Closure equivalence.
+
+    Stable relational identity.
+
+    Spectral agreement.
+
+Wsigma > 0
+
+    Residual discrepancy.
+
+    Unresolved closure.
+
+    Remaining transport cost.
+
+RQD
+
+    Contextual residual interpretation.
+
+RQM
+
+    Perspectival residual interpretation.
+
+RIT
+
+    Cosmological residual interpretation.
+
+Xi admits.
+
+Pi projects.
+
+Gamma closes.
+
+Q filters.
+
+Wsigma measures what remains.
