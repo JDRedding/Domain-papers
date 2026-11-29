@@ -600,6 +600,91 @@ $$
 G \to \mathrm{SID} \to L_{39} \to \mathrm{spec} \to \mu \to W_\sigma \to \Gamma \to G'
 $$
 
+## Appendix: Gromov-Wasserstein Distance
+
+### Purpose
+
+The Gromov-Wasserstein distance generalizes Wasserstein transport to metric-measure spaces that do not share a common ambient space. Unlike the Wasserstein-over-spectra invariant W_sigma, which compares spectral measures after spectral compilation, the Gromov-Wasserstein construction compares relational geometry directly through its internal distance structure. 
+
+---
+
+### Definition
+
+Given two metric-measure spaces
+
+    (X,d_X,mu)
+
+and
+
+    (Y,d_Y,nu)
+
+the Gromov-Wasserstein distance searches for a coupling that minimizes the distortion between internal pairwise distances of X and Y rather than transporting points in a shared space. 
+
+Schematically:
+
+    d_X(x,x')
+
+is compared with
+
+    d_Y(y,y')
+
+through an admissible coupling.
+
+---
+
+### Relation To Wasserstein Distance
+
+Ordinary Wasserstein distance requires:
+
+    mu and nu
+
+to be defined on a common metric space.
+
+Gromov-Wasserstein removes this requirement.
+
+It compares:
+
+    metric structure
+
+rather than
+
+    point locations. 
+
+---
+
+### Relation To RDG
+
+In RDG terminology, Gromov-Wasserstein is not part of the primitive specification. However, it may be interpreted as operating upstream of spectral compilation.
+
+Conceptually:
+
+    G
+      -> relational geometry
+      -> internal distance structure
+      -> Gromov-Wasserstein comparison
+
+whereas
+
+    G
+      -> L39
+      -> spec
+      -> mu_G
+      -> W_sigma
+
+operates after spectral compilation.
+
+---
+
+### Conceptual Interpretation
+
+Classical reading:
+
+    geometric discrepancy
+
+RDG-compatible reading:
+
+    relational geometry discrepancy
+
 ## Appendix: Undefined Symbols and Primitive Objects
 
 ### Purpose
