@@ -513,6 +513,43 @@ $$
 - $Q$ : filters admissibility
 - $W_\sigma$ : measures residual
 
+## Future Work
+
+The Relational Wasserstein-over-Spectra Invariant $W_\sigma$ is defined and situated relative to established spectral distances, yet several components remain primitive or interpretive. The following directions aim to convert the present specification into a fully derived, computationally realized, and empirically tested residual calculus within Relational Dynamic Geometry.
+
+### Explicit Construction of Primitive Operators
+
+- Provide an algorithmic definition of the relational Laplacian $L_{39}(G)$ directly from the SID triad $S\subseteq I\subseteq D$, including the precise encoding of closure depth, pathway admissibility, and flux mediation.
+- Formalize the extraction maps that produce the subgraphs $S(G)$, $I(G)$, and $D(G)$ from a raw relational substrate $G=(\mathrm{Obj},\mathrm{Rel})$, together with proofs that the triadic closure condition $\Omega(G)$ is decidable and stable under the operators $\Xi$, $\Pi$, and $\Gamma$.
+- Derive the residual viscosity law and the critical angle $\phi_c$ from underlying closure dynamics rather than introducing them as free parameters.
+
+### Computational Realization and Complexity
+
+- Implement efficient pipelines that compute the empirical spectral measure $\mu_G$ and the exact one-dimensional quantile formula for $W_1(\mu_G,\mu_H)$ on large sparse graphs.
+- Establish complexity bounds and approximation guarantees when the spectrum is truncated or when stochastic Lanczos methods are used for high-dimensional relational geometries.
+- Develop a reference library (e.g., in NetworkX / SciPy or a dedicated RDG kernel) that exposes $W_\sigma$, the master chain $G\to\mathrm{SID}\to L_{39}\to\mu\to W_\sigma\to\Gamma$, and the three residual specializations as first-class objects.
+
+### Theoretical Strengthening
+
+- Prove metric and invariance properties of $W_\sigma$ under SID-preserving transformations, coarse-graining $\Gamma$, and admissibility filtering $Q$.
+- Relate non-zero residuals to cohomological obstructions (contextual twists in RQD, perspectival discrepancies in RQM) and quantify their stability under iterative application of $\Gamma_\mathrm{dyn}$.
+- Explore continuous and infinite-graph limits, connecting the discrete spectral measure on $[0,2]$ to spectral measures of metric graphs or spectral triples in the sense of Connes.
+
+### Empirical and Cross-Domain Validation
+
+- Benchmark $W_\sigma$ against existing graph distances (spectral, Gromov–Wasserstein, NetLSD) on standard network datasets and biological or social graphs, testing correlation with known evolutionary or structural distances.
+- Apply the RIT mapping to astrophysical or cosmological data sets, examining whether the modulated effective flux reproduces observed radial profiles when $W_\sigma(\mu_\mathrm{gal},\mu_\mathrm{bg})$ is computed from relational skeletons of galactic systems.
+- Test the RQM consistency condition on quantum-information or multi-observer datasets, measuring how rapidly $W_\sigma$ decays under closed interaction protocols.
+
+### Extensions and Integrations
+
+- Lift the construction from $W_1$ to higher-order Wasserstein distances or entropic regularizations, and compare the resulting residual hierarchies.
+- Integrate Gromov–Wasserstein comparisons upstream of spectral compilation so that both internal metric distortion and post-spectral transport cost can be reported jointly.
+- Couple $W_\sigma$ with the PED flux system and the Hecke-type operators already present in the RDG corpus, examining whether spectral residuals modulate power or evaluation layers in a controlled way.
+- Produce interactive visualizations of residual dynamics, relational shells, and the master operator chain for exploratory analysis and pedagogical use.
+
+These directions preserve the mathematical independence of $W_\sigma$ as a spectral transport residual while systematically grounding the RDG interpretive layer (contextual, perspectival, and cosmological) in explicit constructions, algorithms, and data.
+
 ## Appendix: Reference Schema
 
 **Graph**
