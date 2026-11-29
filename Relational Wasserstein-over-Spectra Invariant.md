@@ -724,6 +724,8 @@ RDG-compatible reading:
 
 ## Appendix: Connes Spectral Distance
 
+The present document defines a transport residual over spectral measures via the Wasserstein-over-Spectra invariant W_sigma. A complementary future effort is the construction of a Relational Connes Spectral Distance within the RDG framework. Where W_sigma measures discrepancy between compiled spectral measures, a relational Connes construction would investigate the inverse problem: the recovery of relational geometry from spectral structure. Such a framework would explore spectral reconstruction, spectral triples, Dirac-type operators on relational geometries, and the role of Gamma closure as a recovery process. This work is intentionally outside the scope of the present specification and is expected to be developed as an independent document.
+
 ### Purpose
 
 Connes spectral distance is a metric defined within noncommutative geometry. It reconstructs geometric distance from spectral data encoded in a spectral triple rather than assuming geometry as a primitive notion.
