@@ -320,7 +320,8 @@ Under finite relational constraints:
 
 The territory always exceeds any finite collection of realizations or admissible structures. What expands is not possession of the territory, but the horizon of relational conception through which the territory may be approached.
 
-# Appendix A: SID Form of Structural Horizon Equivalency (SHE)
+# Appendix A: SID(SHE)
+*SID Form of Structural Horizon Equivalency (SHE)*
 
 This appendix makes explicit a correspondence that was not previously obvious:  
 
@@ -431,3 +432,77 @@ or, in compressed style:
 **I:** $\Xi_i \leftrightarrow X_i$  
 
 **D:** $(\pi_i, \Gamma_i)$
+
+## **Appendix: Relation to Other Models**
+*Relation to Meso Coupling and Category-Theoretic Multiscale Models*
+
+### Conventional Meso Coupling
+
+In the scientific and engineering literature, *meso coupling* refers to mechanisms that connect microscale and macroscale descriptions through an intermediate mesoscale representation.
+
+Typical examples include:
+
+- Damage mechanics that link micro-defect evolution to macroscopic stress–strain response  
+- Multiphase flow models that relate particle interactions to continuum transport  
+- Multiscale material models that connect grain-level structure to bulk properties  
+
+In these settings the mesoscale functions as a scale-bridging intermediary. Information is exchanged between levels so that consistency is maintained across scales:
+
+```
+Micro
+  ↕
+Meso
+  ↕
+Macro
+```
+
+### SHE Interpretation
+
+Structural Horizon Equivalency adopts the same broad three-level architecture but assigns a different role to the meso layer. Within SHE the relation
+
+```
+Micro ↔ Meso ↔ Macro
+```
+
+is not merely a hierarchy of scales. The meso layer acts as a coupling domain that preserves relational invariants under both constructive and reductive traversals. Consequently the maps
+
+$$
+\Xi \to X_i
+\qquad\text{and}\qquad
+X_i \to \Xi
+$$
+
+remain admissible: the meso domain maintains the correspondence between the global relational structure $\Xi$ and its local realizations $X_i$.
+
+Thus the meso layer functions as an invariant-preserving coupling structure rather than solely as an intermediate scale.
+
+### Category-Theoretic Comparison
+
+Category theory supplies a precise language for relations among structures via objects and morphisms. A rough correspondence with SHE is:
+
+| Categorical notion | SHE counterpart              |
+|--------------------|------------------------------|
+| Object             | Horizon structure            |
+| Morphism           | Projection or recovery operator |
+| Composition        | Multi-stage traversal        |
+
+Under this reading, $\pi_i$ acts as a projection morphism and $\Gamma_i$ as a recovery morphism. The pair $(\pi_i,\Gamma_i)$ defines a local horizon.
+
+SHE does not, however, require identification with any particular categorical construction (limits, adjunctions, etc.). The framework is motivated by the preservation of relational invariants under horizon-limited projection and recovery, not by the universal properties of categorical limits alone.
+
+### Limits of the Comparison
+
+The parallels with meso coupling and category theory are heuristic rather than exact. Both multiscale modeling and category theory address the problem of relating multiple partial descriptions; SHE extends this concern into a relational framework in which horizons, projections, and recoveries are primary explanatory objects.
+
+SHE does **not** claim that:
+
+- $\Xi$ is a categorical limit, or  
+- $X_i$ is merely a scale-dependent state variable.  
+
+Instead, the bidirectional relation
+
+$$
+\Xi \leftrightarrow X_i
+$$
+
+expresses a directional equivalence between an admissible relational structure and its local realization inside a specific horizon.
