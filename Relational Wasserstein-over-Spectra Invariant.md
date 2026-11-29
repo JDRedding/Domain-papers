@@ -595,3 +595,475 @@ $$
 $$
 G \to \mathrm{SID} \to L_{39} \to \mathrm{spec} \to \mu \to W_\sigma \to \Gamma \to G'
 $$
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## Appendix: Undefined Symbols and Primitive Objects
+
+### Purpose
+
+This appendix records the primitive symbols assumed by the RDG Wasserstein-over-Spectra specification. These symbols are treated as foundational objects and are not derived internally from the present document.
+
+---
+
+#### 1 Relational Primitives
+
+##### Obj
+
+Type:
+
+    Set[Locus]
+
+Meaning:
+
+    Relational loci.
+
+Interpretation:
+
+    Fundamental distinguishable positions within a relational geometry.
+
+---
+
+##### Rel
+
+Type:
+
+    Set[(Obj,Obj)]
+
+Meaning:
+
+    Binary relational links.
+
+Interpretation:
+
+    Directed relational adjacency.
+
+---
+
+#### G
+
+Type:
+
+    Graph
+
+Definition:
+
+    G = (Obj,Rel)
+
+Meaning:
+
+    Discrete relational geometry.
+
+---
+
+#### 2 SID Primitives
+
+##### S
+
+Type:
+
+    Subgraph
+
+Meaning:
+
+    Structure layer.
+
+Role:
+
+    Invariant closure skeleton.
+
+---
+
+##### I
+
+Type:
+
+    Subgraph
+
+Meaning:
+
+    Interaction layer.
+
+Role:
+
+    Operational standing and closure mediation.
+
+---
+
+##### D
+
+Type:
+
+    Subgraph
+
+Meaning:
+
+    Dynamics layer.
+
+Role:
+
+    Completion horizon and inferred transitions.
+
+---
+
+##### Omega
+
+Type:
+
+    Graph -> Bool
+
+Meaning:
+
+    SID closure condition.
+
+Definition:
+
+    Omega(G) := S(G) ∧ I(G) ∧ D(G)
+
+---
+
+#### 3 PED Primitives
+
+##### P
+
+Meaning:
+
+    Power layer.
+
+Definition:
+
+    P := Power(M,F)
+
+Status:
+
+    Primitive.
+
+---
+
+##### Eval
+
+Meaning:
+
+    Evaluation layer.
+
+Definition:
+
+    Eval := Evaluation(p,P)
+
+Status:
+
+    Primitive.
+
+---
+
+##### Dslice
+
+Meaning:
+
+    Q-local dynamics layer.
+
+Definition:
+
+    Dslice := Dynamics(Qslice)
+
+Status:
+
+    Primitive.
+
+---
+
+#### 4 Admissibility Primitives
+
+##### Q
+
+Meaning:
+
+    Admissibility horizon.
+
+Role:
+
+    Determines admissible relational standing.
+
+---
+
+##### Qslice
+
+Meaning:
+
+    Local admissibility section.
+
+Role:
+
+    Restricted admissibility frame.
+
+---
+
+##### Xi
+
+Meaning:
+
+    Admissibility-transform operator.
+
+Role:
+
+    Converts candidate geometries into admissible geometries.
+
+---
+
+#### 5 Projection and Closure Primitives
+
+##### Pi
+
+Meaning:
+
+    Projection operator.
+
+Role:
+
+    Observable realization.
+
+---
+
+##### Gamma
+
+Meaning:
+
+    Closure operator.
+
+Role:
+
+    Recovery and stabilization.
+
+---
+
+##### Gamma_dyn
+
+Meaning:
+
+    Iterated closure operator.
+
+Role:
+
+    Dynamic convergence process.
+
+---
+
+#### 6 Spectral Primitives
+
+##### L39
+
+Meaning:
+
+    Relational Laplacian.
+
+Role:
+
+    Closure propagation operator.
+
+Status:
+
+    Primitive spectral operator.
+
+---
+
+##### lambda_i
+
+Type:
+
+    Real
+
+Meaning:
+
+    Spectral eigenvalue.
+
+Range:
+
+    lambda_i ∈ [0,2]
+
+---
+
+##### mu_G
+
+Type:
+
+    ProbabilityMeasure
+
+Meaning:
+
+    Relational spectral measure.
+
+Role:
+
+    Distribution of closure modes.
+
+---
+
+#### 7 Flux Primitives
+
+##### Phi
+
+Type:
+
+    Real+
+
+Meaning:
+
+    Flux.
+
+Role:
+
+    Conserved or transported quantity.
+
+---
+
+##### A_rel
+
+Type:
+
+    Integer
+
+Meaning:
+
+    Relational area.
+
+Definition:
+
+    Closure cardinality of a relational shell.
+
+---
+
+##### d_rel
+
+Type:
+
+    Metric-like relation
+
+Meaning:
+
+    Relational distance measure.
+
+Possible realizations:
+
+    closure path length
+
+    spectral depth
+
+    equal-tension level sets
+
+---
+
+#### 8 Residual Primitives
+
+##### Res_D
+
+Meaning:
+
+    Dynamical residual.
+
+Role:
+
+    Unclosed relational discrepancy.
+
+---
+
+##### Res_c
+
+Meaning:
+
+    Critical residual scale.
+
+Role:
+
+    Residual stability threshold.
+
+---
+
+##### eta
+
+Meaning:
+
+    Effective residual viscosity.
+
+Role:
+
+    Resistance of residual structure to closure.
+
+---
+
+#### 9 Auxiliary Maps
+
+##### sigma
+
+Meaning:
+
+    Structure compilation map.
+
+Status:
+
+    Placeholder primitive.
+
+---
+
+##### rho
+
+Meaning:
+
+    Relational aggregation map.
+
+Status:
+
+    Placeholder primitive.
+
+---
+
+##### omega
+
+Meaning:
+
+    Dynamic recompilation map.
+
+Status:
+
+    Placeholder primitive.
+
+---
+
+##### kappa
+
+Meaning:
+
+    Closure feedback map.
+
+Status:
+
+    Placeholder primitive.
+
+---
+
+#### 10 Standing Assumption
+
+The present specification treats:
+
+    Xi
+    Pi
+    Gamma
+    Q
+    SID
+    PED
+
+as primitive operators.
+
+Future derivations may reduce these to deeper structures, but within the current RDG specification they serve as foundational
+objects.
