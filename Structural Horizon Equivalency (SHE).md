@@ -319,3 +319,115 @@ Under finite relational constraints:
 - and the meso layer provides the reversible coupling that makes correspondence well-defined.
 
 The territory always exceeds any finite collection of realizations or admissible structures. What expands is not possession of the territory, but the horizon of relational conception through which the territory may be approached.
+
+# Appendix A: SID Form of Structural Horizon Equivalency (SHE)
+
+This appendix makes explicit a correspondence that was not previously obvious:  
+
+$\Xi \leftrightarrow X_i$
+
+is not merely another relation inside SID; it *is* the Interaction component of SHE.
+
+- The horizon supplies the Structure boundary.  
+- The projection–recovery pair supplies the Dynamics mechanism.  
+- The correspondence $\Xi \leftrightarrow X_i$ occupies the Interaction slot directly.
+
+The fit with the existing SID architecture is direct.
+
+## Core Correspondence
+
+$$\Xi(\pi_i, \Gamma_i) \leftrightarrow X_i(\pi_i, \Gamma_i)$$
+
+where:
+
+- $\Xi$ = admissible relational structure at a local horizon
+- $X_i$ = local realization
+- $\leftrightarrow$ = meso-coupled directional equivalence
+
+The correspondence admits both constructive and reductive traversal while preserving admissible relational invariants.
+
+## SID Decomposition
+
+### Structure (S)
+
+$$
+S := \{ \text{Horizon}_i,\; \Xi(\pi_i, \Gamma_i),\; X_i(\pi_i, \Gamma_i) \}
+$$
+
+The structural content consists of:
+
+- the local horizon,
+- the admissible relational structure, and
+- the local realization.
+
+The horizon bounds admissibility.  
+The admissible structure specifies what survives projection and recovery.  
+The realization provides a localized manifestation.
+
+### Interaction (I)
+
+$$
+I := \Xi(\pi_i, \Gamma_i) \leftrightarrow X_i(\pi_i, \Gamma_i)
+$$
+
+with constructive traversal
+
+$$\Xi \to X_i$$
+
+and reductive traversal
+
+$$X_i \to \Xi$$
+
+preserved through meso coupling.
+
+Interaction therefore consists of the directional correspondence between admissible structure and realization.
+
+### Dynamics (D)
+
+$$
+D := (\pi_i, \Gamma_i)
+$$
+
+acting on the horizon-bounded domain.
+
+- Projection $\pi_i$ determines visibility.
+- Recovery $\Gamma_i$ determines recoverability.
+
+Together they generate the admissible horizon pair $(\Xi_i, X_i)$.
+
+## Compact SID Form
+
+**S:**  
+$\{ \text{Horizon}_i,\; \Xi(\pi_i, \Gamma_i),\; X_i(\pi_i, \Gamma_i) \}$
+
+**I:**  
+$\Xi(\pi_i, \Gamma_i) \leftrightarrow X_i(\pi_i, \Gamma_i)$
+
+**D:**  
+$(\pi_i, \Gamma_i)$
+
+## Interpretive Reading
+
+- **Structure:** What is admissible.
+- **Interaction:** How admissible structure corresponds to realization.
+- **Dynamics:** How projection and recovery generate and constrain both.
+
+## SHE as SID
+
+The Structural Horizon Equivalency may therefore be stated in SID form as:
+
+**SHE:**
+
+**S:** Horizon-bounded admissible structures and realizations.  
+
+**I:** $\Xi \leftrightarrow X_i$  
+
+**D:** $(\pi_i, \Gamma_i)$
+
+or, in compressed style:
+
+**S:** $\{ H_i,\; \Xi_i,\; X_i \}$  
+
+**I:** $\Xi_i \leftrightarrow X_i$  
+
+**D:** $(\pi_i, \Gamma_i)$
