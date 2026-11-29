@@ -65,7 +65,7 @@ $$
 (H \land A_1 \land A_2 \land \dots \land A_n) \to O.
 $$
 
-Observing \(\neg O\) then yields only
+Observing $\neg O$ then yields only
 
 $$
 \neg (H \land A_1 \land \dots \land A_n),
