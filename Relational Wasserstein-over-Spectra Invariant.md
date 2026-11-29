@@ -1054,7 +1054,7 @@ as primitive operators.
 Future derivations may reduce these to deeper structures, but within the current RDG specification they serve as foundational
 objects.
 
-## Appendix C - Notation Glossary
+## Appendix: Notation Glossary
 
 ### Relational Objects
 
