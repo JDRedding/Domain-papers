@@ -216,8 +216,7 @@ represents the strongest admissible relational structure available.
 It is therefore best understood as:
 
 ```text
-admissible relational structure
-at the local horizon
+admissible relational structure at the local horizon
 ```
 
 rather than the horizon itself.
