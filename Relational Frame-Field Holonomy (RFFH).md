@@ -195,7 +195,7 @@ $$
 #### Conceptual Shift
 Geometry is no longer primary. Geometry is interpreted as a carrier realization of irreducible residual structure.
 
-#### Known Open Questions
+#### Active Development
 - Explicit definition of $\Gamma_{\mathrm{dyn}}$
 - Explicit definition of $\delta_R$
 - Explicit definition of $\mathrm{Red}_Q$
