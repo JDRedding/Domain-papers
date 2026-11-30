@@ -104,7 +104,7 @@ A = \text{residual transport mismatch},\qquad
 F = dA
 $$
 
-(or, in the frame-field carrier, $F_{ij} = n \cdot (\partial_i n \times \partial_j n)$).
+(or, in the frame-field carrier, $F_{ij} = n \cdot (\partial_i n \times \partial_j n)$ ).
 
 ## Fundamental relations and theorem
 
