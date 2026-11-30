@@ -1,19 +1,19 @@
 # Relational Frame-Field Holonomy (RFFH)
 
-**RFFH** is a fixed-point theory of residual reduction in which geometry measures irreducible closure defects. Holonomy, curvature, gauge flux, Berry phase, and topological charge are all observables of the same normal-form residual class $\rho^*$.
+**RFFH** is a fixed-point theory of residual reduction in which geometry measures irreducible closure defects. Holonomy, curvature, gauge flux, Berry phase, and topological charge are all observables of the same normal-form residual class $\rho^\*$.
 
 $$
 \begin{aligned}
 R' &= \Gamma_{\mathrm{dyn}}(R) \\
 \rho &= \delta_R(R,\ R') \\
-\rho^* &= \mathrm{Red}_Q(\rho) \\
-S(R) &= \{\, r \mid \rho^* = 0\,\} \\
-\Omega &= \rho_{\mathrm{loop}}^* \\
+\rho^\* &= \mathrm{Red}_Q(\rho) \\
+S(R) &= \{\, r \mid \rho^\* = 0\,\} \\
+\Omega &= \rho_{\mathrm{loop}}^\* \\
 \oint_C A\cdot dl &= \Omega
 \end{aligned}
 $$
 
-$\{n,\ A,\ F,\ \phi\}$ are carrier representations of $\rho^*$.
+$\{n,\ A,\ F,\ \phi\}$ are carrier representations of $\rho^\*$.
 
 ## Primitive objects and operators
 
@@ -24,7 +24,7 @@ $\{n,\ A,\ F,\ \phi\}$ are carrier representations of $\rho^*$.
 | $\delta_R : R \times R \to \mathrm{Res}$ | Residual extraction operator |
 | $Q$ | Admissibility evaluation |
 | $\mathrm{Red}_Q$ | Residual reduction (projection) |
-| $\rho^*$ | Irreducible residual (normal form) |
+| $\rho^\*$ | Irreducible residual (normal form) |
 | $S(R)$ | Fixed-point / vacuum set |
 
 > **Note.** The symbol $\Delta$ is reserved for the conventional finite phase difference $\Delta\phi$.
@@ -52,19 +52,19 @@ $$
 **Irreducible residual class:**
 
 $$
-\mathrm{Res}_{\mathrm{irr}} = \mathrm{Fix}(\mathrm{Red}_Q) = \{\rho^*\ \mid\ \mathrm{Red}_Q(\rho^*) = \rho^*\}
+\mathrm{Res}_{\mathrm{irr}} = \mathrm{Fix}(\mathrm{Red}_Q) = \{\rho^\*\ \mid\ \mathrm{Red}_Q(\rho^\*) = \rho^\*\}
 $$
 
 **Normal form:**
 
 $$
-\rho^* := \mathrm{Red}_Q(\rho)
+\rho^\* := \mathrm{Red}_Q(\rho)
 $$
 
 ## Vacuum and defect
 
-- **Vacuum:** $\rho^* = 0$
-- **Defect:** $\rho^* \neq 0$
+- **Vacuum:** $\rho^\* = 0$
+- **Defect:** $\rho^\* \neq 0$
 
 **Fixed-point set:**
 
@@ -94,7 +94,7 @@ $$
 **Irreducible loop residual**
 
 $$
-\Omega(C) = \rho_{\mathrm{loop}}^*
+\Omega(C) = \rho_{\mathrm{loop}}^\*
 $$
 
 **Connection and curvature**
@@ -111,7 +111,7 @@ $$
 **Holonomy**
 
 $$
-\Delta\phi = \Omega(C) = \rho_{\mathrm{loop}}^*
+\Delta\phi = \Omega(C) = \rho_{\mathrm{loop}}^\*
 $$
 
 (or $\Omega/2$ for spinorial carriers).
@@ -125,7 +125,7 @@ $$
 **Emergent gauge**
 
 $$
-\oint_C A \cdot dl = \int_\Sigma F = \Omega = \rho_{\mathrm{loop}}^*
+\oint_C A \cdot dl = \int_\Sigma F = \Omega = \rho_{\mathrm{loop}}^\*
 $$
 
 **Residual wave equation** (on vacuum)
@@ -137,7 +137,7 @@ $$
 **Residual Closure Theorem**
 
 $$
-\Omega(C) = 0 \iff \rho_{\mathrm{loop}}^* = 0.
+\Omega(C) = 0 \iff \rho_{\mathrm{loop}}^\* = 0.
 $$
 
 Thus $\Omega(C) \neq 0$ certifies that an irreducible residual survived transport.
@@ -159,12 +159,12 @@ Thus $\Omega(C) \neq 0$ certifies that an irreducible residual survived transpor
 - Axiom 0: Closure Incompleteness
 - Residual extraction operator $\delta_R$
 - Residual reduction operator $\mathrm{Red}_Q$
-- Irreducible residual normal form $\rho^*$
+- Irreducible residual normal form $\rho^\*$
 - Fixed-point vacuum definition $S(R)$
 
 #### Added Theorems
-- Holonomy relation: $\Delta\phi = \Omega = \rho_{\mathrm{loop}}^*$
-- Residual Closure Theorem: $\Omega(C) = 0 \iff \rho_{\mathrm{loop}}^* = 0$
+- Holonomy relation: $\Delta\phi = \Omega = \rho_{\mathrm{loop}}^\*$
+- Residual Closure Theorem: $\Omega(C) = 0 \iff \rho_{\mathrm{loop}}^\* = 0$
 
 #### Added Carrier Interpretation
 - Structural axis $n$
@@ -184,9 +184,9 @@ $$
 \begin{aligned}
 R' &= \Gamma_{\mathrm{dyn}}(R) \\
 \rho &= \delta_R(R,\ R') \\
-\rho^* &= \mathrm{Red}_Q(\rho) \\
-S(R) &= \{\, r \mid \rho^* = 0\,\} \\
-\Omega &= \rho_{\mathrm{loop}}^* \\
+\rho^\* &= \mathrm{Red}_Q(\rho) \\
+S(R) &= \{\, r \mid \rho^\* = 0\,\} \\
+\Omega &= \rho_{\mathrm{loop}}^\* \\
 \oint_C A\cdot dl &= \Omega
 \end{aligned}
 $$
