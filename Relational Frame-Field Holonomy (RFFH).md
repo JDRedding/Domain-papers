@@ -159,7 +159,7 @@ $$
 $$
 S(R) = \{
 r \in R
-\;\middle|\;
+\;|\;
 \mathrm{Red}_Q(
 \delta_R(r,\ \Gamma_{\mathrm{dyn}}(r))
 ) = 0
