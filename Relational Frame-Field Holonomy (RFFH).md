@@ -139,6 +139,7 @@ $$
 $$
 \Omega(C) = 0 \iff \rho_{\mathrm{loop}}^* = 0.
 $$
+
 Thus $\Omega(C) \neq 0$ certifies that an irreducible residual survived transport.
 
 ## SID assignment
