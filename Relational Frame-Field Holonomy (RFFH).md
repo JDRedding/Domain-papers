@@ -40,7 +40,7 @@ except on the fixed-point subset.
 **Residual extraction:**
 
 $$
-\rho = \delta_R\bigl(R,\ \Gamma_{\mathrm{dyn}}(R)\bigr)
+\rho = \delta_R(R,\ \Gamma_{\mathrm{dyn}}(R))
 $$
 
 ### Properties of $\mathrm{Red}_Q$
@@ -69,8 +69,8 @@ $$
 **Fixed-point set:**
 
 $$
-S(R) = \bigl\{\, r \in R \ \big|\ 
-\mathrm{Red}_Q\bigl(\delta_R(r,\ \Gamma_{\mathrm{dyn}}(r))\bigr) = 0 \,\bigr\}
+S(R) = \{\, r \in R \ |\ 
+\mathrm{Red}_Q(\delta_R(r,\ \Gamma_{\mathrm{dyn}}(r))\bigr) = 0 \,\}
 $$
 
 Dynamic closure is possible: $\Gamma_{\mathrm{dyn}}(r)$ may differ from $r$ while $r \in S(R)$, provided every generated residual reduces to zero.
