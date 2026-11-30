@@ -150,4 +150,152 @@ Thus $\Omega(C) \neq 0$ certifies that an irreducible residual survived transpor
 | **I** | $\rho$, $A$, $F$ |
 | **D** | $\Gamma_{\mathrm{dyn}}$, $\Omega$, $\phi$ |
 
+## Appendix: Release Notes
+v0.3.0 — Canonical RFFH
+Date: 2026-11-30
 
+### Added
+- Axiom 0: Closure Incompleteness
+- Residual extraction operator δ_R
+- Residual reduction operator Red_Q
+- Irreducible residual normal form ρ*
+- Fixed-point vacuum definition S(R)
+
+### Added Theorems
+- Holonomy relation:
+  Δφ = Ω = ρ*_loop
+
+- Residual Closure Theorem:
+  Ω(C) = 0 iff ρ*_loop = 0
+
+### Added Carrier Interpretation
+- Structural axis n
+- Residual phase φ
+- Connection A
+- Curvature F
+
+### Added SID Assignment
+
+S:
+  S(R), n
+
+I:
+  ρ, A, F
+
+D:
+  Γ_dyn, Ω, φ
+
+### Added Canonical Compression
+
+R' = Γ_dyn(R)
+
+ρ = δ_R(R,R')
+
+ρ* = Red_Q(ρ)
+
+S(R) = {r : ρ* = 0}
+
+Ω = ρ*_loop
+
+∮ A·dl = Ω
+
+### Conceptual Shift
+Geometry is no longer primary.
+
+Geometry is interpreted as a carrier realization of irreducible residual structure.
+
+### Known Open Questions
+- Explicit definition of Γ_dyn
+- Explicit definition of δ_R
+- Explicit definition of Red_Q
+- Finite graph implementations
+- Continuum limit construction
+
+## Appendix: RFFH Roadmap
+
+### v0.1 — Frame-Field Transpilation
+- Reformulate frame-field holonomy in SID language.
+- Map:
+  - Tilt → Structural axis
+  - Twist → Residual phase
+  - Curvature → Residual transport
+- Establish Ω as closure defect rather than purely geometric phase.
+
+Status: Complete
+
+---
+
+### v0.2 — Residual Hierarchy
+- Introduce:
+  - Γ_dyn (closure/evolution)
+  - δ_R (residual extraction)
+  - Red_Q (residual reduction)
+- Define vacuum as reduced residual-free state.
+- Separate residual generation from geometric realization.
+
+Status: Complete
+
+---
+
+### v0.3 — Canonical RFFH
+- Formalize:
+  - Axiom 0 (Closure Incompleteness)
+  - Fixed-point vacuum set S(R)
+  - Irreducible residual class Res_irr
+- Derive:
+  - Holonomy relation
+  - Residual Closure Theorem
+  - SID assignment
+
+Status: Complete
+
+---
+
+### v0.4 — Finite Graph Realization
+- Define explicit graph-state representation.
+- Implement:
+  - Γ_dyn updates
+  - δ_R extraction
+  - Red_Q reduction
+- Demonstrate:
+  - Non-zero Ω
+  - Defect persistence
+  - Loop residual accumulation
+
+Status: Concept Demonstrated
+
+Next: Formal operator specification
+
+---
+
+### v0.5 — Computational Operator Definitions
+- Specify:
+  - Concrete Γ_dyn
+  - Concrete δ_R
+  - Concrete Red_Q
+- Define admissibility metric Q.
+- Produce reproducible examples.
+
+Status: Planned
+
+---
+
+### v0.6 — Topological Sector
+- Relate Ω to:
+  - Berry phase
+  - Gauge flux
+  - Skyrme charge
+  - Mermin-Ho circulation
+- Define equivalence classes of residual defects.
+
+Status: Planned
+
+---
+
+### v1.0 — Canonical RFFH
+Deliverables:
+- Complete axiomatic formulation.
+- Explicit computational realization.
+- Finite graph examples.
+- Continuum limit discussion.
+- Connection to frame-field holonomy and topological defects.
