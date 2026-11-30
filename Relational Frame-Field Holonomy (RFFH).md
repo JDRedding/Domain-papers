@@ -1,4 +1,5 @@
 # Relational Frame-Field Holonomy (RFFH)
+*v0.3.0 — Canonical RFFH*
 
 **RFFH** is a fixed-point theory of residual reduction in which geometry measures irreducible closure defects. Holonomy, curvature, gauge flux, Berry phase, and topological charge are all observables of the same normal-form residual class $\rho^\*$.
 
