@@ -40,7 +40,7 @@ except on the fixed-point subset.
 **Residual extraction:**
 
 $$
-\rho = \delta_R(R,\ \Gamma_{\mathrm{dyn}}(R))
+\rho = \delta_R\bigl(R,\ \Gamma_{\mathrm{dyn}}(R)\bigr)
 $$
 
 ### Properties of $\mathrm{Red}_Q$
@@ -52,7 +52,7 @@ $$
 **Irreducible residual class:**
 
 $$
-\mathrm{Res}_{\mathrm{irr}} = \mathrm{Fix}(\mathrm{Red}_Q) = \{\rho^*\ \mid\ \mathrm{Red}_Q(\rho^\*) = \rho^\*\}
+\mathrm{Res}_{\mathrm{irr}} = \mathrm{Fix}(\mathrm{Red}_Q) = \{\rho^*\ \mid\ \mathrm{Red}_Q(\rho^*) = \rho^*\}
 $$
 
 **Normal form:**
@@ -69,8 +69,8 @@ $$
 **Fixed-point set:**
 
 $$
-S(R) = \{\, r \in R \ |\ 
-\mathrm{Red}_Q(\delta_R(r,\ \Gamma_{\mathrm{dyn}}(r))) = 0 \,\}
+S(R) = \bigl\{\, r \in R \ \big|\ 
+\mathrm{Red}_Q\bigl(\delta_R(r,\ \Gamma_{\mathrm{dyn}}(r))\bigr) = 0 \,\bigr\}
 $$
 
 Dynamic closure is possible: $\Gamma_{\mathrm{dyn}}(r)$ may differ from $r$ while $r \in S(R)$, provided every generated residual reduces to zero.
@@ -104,7 +104,7 @@ A = \text{residual transport mismatch},\qquad
 F = dA
 $$
 
-(or, in the frame-field carrier, $F_{ij} = n \cdot (\partial_i n \times \partial_j n)$ ).
+(or, in the frame-field carrier, $F_{ij} = n \cdot (\partial_i n \times \partial_j n)$).
 
 ## Fundamental relations and theorem
 
@@ -151,63 +151,53 @@ Thus $\Omega(C) \neq 0$ certifies that an irreducible residual survived transpor
 | **D** | $\Gamma_{\mathrm{dyn}}$, $\Omega$, $\phi$ |
 
 ## Appendix: Release Notes
-v0.3.0 — Canonical RFFH
-Date: 2026-11-30
 
-### Added
+### v0.3.0 — Canonical RFFH
+**Date:** 2026-11-30
+
+#### Added
 - Axiom 0: Closure Incompleteness
-- Residual extraction operator δ_R
-- Residual reduction operator Red_Q
-- Irreducible residual normal form ρ*
-- Fixed-point vacuum definition S(R)
+- Residual extraction operator $\delta_R$
+- Residual reduction operator $\mathrm{Red}_Q$
+- Irreducible residual normal form $\rho^*$
+- Fixed-point vacuum definition $S(R)$
 
-### Added Theorems
-- Holonomy relation:
-  Δφ = Ω = ρ*_loop
+#### Added Theorems
+- Holonomy relation: $\Delta\phi = \Omega = \rho_{\mathrm{loop}}^*$
+- Residual Closure Theorem: $\Omega(C) = 0 \iff \rho_{\mathrm{loop}}^* = 0$
 
-- Residual Closure Theorem:
-  Ω(C) = 0 iff ρ*_loop = 0
+#### Added Carrier Interpretation
+- Structural axis $n$
+- Residual phase $\phi$
+- Connection $A$
+- Curvature $F$
 
-### Added Carrier Interpretation
-- Structural axis n
-- Residual phase φ
-- Connection A
-- Curvature F
+#### Added SID Assignment
 
-### Added SID Assignment
+- **S:** $S(R)$, $n$
+- **I:** $\rho$, $A$, $F$
+- **D:** $\Gamma_{\mathrm{dyn}}$, $\Omega$, $\phi$
 
-S:
-  S(R), n
+#### Added Canonical Compression
 
-I:
-  ρ, A, F
+$$
+\begin{aligned}
+R' &= \Gamma_{\mathrm{dyn}}(R) \\
+\rho &= \delta_R(R,\ R') \\
+\rho^* &= \mathrm{Red}_Q(\rho) \\
+S(R) &= \{\, r \mid \rho^* = 0\,\} \\
+\Omega &= \rho_{\mathrm{loop}}^* \\
+\oint_C A\cdot dl &= \Omega
+\end{aligned}
+$$
 
-D:
-  Γ_dyn, Ω, φ
+#### Conceptual Shift
+Geometry is no longer primary. Geometry is interpreted as a carrier realization of irreducible residual structure.
 
-### Added Canonical Compression
-
-R' = Γ_dyn(R)
-
-ρ = δ_R(R,R')
-
-ρ* = Red_Q(ρ)
-
-S(R) = {r : ρ* = 0}
-
-Ω = ρ*_loop
-
-∮ A·dl = Ω
-
-### Conceptual Shift
-Geometry is no longer primary.
-
-Geometry is interpreted as a carrier realization of irreducible residual structure.
-
-### Known Open Questions
-- Explicit definition of Γ_dyn
-- Explicit definition of δ_R
-- Explicit definition of Red_Q
+#### Known Open Questions
+- Explicit definition of $\Gamma_{\mathrm{dyn}}$
+- Explicit definition of $\delta_R$
+- Explicit definition of $\mathrm{Red}_Q$
 - Finite graph implementations
 - Continuum limit construction
 
@@ -216,84 +206,71 @@ Geometry is interpreted as a carrier realization of irreducible residual structu
 ### v0.1 — Frame-Field Transpilation
 - Reformulate frame-field holonomy in SID language.
 - Map:
-  - Tilt → Structural axis
-  - Twist → Residual phase
-  - Curvature → Residual transport
-- Establish Ω as closure defect rather than purely geometric phase.
+  - Tilt $\to$ Structural axis
+  - Twist $\to$ Residual phase
+  - Curvature $\to$ Residual transport
+- Establish $\Omega$ as a closure defect rather than a purely geometric phase.
 
-Status: Complete
-
----
+**Status:** Complete
 
 ### v0.2 — Residual Hierarchy
 - Introduce:
-  - Γ_dyn (closure/evolution)
-  - δ_R (residual extraction)
-  - Red_Q (residual reduction)
-- Define vacuum as reduced residual-free state.
+  - $\Gamma_{\mathrm{dyn}}$ (closure/evolution)
+  - $\delta_R$ (residual extraction)
+  - $\mathrm{Red}_Q$ (residual reduction)
+- Define vacuum as a reduced residual-free state.
 - Separate residual generation from geometric realization.
 
-Status: Complete
-
----
+**Status:** Complete
 
 ### v0.3 — Canonical RFFH
 - Formalize:
   - Axiom 0 (Closure Incompleteness)
-  - Fixed-point vacuum set S(R)
-  - Irreducible residual class Res_irr
+  - Fixed-point vacuum set $S(R)$
+  - Irreducible residual class $\mathrm{Res}_{\mathrm{irr}}$
 - Derive:
   - Holonomy relation
   - Residual Closure Theorem
   - SID assignment
 
-Status: Complete
-
----
+**Status:** Complete
 
 ### v0.4 — Finite Graph Realization
 - Define explicit graph-state representation.
 - Implement:
-  - Γ_dyn updates
-  - δ_R extraction
-  - Red_Q reduction
+  - $\Gamma_{\mathrm{dyn}}$ updates
+  - $\delta_R$ extraction
+  - $\mathrm{Red}_Q$ reduction
 - Demonstrate:
-  - Non-zero Ω
+  - Non-zero $\Omega$
   - Defect persistence
   - Loop residual accumulation
 
-Status: Concept Demonstrated
-
-Next: Formal operator specification
-
----
+**Status:** Concept Demonstrated  
+**Next:** Formal operator specification
 
 ### v0.5 — Computational Operator Definitions
 - Specify:
-  - Concrete Γ_dyn
-  - Concrete δ_R
-  - Concrete Red_Q
-- Define admissibility metric Q.
+  - Concrete $\Gamma_{\mathrm{dyn}}$
+  - Concrete $\delta_R$
+  - Concrete $\mathrm{Red}_Q$
+- Define admissibility metric $Q$.
 - Produce reproducible examples.
 
-Status: Planned
-
----
+**Status:** Planned
 
 ### v0.6 — Topological Sector
-- Relate Ω to:
+- Relate $\Omega$ to:
   - Berry phase
   - Gauge flux
   - Skyrme charge
-  - Mermin-Ho circulation
+  - Mermin–Ho circulation
 - Define equivalence classes of residual defects.
 
-Status: Planned
-
----
+**Status:** Planned
 
 ### v1.0 — Canonical RFFH
-Deliverables:
+**Deliverables:**
 - Complete axiomatic formulation.
 - Explicit computational realization.
 - Finite graph examples.
