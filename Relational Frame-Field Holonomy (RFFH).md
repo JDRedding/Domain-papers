@@ -14,7 +14,7 @@
 
 **RFFH** is a fixed-point theory of residual reduction in which geometry measures irreducible closure defects.
 
-Holonomy, curvature, gauge flux, Berry phase, and topological charge are all observables of the same normal-form residual class $\rho^*$.
+Holonomy, curvature, gauge flux, Berry phase, and topological charge are all observables of the same normal-form residual class $\rho^\*$.
 
 ### Canonical Compression
 
@@ -22,9 +22,9 @@ $$
 \begin{aligned}
 R' &= \Gamma_{\mathrm{dyn}}(R) \\
 \rho &= \delta_R(R,\ R') \\
-\rho^* &= \mathrm{Red}_Q(\rho) \\
-S(R) &= \{\, r \mid \rho^* = 0\,\} \\
-\Omega &= \rho_{\mathrm{loop}}^* \\
+\rho^\* &= \mathrm{Red}_Q(\rho) \\
+S(R) &= \{\, r \mid \rho^\* = 0\,\} \\
+\Omega &= \rho_{\mathrm{loop}}^\* \\
 \oint_C A\cdot dl &= \Omega
 \end{aligned}
 $$
@@ -77,7 +77,7 @@ Carrier Realizations
 | $\delta_R : R \times R \to \mathrm{Res}$ | Residual extraction operator |
 | $Q$ | Admissibility evaluation |
 | $\mathrm{Red}_Q$ | Residual reduction (projection) |
-| $\rho^*$ | Irreducible residual (normal form) |
+| $\rho^\*$ | Irreducible residual (normal form) |
 | $S(R)$ | Fixed-point / vacuum set |
 
 > **Notation.** The symbol $\Delta$ is reserved for the conventional finite phase difference $\Delta\phi$.
@@ -129,13 +129,13 @@ $$
 $$
 \mathrm{Res}_{\mathrm{irr}}
 = \mathrm{Fix}(\mathrm{Red}_Q)
-= \{\rho^*\ \mid\ \mathrm{Red}_Q(\rho^*) = \rho^*\}
+= \{\rho^\*\ \mid\ \mathrm{Red}_Q(\rho^\*) = \rho^\*\}
 $$
 
 The normal form is
 
 $$
-\rho^* := \mathrm{Red}_Q(\rho).
+\rho^\* := \mathrm{Red}_Q(\rho).
 $$
 
 ---
@@ -145,13 +145,13 @@ $$
 **Vacuum**
 
 $$
-\rho^* = 0
+\rho^\* = 0
 $$
 
 **Defect**
 
 $$
-\rho^* \neq 0
+\rho^\* \neq 0
 $$
 
 ### Fixed-Point Set
@@ -201,7 +201,7 @@ $$
 ### Irreducible Loop Residual
 
 $$
-\Omega(C) = \rho_{\mathrm{loop}}^*.
+\Omega(C) = \rho_{\mathrm{loop}}^\*.
 $$
 
 ### Connection and Curvature
@@ -231,7 +231,7 @@ $$
 ### Holonomy
 
 $$
-\Delta\phi = \Omega(C) = \rho_{\mathrm{loop}}^*
+\Delta\phi = \Omega(C) = \rho_{\mathrm{loop}}^\*
 $$
 
 Spinorial carriers satisfy
@@ -249,7 +249,7 @@ $$
 ### Emergent Gauge Relation
 
 $$
-\oint_C A\cdot dl = \int_\Sigma F = \Omega = \rho_{\mathrm{loop}}^*
+\oint_C A\cdot dl = \int_\Sigma F = \Omega = \rho_{\mathrm{loop}}^\*
 $$
 
 This may be regarded as the central observable identity of RFFH.
@@ -265,7 +265,7 @@ $$
 ### Residual Closure Theorem
 
 $$
-\Omega(C) = 0 \iff \rho_{\mathrm{loop}}^* = 0.
+\Omega(C) = 0 \iff \rho_{\mathrm{loop}}^\* = 0.
 $$
 
 Consequently,
@@ -315,7 +315,7 @@ certifies that an irreducible residual survives transport.
 - Axiom 0: Closure Incompleteness
 - Residual extraction operator $\delta_R$
 - Residual reduction operator $\mathrm{Red}_Q$
-- Irreducible residual normal form $\rho^*$
+- Irreducible residual normal form $\rho^\*$
 - Fixed-point vacuum definition $S(R)$
 
 #### Added Theorems
@@ -323,13 +323,13 @@ certifies that an irreducible residual survives transport.
 **Holonomy relation:**
 
 $$
-\Delta\phi = \Omega = \rho_{\mathrm{loop}}^*
+\Delta\phi = \Omega = \rho_{\mathrm{loop}}^\*
 $$
 
 **Residual Closure Theorem:**
 
 $$
-\Omega(C) = 0 \iff \rho_{\mathrm{loop}}^* = 0
+\Omega(C) = 0 \iff \rho_{\mathrm{loop}}^\* = 0
 $$
 
 #### Added Carrier Interpretation
@@ -400,7 +400,7 @@ Geometry is interpreted as a carrier realization of irreducible residual structu
 - Define:
   - $S(R)$
   - $\mathrm{Res}_{\mathrm{irr}}$
-  - $\rho^*$
+  - $\rho^\*$
 - Derive:
   - Holonomy relation
   - Residual Closure Theorem
