@@ -157,15 +157,13 @@ $$
 ### Fixed-Point Set
 
 $$
-S(R)
-= \left\{
+S(R) = \{
 r \in R
 \;\middle|\;
-\mathrm{Red}_Q\Bigl(
-\delta_R\bigl(r,\ \Gamma_{\mathrm{dyn}}(r)\bigr)
-\Bigr)
-= 0
-\right\}
+\mathrm{Red}_Q(
+\delta_R(r,\ \Gamma_{\mathrm{dyn}}(r))
+) = 0
+\}
 $$
 
 A state may satisfy $r \in S(R)$ even when
