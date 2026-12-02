@@ -13,7 +13,7 @@ $$
 $$
 
 **Worked example**  
-Given $\phi = 40^\circ$N, $\delta = 20^\circ$N, LHA $= 30^\circ$:
+Given $\phi = 40^\circ$, $\delta = 20^\circ$, LHA $= 30^\circ$:
 
 $$
 \sin h = \sin 40^\circ\sin 20^\circ + \cos 40^\circ\cos 20^\circ\cos 30^\circ \approx 0.8425
