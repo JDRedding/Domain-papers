@@ -1,5 +1,5 @@
 # Relational Exceptional-Point Correspondence Theorem
-*Trace Relational Invariant*
+*Trace Relational Invariant* (Spectral Analysis Submodule)
 
 ## Definition 1 (RDG/PED Generator)
 
