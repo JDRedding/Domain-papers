@@ -4,7 +4,7 @@ A consolidated mathematical reference covering plane sailing, dead reckoning, rh
 
 **Spherical triangle examples (navigational triangle)**
 
-The navigational triangle is the spherical triangle formed by the elevated pole \(P\), the observer’s zenith \(Z\), and the geographic position of a celestial body \(X\). Its sides are the co-latitude \(90^\circ - \phi\), co-declination \(90^\circ - \delta\), and zenith distance \(90^\circ - h\); the angle at the pole is the local hour angle (LHA).
+The navigational triangle is the spherical triangle formed by the elevated pole $P$, the observer’s zenith $Z$, and the geographic position of a celestial body $X$. Its sides are the co-latitude $90^\circ - \phi$, co-declination $90^\circ - \delta$, and zenith distance $90^\circ - h$; the angle at the pole is the local hour angle (LHA).
 
 The spherical law of cosines yields the altitude formula used in sight reduction:
 
@@ -13,7 +13,7 @@ $$
 $$
 
 **Worked example**  
-Given \(\phi = 40^\circ\)N, \(\delta = 20^\circ\)N, LHA \(= 30^\circ\):
+Given $\phi = 40^\circ$N, $\delta = 20^\circ$N, LHA $= 30^\circ$:
 
 $$
 \sin h = \sin 40^\circ\sin 20^\circ + \cos 40^\circ\cos 20^\circ\cos 30^\circ \approx 0.8425
@@ -21,7 +21,7 @@ $$
 
 $$h \approx 57.49^\circ$$
 
-The azimuth angle \(Az\) (from north toward the body) follows from the cosine formula:
+The azimuth angle $Az$ (from north toward the body) follows from the cosine formula:
 
 $$
 \cos Az = \frac{\sin\delta - \sin\phi\sin h}{\cos\phi\cos h} \approx -0.486
@@ -40,7 +40,7 @@ Core instruments and references:
 - **Sextant** — double-reflecting instrument that measures the altitude of a body above the visible horizon to roughly 0.1–0.5 arcminutes. Corrections are applied for index error, dip of the horizon, refraction, parallax, and semi-diameter.
 - **Marine chronometer** (or precise timepiece) — supplies Greenwich Mean Time so the almanac can give the body’s Greenwich Hour Angle; a 4-second time error produces roughly 1 nautical mile of longitude error.
 - **Nautical Almanac** — daily GHA and declination of Sun, Moon, planets, and navigational stars.
-- **Sight-reduction tables** (e.g., HO 249) or a calculator/computer that solves the spherical triangle for computed altitude \(Hc\) and azimuth.
+- **Sight-reduction tables** (e.g., HO 249) or a calculator/computer that solves the spherical triangle for computed altitude $Hc$ and azimuth.
 - Plotting sheets or charts on which lines of position (circles of equal altitude) are drawn; two or more LOPs intersect at a fix.
 
 **Impact of GPS on navigation**
