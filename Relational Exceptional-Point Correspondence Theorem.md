@@ -1,6 +1,8 @@
 # Relational Exceptional-Point Correspondence Theorem  
 *Trace Relational Invariant* (Spectral Analysis Submodule)
 
+The theorem transports EP structure between representations.
+
 $$
 \begin{align\*}
 \text{Trace:}&\quad T=S+D\\
