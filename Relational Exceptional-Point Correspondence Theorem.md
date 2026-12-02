@@ -32,7 +32,7 @@ with $X,\omega,\gamma\in\mathbb{R}$.
 Define the standard spectral invariants
 
 $$
-T:=\operatorname{tr}(A)=X-\gamma,\qquad
+T:={tr}(A)=X-\gamma,\qquad
 P_{\det}:=\det(A)=\omega^2-X\gamma,
 $$
 
