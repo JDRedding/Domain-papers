@@ -19,37 +19,6 @@ $$
 
 Therefore: the exceptional-point locus is the SID balance manifold at which the structural-dynamic separation coordinate exactly matches twice the interaction coordinate, causing the two spectral modes to collapse into a single repeated eigenvalue.
 
-## Definition 1 (RDG/PED Generator)
-
-Let
-
-$$
-A(X,\omega,\gamma) = 
-\begin{bmatrix} 
-X & -\omega \\ 
-\omega & -\gamma 
-\end{bmatrix}
-$$
-
-with $X,\omega,\gamma\in\mathbb{R}$.
-
-Define the standard spectral invariants
-
-$$
-T:={tr}(A)=X-\gamma,\qquad
-P_{\det}:=\det(A)=\omega^2-X\gamma,
-$$
-
-where $P_{\det}$ denotes the determinant invariant of the operator.
-
-The characteristic polynomial is
-
-$$
-\chi(\lambda)=\lambda^2-T\lambda+P_{\det}=\lambda^2-(X-\gamma)\lambda+(\omega^2-X\gamma).
-$$
-
----
-
 ## Theorem 0 (Correspondence Form)
 
 Let
@@ -150,14 +119,34 @@ $$
 
 The TRI representation therefore acts as the minimal spectral-analysis submodule derived from the SID decomposition.
 
+## Definition 1 (RDG/PED Generator)
 
+Let
 
+$$
+A(X,\omega,\gamma) = 
+\begin{bmatrix} 
+X & -\omega \\ 
+\omega & -\gamma 
+\end{bmatrix}
+$$
 
+with $X,\omega,\gamma\in\mathbb{R}$.
 
+Define the standard spectral invariants
 
+$$
+T:={tr}(A)=X-\gamma,\qquad
+P_{\det}:=\det(A)=\omega^2-X\gamma,
+$$
 
+where $P_{\det}$ denotes the determinant invariant of the operator.
 
+The characteristic polynomial is
 
+$$
+\chi(\lambda)=\lambda^2-T\lambda+P_{\det}=\lambda^2-(X-\gamma)\lambda+(\omega^2-X\gamma).
+$$
 
 ---
 
