@@ -24,7 +24,11 @@ Therefore: the exceptional-point locus is the SID balance manifold at which the 
 Let
 
 $$
-A(X,\omega,\gamma)=\begin{bmatrix}X&-\omega\\\omega&-\gamma\end{bmatrix}
+A(X,\omega,\gamma) = 
+\begin{bmatrix} 
+X & -\omega \\ 
+\omega & -\gamma 
+\end{bmatrix}
 $$
 
 with $X,\omega,\gamma\in\mathbb{R}$.
