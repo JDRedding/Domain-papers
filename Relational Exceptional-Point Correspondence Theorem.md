@@ -50,6 +50,117 @@ $$
 
 ---
 
+## Theorem 0 (Correspondence Form)
+
+Let
+
+$$
+S:=X,\qquad I:=\omega,\qquad D:=-\gamma.
+$$
+
+Define the derived spectral coordinates
+
+$$
+T:=S+D,
+\qquad
+R:=S-D.
+$$
+
+Then the determinant invariant and discriminant are
+
+$$
+P_{\det}=I^2+SD,
+$$
+
+and
+
+$$
+\Delta=R^2-4I^2.
+$$
+
+Consequently,
+
+$$
+\lambda_\pm = \frac{T\pm\sqrt{\Delta}}{2} =
+\frac{T\pm\sqrt{R^2-4I^2}}{2}.
+$$
+
+The exceptional-point condition is
+
+$$
+\mathrm{EP}
+\iff
+\Delta=0
+\iff
+R^2=4I^2
+\iff
+S-D=\pm2I.
+$$
+
+Equivalently,
+
+$$
+\text{mode separation} =
+2\times
+\text{interaction}.
+$$
+
+Therefore the spectral content of the RDG/PED generator is completely characterized by the correspondence
+
+$$
+\begin{aligned}
+\text{Trace:}\quad &T=S+D,\\
+\text{Relation:}\quad &R=S-D,\\
+\text{Interaction:}\quad &I,\\
+\text{Determinant Invariant:}\quad &P_{\det}=I^2+SD,\\
+\text{Discriminant:}\quad &\Delta=R^2-4I^2.
+\end{aligned}
+$$
+
+Thus the exceptional-point locus is the SID balance manifold at which the structural-dynamic separation coordinate exactly matches twice the interaction coordinate, causing the two spectral modes to coalesce into a single repeated eigenvalue.
+
+### TRI Correspondence
+
+$$
+\text{SID}
+\quad\longrightarrow\quad
+\text{TRI}
+\quad\longrightarrow\quad
+\text{Spectrum}
+$$
+
+```text
+SID          TRI                   Spectrum
+--------------------------------------------
+Structure -> Trace            ->    λ+
+Interaction -> Relation       ->    λ-
+Dynamics  -> Invariant        ->    Δ
+                                    EP
+```
+
+with
+
+$$
+T=S+D,
+\qquad
+R=S-D,
+\qquad
+P_{\det}=I^2+SD.
+$$
+
+The TRI representation therefore acts as the minimal spectral-analysis submodule derived from the SID decomposition.
+
+
+
+
+
+
+
+
+
+
+---
+
 ## Theorem 1 (Spectrum)
 
 The eigenvalues of $A$ are
