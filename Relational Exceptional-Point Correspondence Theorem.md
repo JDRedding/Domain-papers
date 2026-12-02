@@ -21,7 +21,7 @@ $$
 \text{EP}\iff\Delta=0\iff R^2=4I^2\iff S-D=\pm 2I.
 $$
 
-Therefore, the exceptional-point locus is the SID balance manifold at which the structural-dynamic separation coordinate exactly matches twice the interaction coordinate, causing the two spectral modes to collapse into a single repeated eigenvalue. This establishes the exceptional point as a representation-independent balance condition across SID, TRI, and spectral coordinates. The TRI submodule does not replace spectral analysis; it provides the relational construction path that produces the operator on which spectral analysis acts.
+Therefore, the exceptional-point locus is the SID balance manifold at which the structural-dynamic separation coordinate exactly matches twice the interaction coordinate, causing the two spectral modes to collapse into a single repeated eigenvalue. This establishes the exceptional point as a representation-independent balance condition across SID, TRI, and spectral coordinates. The theorem does not replace spectral analysis; it provides the relational construction path that produces the operator on which spectral analysis acts.
 
 ## Theorem 0 (Correspondence Form)
 
