@@ -390,7 +390,7 @@ Power contributes to the determinant invariant, but the two are not identical.
 
 ---
 
-# Appendix A: Structural Standing and Specialization of $X$
+# Appendix A: Structural Standing and $X$ Specialization
 
 The parameter $X$ acts as a free structural standing.
 
