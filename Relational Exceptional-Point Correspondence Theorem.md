@@ -430,9 +430,7 @@ Therefore:
 
 The exceptional-point locus is the SID balance manifold at which the structural-dynamic separation coordinate exactly matches twice the interaction coordinate, causing the two spectral modes to collapse into a single repeated eigenvalue.
 
-
-# Appendix A
-# Structural Standing and Specialization of X
+# Appendix A: Structural Standing and Specialization of X
 
 ## A.1 Overview
 
