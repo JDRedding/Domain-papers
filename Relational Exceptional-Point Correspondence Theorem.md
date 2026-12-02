@@ -1,457 +1,311 @@
-# Relational Exceptional-Point Correspondence Theorem
+# Relational Exceptional-Point Correspondence Theorem  
 *Trace Relational Invariant* (Spectral Analysis Submodule)
+
+$$
+\begin{align\*}
+\text{Trace:}&\quad T=S+D\\
+\text{Relation:}&\quad R=S-D\\
+\text{Interaction:}&\quad I\\
+\text{Determinant Invariant:}&\quad P_{\det}=I^2+SD\\
+\text{Discriminant:}&\quad\Delta=R^2-4I^2
+\end{align\*}
+$$
+
+and
+
+$$
+\text{EP}\iff\Delta=0\iff R^2=4I^2\iff S-D=\pm 2I.
+$$
+
+Therefore: the exceptional-point locus is the SID balance manifold at which the structural-dynamic separation coordinate exactly matches twice the interaction coordinate, causing the two spectral modes to collapse into a single repeated eigenvalue.
 
 ## Definition 1 (RDG/PED Generator)
 
 Let
 
-```text
-A(X,ω,γ)
-=
-[ X   -ω ]
-[ ω   -γ ]
-```
+$$
+A(X,\omega,\gamma)=\begin{bmatrix}X&-\omega\\\omega&-\gamma\end{bmatrix}
+$$
 
-with
-
-```text
-X,ω,γ ∈ R.
-```
+with $X,\omega,\gamma\in\mathbb{R}$.
 
 Define the standard spectral invariants
 
-```text
-T := tr(A)  = X − γ
+$$
+T:=\operatorname{tr}(A)=X-\gamma,\qquad
+P_{\det}:=\det(A)=\omega^2-X\gamma,
+$$
 
-P_det := det(A) = ω² − Xγ
-```
-
-where `P_det` denotes the determinant invariant of the operator.
+where $P_{\det}$ denotes the determinant invariant of the operator.
 
 The characteristic polynomial is
 
-```text
-χ(λ)
-=
-λ² − Tλ + P_det
-=
-λ² − (X−γ)λ + (ω²−Xγ).
-```
+$$
+\chi(\lambda)=\lambda^2-T\lambda+P_{\det}=\lambda^2-(X-\gamma)\lambda+(\omega^2-X\gamma).
+$$
 
 ---
 
-# Theorem 1 (Spectrum)
+## Theorem 1 (Spectrum)
 
-The eigenvalues of A are
+The eigenvalues of $A$ are
 
-```text
-λ±
-=
-[T ± √Δ]/2
-```
+$$
+\lambda_\pm=\frac{T\pm\sqrt{\Delta}}{2},
+$$
 
 where
 
-```text
-Δ
-=
-(X + γ)² − 4ω².
-```
+$$
+\Delta=(X+\gamma)^2-4\omega^2.
+$$
 
 Equivalently,
 
-```text
-λ±
-=
-[(X−γ) ± √((X+γ)²−4ω²)]/2.
-```
+$$
+\lambda_\pm=\frac{(X-\gamma)\pm\sqrt{(X+\gamma)^2-4\omega^2}}{2}.
+$$
 
 ---
 
-# Theorem 2 (Exceptional Point Condition)
+## Theorem 2 (Exceptional Point Condition)
 
-The eigenvalues coalesce iff
+The eigenvalues coalesce if and only if
 
-```text
-Δ = 0.
-```
+$$
+\Delta=0.
+$$
 
 Equivalently,
 
-```text
-(X + γ)² = 4ω²
-```
-
-or
-
-```text
-X + γ = ±2ω.
-```
+$$
+(X+\gamma)^2=4\omega^2\qquad\text{or}\qquad X+\gamma=\pm 2\omega.
+$$
 
 ---
 
-# EP Locus
+## EP Locus
 
 The exceptional-point locus is the union of two planes in parameter space:
 
-```text
-ω =  (X + γ)/2
+$$
+\omega=\frac{X+\gamma}{2},\qquad
+\omega=-\frac{X+\gamma}{2}.
+$$
 
-ω = −(X + γ)/2.
-```
-
-These planes intersect at the origin and form the complete EP manifold for the system.
+These planes intersect along the line $\omega=0$, $\gamma=-X$ and form the complete EP manifold for the system.
 
 ---
 
-# Trace–EP Coordinates
+## Trace–EP Coordinates
 
 Define
 
-```text
-T := X − γ
-R := X + γ.
-```
+$$
+T:=X-\gamma,\qquad R:=X+\gamma.
+$$
 
 Then
 
-```text
-X = (T + R)/2
-
-γ = (R − T)/2.
-```
+$$
+X=\frac{T+R}{2},\qquad\gamma=\frac{R-T}{2}.
+$$
 
 The spectrum becomes
 
-```text
-λ±
-=
-[T ± √(R² − 4ω²)]/2.
-```
+$$
+\lambda_\pm=\frac{T\pm\sqrt{R^2-4\omega^2}}{2}.
+$$
 
 The EP condition becomes
 
-```text
-R² = 4ω²
-```
-
-or
-
-```text
-R = ±2ω.
-```
+$$
+R^2=4\omega^2\qquad\text{or}\qquad R=\pm 2\omega.
+$$
 
 ---
 
-# SID Representation
+## SID Representation
 
 Define
 
-```text
-S := X
-I := ω
-D := −γ.
-```
+$$
+S:=X,\qquad I:=\omega,\qquad D:=-\gamma.
+$$
 
 Then
 
-```text
-T = S + D
-
-R = S − D.
-```
+$$
+T=S+D,\qquad R=S-D.
+$$
 
 The discriminant becomes
 
-```text
-Δ
-=
-(S − D)² − 4I².
-```
+$$
+\Delta=(S-D)^2-4I^2.
+$$
 
 Therefore
 
-```text
-EP
-⇔ Δ = 0
-
-⇔ (S − D)² = 4I²
-
-⇔ S − D = ±2I.
-```
+$$
+\text{EP}\iff\Delta=0\iff(S-D)^2=4I^2\iff S-D=\pm 2I.
+$$
 
 ---
 
-# PED Representation
+## PED Representation
 
 Define
 
-```text
-P_PED := ω
-E := γ
-Dynamics := λ±.
-```
+$$
+P_{\mathrm{PED}}:=\omega,\qquad E:=\gamma,\qquad\text{Dynamics}:=\lambda_\pm.
+$$
 
 Then
 
-```text
-Δ
-=
-(X + E)² − 4P_PED².
-```
+$$
+\Delta=(X+E)^2-4P_{\mathrm{PED}}^2.
+$$
 
 Hence
 
-```text
-EP
-⇔ (X + E)² = 4P_PED².
-```
+$$
+\text{EP}\iff(X+E)^2=4P_{\mathrm{PED}}^2.
+$$
 
 The dynamic modes are
 
-```text
-λ±
-=
-[(X − E)
- ± √((X + E)² − 4P_PED²)]/2.
-```
+$$
+\lambda_\pm=\frac{(X-E)\pm\sqrt{(X+E)^2-4P_{\mathrm{PED}}^2}}{2}.
+$$
 
 ---
 
-# Spectral Inversion
+## Spectral Inversion
 
 Let
 
-```text
-s := λ+ + λ−
-
-p := λ+λ−.
-```
+$$
+s:=\lambda_++\lambda_-,\qquad p:=\lambda_+\lambda_-.
+$$
 
 Then
 
-```text
-γ = X − s
+$$
+\gamma=X-s,\qquad\omega^2=p+X^2-sX.
+$$
 
-ω² = p + X² − sX.
-```
+Thus the map
 
-Thus
+$$
+\{X,\gamma,\omega\}\to\{s,p\}
+$$
 
-```text
-{X,γ,ω}
-→
-{s,p}
-```
-
-maps
-
-```text
-3 geometric parameters
-```
-
-to
-
-```text
-2 spectral invariants
-```
-
-leaving
-
-```text
-1 free reconstruction parameter.
-```
-
-Hence the inverse spectral problem produces a one-parameter reconstruction family.
+sends three geometric parameters to two spectral invariants, leaving one free reconstruction parameter. The inverse spectral problem therefore produces a one-parameter reconstruction family.
 
 ---
 
-# RDG Interpretation
+## RDG Interpretation
 
 Define the SID-derived spectral coordinates
 
-```text
-T = S + D
-R = S − D
-I = Interaction.
-```
+$$
+T=S+D,\qquad R=S-D,\qquad I=\text{Interaction}.
+$$
 
 Then
 
-```text
-Δ
-=
-R² − 4I².
-```
+$$
+\Delta=R^2-4I^2.
+$$
 
 The exceptional-point manifold is
 
-```text
-R² = 4I².
+$$
+R^2=4I^2,
+$$
+
+or equivalently, “mode separation $=2\times$ interaction.”
+
+---
+
+## Spectral Analysis Submodule (TRI)
+
+This theorem does not introduce a new top-level RDG ontology. Rather, it exposes a spectral-analysis submodule derived from SID/PED:
+
 ```
-
-Equivalently,
-
-```text
-mode separation
-=
-2 × interaction.
-```
-
----
-
-# Spectral Analysis Submodule (TRI)
-
-This theorem does not introduce a new top-level RDG ontology.
-
-Rather, it exposes a spectral-analysis submodule derived from SID/PED.
-
-```text
-SID
----
-Structure
-Interaction
-Dynamics
-
-↓
-
-TRI
----
-Trace
-Relation
-Invariant
-
-↓
-
-Spectrum
----
-λ+
-λ−
-Δ
-EP
+SID          →    TRI              →    Spectrum
+Structure         Trace                  λ₊
+Interaction       Relation               λ₋
+Dynamics          Invariant              Δ, EP
 ```
 
 where
 
-```text
-Trace:
-T = X − γ
-
-Relation:
-R = X + γ
-
-Invariant:
-P_det = ω² − Xγ.
-```
+$$
+\text{Trace: }T=X-\gamma,\qquad
+\text{Relation: }R=X+\gamma,\qquad
+\text{Invariant: }P_{\det}=\omega^2-X\gamma.
+$$
 
 The spectrum is then determined by
 
-```text
-λ±
-=
-[T ± √(T² − 4P_det)]/2.
-```
+$$
+\lambda_\pm=\frac{T\pm\sqrt{T^2-4P_{\det}}}{2},
+$$
 
-while exceptional-point structure is determined by
+while the exceptional-point structure is determined by
 
-```text
-Δ
-=
-R² − 4I².
-```
+$$
+\Delta=R^2-4I^2.
+$$
 
 ---
 
-# Notation Convention (Provisional)
+## Notation Convention (Provisional)
 
 To avoid symbol collisions:
 
-```text
-P_PED
-=
-Power
+$$
+P_{\mathrm{PED}}=\text{Power},\qquad
+P_{\det}=\text{Determinant Invariant}.
+$$
 
-P_det
-=
-Determinant Invariant
-```
+These are distinct quantities:
 
-since
+$$
+P_{\mathrm{PED}}=\omega,\qquad
+P_{\det}=\omega^2-X\gamma=P_{\mathrm{PED}}^2-X\gamma.
+$$
 
-```text
-P_PED = ω
-
-P_det = ω² − Xγ.
-```
-
-These are distinct quantities.
-
-Power contributes to the determinant invariant, but they are not identical:
-
-```text
-P_det
-=
-P_PED² − Xγ.
-```
+Power contributes to the determinant invariant, but the two are not identical.
 
 ---
 
-# Correspondence Statement
+# Appendix A: Structural Standing and Specialization of $X$
 
-```text
-Trace:
-T = S + D
+The parameter $X$ acts as a free structural standing.
 
-Relation:
-R = S − D
+- When left symbolic, $\{s,p\}$ determine a one-parameter family of admissible operators.
+- When fixed ($X=X_0$), the remaining operator parameters are uniquely reconstructed from the spectrum.
 
-Interaction:
-I
+The exceptional-point manifold $X+\gamma=\pm 2\omega$ is translated but not altered. All SID identities, PED identities, spectral formulas, discriminant relations, and correspondence results remain unchanged.
 
-Determinant Invariant:
-P_det = I² + SD
-
-Discriminant:
-Δ = R² − 4I²
-```
-
-and
-
-```text
-EP
-⇔ Δ = 0
-
-⇔ R² = 4I²
-
-⇔ S − D = ±2I.
-```
-
-Therefore:
-
-The exceptional-point locus is the SID balance manifold at which the structural-dynamic separation coordinate exactly matches twice the interaction coordinate, causing the two spectral modes to collapse into a single repeated eigenvalue.
-
-# Appendix A: Structural Standing and Specialization of X
+Thus fixing $X$ specializes the theory but does not modify its algebraic structure.
 
 ## A.1 Overview
 
-The RDG/PED Exceptional-Point Correspondence Theorem is formulated for a free structural parameter
+The RDG/PED Exceptional-Point Correspondence Theorem is formulated for a free structural parameter $X\in\mathbb{R}$.
 
-```text
-X ∈ R.
-```
+Within the theorem, $X$ serves as the structural standing of the operator
 
-Within the theorem, `X` serves as the structural standing of the operator
+$$
+A(X,\omega,\gamma)=\begin{bmatrix}X&-\omega\\\omega&-\gamma\end{bmatrix}.
+$$
 
-```text
-A(X,ω,γ)
-=
-[ X   -ω ]
-[ ω   -γ ].
-```
+The spectral analysis does not require $X$ to be fixed. Consequently, the inversion problem possesses one remaining degree of freedom.
 
-The spectral analysis does not require `X` to be fixed. Consequently, the inversion problem possesses one remaining degree of freedom.
-
-Fixing `X` to a concrete real value does not alter the algebraic structure of any theorem in this document. It merely specializes the family to a particular structural standing.
+Fixing $X$ to a concrete real value does not alter the algebraic structure of any theorem in this document. It merely specializes the family to a particular structural standing.
 
 ---
 
@@ -459,63 +313,29 @@ Fixing `X` to a concrete real value does not alter the algebraic structure of an
 
 Given spectral invariants
 
-```text
-s := λ+ + λ−
-
-p := λ+λ−,
-```
+$$
+s:=\lambda_++\lambda_-,\qquad p:=\lambda_+\lambda_-,
+$$
 
 the inverse relations are
 
-```text
-γ  = X − s
+$$
+\gamma=X-s,\qquad\omega^2=p+X^2-sX.
+$$
 
-ω² = p + X² − sX.
-```
-
-As long as `X` remains symbolic, the spectrum reconstructs a one-parameter family
-
-```text
-(X,γ,ω).
-```
-
-Thus
-
-```text
-{s,p}
-```
-
-determine a family of admissible operators rather than a unique operator.
-
-The free parameter is precisely the structural standing `X`.
+As long as $X$ remains symbolic, the spectrum reconstructs a one-parameter family $(X,\gamma,\omega)$. Thus $\{s,p\}$ determine a family of admissible operators rather than a unique operator. The free parameter is precisely the structural standing $X$.
 
 ---
 
-## A.3 Specialization by Fixing X
+## A.3 Specialization by Fixing $X$
 
-Suppose a specific structural standing is chosen:
+Suppose a specific structural standing is chosen: $X=X_0$ with $X_0\in\mathbb{R}$. Then
 
-```text
-X = X₀
-```
+$$
+\gamma=X_0-s,\qquad\omega^2=p+X_0^2-sX_0.
+$$
 
-with
-
-```text
-X₀ ∈ R.
-```
-
-Then
-
-```text
-γ  = X₀ − s
-
-ω² = p + X₀² − sX₀.
-```
-
-The reconstruction becomes unique (up to the sign choice of ω if ω itself rather than ω² is sought).
-
-The extra degree of freedom has been removed by specifying the structural standing.
+The reconstruction becomes unique (up to the sign choice of $\omega$ if $\omega$ itself rather than $\omega^2$ is sought). The extra degree of freedom has been removed by specifying the structural standing.
 
 ---
 
@@ -523,47 +343,23 @@ The extra degree of freedom has been removed by specifying the structural standi
 
 The EP condition remains
 
-```text
-(X + γ)² = 4ω².
-```
+$$
+(X+\gamma)^2=4\omega^2.
+$$
 
 Hence
 
-```text
-ω_EP
-=
-|X + γ|/2.
-```
+$$
+\omega_{\mathrm{EP}}=\frac{|X+\gamma|}{2}.
+$$
 
-When
+When $X=0$ this reduces to $\omega_{\mathrm{EP}}=|\gamma|/2$, and for the positive branch commonly used, $\omega_{\mathrm{EP}}=\gamma/2$.
 
-```text
-X = 0
-```
+A nonzero structural standing therefore shifts the location of the exceptional-point planes. The geometry changes location but not form. The EP manifold remains
 
-this reduces to
-
-```text
-ω_EP
-=
-|γ|/2,
-```
-
-and for the positive branch commonly used,
-
-```text
-ω_EP = γ/2.
-```
-
-A nonzero structural standing therefore shifts the location of the exceptional-point planes.
-
-The geometry changes location but not form.
-
-The EP manifold remains
-
-```text
-X + γ = ±2ω.
-```
+$$
+X+\gamma=\pm 2\omega.
+$$
 
 ---
 
@@ -571,49 +367,23 @@ X + γ = ±2ω.
 
 The SID decomposition is
 
-```text
-S := X
+$$
+S:=X,\qquad I:=\omega,\qquad D:=-\gamma.
+$$
 
-I := ω
+When $X\neq 0$, the structural component is nonzero ($S\neq 0$). The SID system therefore possesses explicit structural pressure. The identities
 
-D := −γ.
-```
+$$
+T=S+D,\qquad R=S-D
+$$
 
-When
+remain unchanged. Likewise,
 
-```text
-X ≠ 0,
-```
+$$
+\Delta=(S-D)^2-4I^2
+$$
 
-the structural component is nonzero:
-
-```text
-S ≠ 0.
-```
-
-The SID system therefore possesses explicit structural pressure.
-
-The identities
-
-```text
-T = S + D
-
-R = S − D
-```
-
-remain unchanged.
-
-Likewise,
-
-```text
-Δ
-=
-(S − D)² − 4I²
-```
-
-remains unchanged.
-
-Only the numerical location of the balance manifold changes.
+remains unchanged. Only the numerical location of the balance manifold changes.
 
 ---
 
@@ -621,47 +391,17 @@ Only the numerical location of the balance manifold changes.
 
 The trace–EP coordinates are
 
-```text
-T := X − γ
+$$
+T:=X-\gamma,\qquad R:=X+\gamma.
+$$
 
-R := X + γ.
-```
+Once $X$ and $\gamma$ are assigned concrete values, $T$ and $R$ become ordinary numerical coordinates. The exceptional-point condition remains
 
-Once
+$$
+R=\pm 2I.
+$$
 
-```text
-X
-```
-
-and
-
-```text
-γ
-```
-
-are assigned concrete values,
-
-```text
-T
-```
-
-and
-
-```text
-R
-```
-
-become ordinary numerical coordinates.
-
-The exceptional-point condition remains
-
-```text
-R = ±2I.
-```
-
-The balance law is unchanged.
-
-Only the coordinate location of the balance surface is changed.
+The balance law is unchanged. Only the coordinate location of the balance surface is changed.
 
 ---
 
@@ -669,71 +409,35 @@ Only the coordinate location of the balance surface is changed.
 
 The PED decomposition
 
-```text
-P_PED := ω
+$$
+P_{\mathrm{PED}}:=\omega,\qquad E:=\gamma,\qquad\text{Dynamics}:=\lambda_\pm
+$$
 
-E := γ
+is unaffected by fixing $X$. The discriminant remains
 
-Dynamics := λ±
-```
-
-is unaffected by fixing `X`.
-
-The discriminant remains
-
-```text
-Δ
-=
-(X + E)² − 4P_PED².
-```
+$$
+\Delta=(X+E)^2-4P_{\mathrm{PED}}^2.
+$$
 
 The dynamic modes remain
 
-```text
-λ±
-=
-[(X − E)
- ± √((X + E)² − 4P_PED²)]/2.
-```
+$$
+\lambda_\pm=\frac{(X-E)\pm\sqrt{(X+E)^2-4P_{\mathrm{PED}}^2}}{2}.
+$$
 
-No PED correspondence is altered.
-
-Only the specific field configuration is fixed.
+No PED correspondence is altered. Only the specific field configuration is fixed.
 
 ---
 
 ## A.8 Invariance of the Correspondence Theorem
 
-Fixing `X` changes none of the formal identities:
+Fixing $X$ changes none of the formal identities:
 
-```text
-Spectrum:
-λ± = [T ± √Δ]/2
-```
-
-```text
-SID:
-S=X
-I=ω
-D=−γ
-```
-
-```text
-PED:
-P_PED=ω
-E=γ
-Dynamics=λ±
-```
-
-```text
-Discriminant:
-Δ = R² − 4I²
-```
-
-```text
-EP:
-R² = 4I².
-```
+- Spectrum: $\lambda_\pm=[T\pm\sqrt{\Delta}]/2$
+- SID: $S=X$, $I=\omega$, $D=-\gamma$
+- PED: $P_{\mathrm{PED}}=\omega$, $E=\gamma$, Dynamics $=\lambda_\pm$
+- Discriminant: $\Delta=R^2-4I^2$
+- EP: $R^2=4I^2$
 
 All theorem statements remain valid.
 
@@ -741,78 +445,8 @@ All theorem statements remain valid.
 
 ## A.9 Structural Interpretation
 
-The case
+The case $X=0$ represents the original carrier with no structural self-standing on the structural projector. The case $X\neq 0$ represents a structurally deformed carrier. The deformation does not modify the SID/PED correspondence; it merely translates the balance manifold within parameter space.
 
-```text
-X = 0
-```
+Consequently, $X=0$ and $X\neq 0$ belong to the same correspondence class. They differ only by the chosen structural standing.
 
-represents the original carrier with no structural self-standing on the structural projector.
 
-The case
-
-```text
-X ≠ 0
-```
-
-represents a structurally deformed carrier.
-
-The deformation does not modify the SID/PED correspondence.
-
-It merely translates the balance manifold within parameter space.
-
-Consequently,
-
-```text
-X = 0
-```
-
-and
-
-```text
-X ≠ 0
-```
-
-belong to the same correspondence class.
-
-They differ only by the chosen structural standing.
-
----
-
-## A.10 Summary
-
-The parameter
-
-```text
-X
-```
-
-acts as a free structural standing.
-
-When left symbolic:
-
-```text
-{s,p}
-```
-
-determine a one-parameter family of admissible operators.
-
-When fixed:
-
-```text
-X = X₀,
-```
-
-the remaining operator parameters are uniquely reconstructed from the spectrum.
-
-The exceptional-point manifold,
-
-```text
-X + γ = ±2ω,
-```
-
-is translated but not altered.
-
-All SID identities, PED identities, spectral formulas, discriminant relations, and correspondence results remain unchanged.
-
-Thus fixing `X` specializes the theory but does not modify its algebraic structure.
