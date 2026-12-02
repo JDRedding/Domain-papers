@@ -1,7 +1,7 @@
 # Relational Exceptional-Point Correspondence Theorem  
 *Trace Relational Invariant* (Spectral Analysis Submodule)
 
-The Relational Exceptional-Point Correspondence Theorem establishes an explicit correspondence between the SID representation (Structure, Interaction, Dynamics), the TRI spectral representation (Trace, Relation, Invariant), and the spectral invariants of a bipolar generator.
+The Relational Exceptional-Point Correspondence Theorem establishes an explicit correspondence between the SID representation (Structure, Interaction, Dynamics), the TRI spectral representation (Trace, Relation, Invariant), and the spectral invariants of a bipolar generator. Within the relational framework, the underlying 2×2 generator is not taken as a primitive object but is obtained through relational completion. The theorem then provides the spectral analysis of that generated operator and transports exceptional-point structure between its relational, spectral, and field representations.
 
 The theorem transports exceptional-point structure between these representations through a constructive change of coordinates that preserves trace, determinant, discriminant, and spectral coalescence. Under this correspondence, the exceptional-point locus appears as a representation-independent balance condition, allowing exceptional-point geometry to be expressed directly in relational coordinates.
 
