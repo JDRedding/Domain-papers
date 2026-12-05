@@ -45,7 +45,9 @@ The fundamental structural claim is:
 
     System_A --(interaction/relation)-- System_B
 
-The observable event remains fixed, while its interpretation and state assignment depend upon the relational framework through which it is described. RQM therefore becomes less a claim about quantum mechanics specifically and more a claim about the form of physical description itself: reality is accessed through relations, not from a privileged external viewpoint. 
+The relation is primary; the state assignment is secondary and observer-dependent. The observable event remains fixed, while its interpretation and state assignment depend upon the relational framework through which it is described
+
+Observable events may be shared, but their description depends upon the relational context through which they are observed. RQM therefore becomes less a claim about quantum mechanics specifically and more a claim about the form of physical description itself: reality is accessed through relations rather than from a privileged external viewpoint.
 
 ## Future Work 
 Open questions include: 
