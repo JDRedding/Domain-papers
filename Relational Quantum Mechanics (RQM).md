@@ -49,6 +49,10 @@ The relation is primary; the state assignment is secondary and observer-dependen
 
 Observable events may be shared, but their description depends upon the relational context through which they are observed. RQM therefore becomes less a claim about quantum mechanics specifically and more a claim about the form of physical description itself: reality is accessed through relations rather than from a privileged external viewpoint.
 
+From a broader relational perspective, RQM operates within the existing formalism of quantum mechanics and seeks to interpret its meaning. More general relational frameworks seek to explain why relational descriptions arise in the first place and whether similar principles extend beyond quantum theory.
+
+In this sense, RQM may be viewed as a relational interpretation of quantum mechanics, whereas broader relational frameworks investigate the generators from which relational descriptions themselves emerge.
+
 ## Future Work 
 Open questions include: 
 - Formal mechanisms for inter-observer consistency.
