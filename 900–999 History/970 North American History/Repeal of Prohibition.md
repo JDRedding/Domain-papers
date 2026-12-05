@@ -43,6 +43,36 @@ Several factors contributed to repeal:
 - Pressure during the **Great Depression** to restore alcohol-related jobs and generate tax revenue.
 - President **Franklin D. Roosevelt's** 1932 campaign support for repeal, which accelerated congressional action.
 
+## Analysis
+
+S:
+18th Amendment, 
+Volstead Act, 
+Federal enforcement apparatus
+ 
+I:
+Citizens, 
+Businesses, 
+Local governments, 
+Criminal organizations
+ 
+D:
+Bootlegging, 
+Evasion, 
+Black markets, 
+Political pressure, 
+Economic adaptation
+
+##  Interpretation
+
+Using the mathematical archeology square:
+
+M = Moral objective : F = Functional outcome
+ 
+Prohibition:
+ 
+M+ : reduce alcoholism : F- : ineffective implementation
+
 ## Aftermath
 
 With repeal, states regained control over alcohol regulation. Some states remained "dry" for many years afterward. **Mississippi**, for example, did not officially end statewide prohibition until **1966**.
