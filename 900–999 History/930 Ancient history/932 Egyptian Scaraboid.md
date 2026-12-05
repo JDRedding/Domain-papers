@@ -1,5 +1,6 @@
 # Egyptian Scaraboid
 - 932 History of Ancient Egypt
+- 736.8 Glyptic arts and seals
 
 **Definition.** A **scaraboid** is an amulet shaped like a scarab beetle but simplified, lacking the beetle's anatomical details such as legs, head, and wing cases. The flat base carries engraved text or images, including names, deities, sacred emblems, and floral motifs. Scaraboids served as protective charms, personal or administrative seals, and symbols of rebirth.
 
@@ -36,12 +37,6 @@ Small personal scaraboids typically measure approximately **10-20 mm** in length
 | Circular scaraboid with lotus motif | Faience; lotus decoration | c. 1570-1075 BC (New Kingdom) |
 | Dark stone scaraboids with intricate carving and metallic sheen | Stone | c. 1400-1200 BC |
 | Glazed scaraboid with face motif and floral base | Steatite; face and floral decoration | c. 1650-1550 BC |
-
-## Classification
-
-**Dewey Decimal Classification:** **932** (Ancient Egypt)
-
-**Secondary Classification:** **736.8** (Glyptic arts and seals)
 
 ## Notes
 
