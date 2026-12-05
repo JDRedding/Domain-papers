@@ -33,5 +33,23 @@ Recent critiques argue that RQM may not fully resolve the conceptual issues it s
 
 4. **Quantum correlation debates:** Critics dispute whether observer-relativity alone is sufficient to account for all quantum correlations while preserving locality.
 
+## Relationalist Interpretations
 
+Using the relational framework, RQM can be understood as a particular answer to the question of how physical facts are established and maintained across interacting systems.
 
+### Structure
+
+RQM replaces intrinsic state descriptions with relational state descriptions. A system does not possess a fully observer-independent state; instead, state assignments emerge through interactions between systems.
+
+The fundamental structural claim is:
+
+    System_A --(interaction/relation)-- System_B
+
+The observable event remains fixed, while its interpretation and state assignment depend upon the relational framework through which it is described. RQM therefore becomes less a claim about quantum mechanics specifically and more a claim about the form of physical description itself: reality is accessed through relations, not from a privileged external viewpoint. 
+
+## Future Work 
+Open questions include: 
+- Formal mechanisms for inter-observer consistency.
+- The status of observer-independent invariants.
+- Whether relational descriptions can be generalized beyond quantum theory.
+- The relationship between RQM and broader relational frameworks, relational geometry, and observer-free formulations of physical law.
