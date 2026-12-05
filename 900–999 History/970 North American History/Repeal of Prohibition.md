@@ -43,35 +43,140 @@ Several factors contributed to repeal:
 - Pressure during the **Great Depression** to restore alcohol-related jobs and generate tax revenue.
 - President **Franklin D. Roosevelt's** 1932 campaign support for repeal, which accelerated congressional action.
 
-## Analysis
+## Analysis 
 
+### Structural Decomposition
+
+```text
 S:
-18th Amendment, 
-Volstead Act, 
+18th Amendment
+Volstead Act
 Federal enforcement apparatus
 
 I:
-Citizens, 
-Businesses, 
-Local governments, 
+Citizens
+Businesses
+Local governments
 Criminal organizations
 
 D:
-Bootlegging, 
-Evasion, 
-Black markets, 
-Political pressure, 
+Bootlegging
+Evasion
+Black markets
+Political pressure
 Economic adaptation
+```
 
-##  Interpretation
+The intended structure was straightforward:
 
-Using the mathematical archeology square:
+```text
+S -> Reduced alcohol consumption
+```
 
-M = Moral objective : F = Functional outcome
- 
-Prohibition:
- 
-M+ : reduce alcoholism : F- : ineffective implementation
+However, interaction generated a different dynamical trajectory:
+
+```text
+S × I -> D'
+```
+
+where:
+
+```text
+D' =
+organized crime
+illegal distribution networks
+tax revenue losses
+enforcement costs
+public resistance
+```
+
+The longer Prohibition persisted, the more residual mismatch accumulated between intended outcomes and observed outcomes.
+
+### Mathematical Archeology Interpretation
+
+Using the Mathematical Archeology Square:
+
+```text
+M = Moral objective
+F = Functional outcome
+```
+
+Prohibition can be represented as:
+
+```text
+M+ : Reduce alcoholism
+F- : Ineffective implementation
+```
+
+The policy retained strong moral support among many advocates:
+
+```text
+P(M) > 0
+```
+
+yet increasingly negative practical outcomes emerged:
+
+```text
+P(F) < 0
+```
+
+This produced a growing tension between moral intention and functional performance.
+
+### Structural Recompilation
+
+As the mismatch accumulated, pressure increased for constitutional change:
+
+```text
+18th Amendment
+        ↓
+Residual accumulation
+        ↓
+Political realignment
+        ↓
+21st Amendment
+```
+
+The repeal can therefore be interpreted as a recompilation of the governing structure rather than merely a reversal of policy.
+
+### Coarse Perspective
+
+Modern summaries often state:
+
+```text
+"Prohibition failed."
+```
+
+This is a coarse contraction.
+
+Many distinct causal channels are compressed into a single conclusion:
+
+```text
+bootlegging
+organized crime
+public dissatisfaction
+court burdens
+enforcement expense
+state resistance
+economic pressures
+changing political coalitions
+```
+
+The historical result preserves the aggregate judgment while discarding much of the underlying relational detail.
+
+### Relations
+The repeal of Prohibition occurred when accumulated residual mismatch between constitutional structure (S) and observed social dynamics (I,D) reached a level that could no longer be stabilized within the existing framework, producing a constitutional recompilation through the 21st Amendment.
+
+In relational terms:
+
+```text
+Standing Form
+      ↓
+Residual Accumulation
+      ↓
+Loss of Stability
+      ↓
+Structural Recompilation
+```
 
 ## Aftermath
 
