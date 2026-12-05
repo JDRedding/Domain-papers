@@ -1,0 +1,362 @@
+RDG COPERNICUS LIMIT
+====================
+
+CORE CLAIM
+
+    NO LOCATION
+
+    Location is derived, not fundamental.
+
+    Relations -> Geometry
+    NOT
+
+    Geometry -> Relations
+
+
+FUNDAMENTAL TYPES
+=================
+
+    Entity
+        e_i
+
+    Relation
+        r_ij
+
+    Relation Set
+        R = { r_ij }
+
+    Relational Graph
+        G = (V,E)
+
+        V = entities
+        E = relations
+
+    Structure Space
+        S
+
+    Interaction Space
+        I
+
+    Dynamics Space
+        D
+
+    State Repository
+        Q
+
+    Transform Operator
+        Xi
+
+    Reconstruction Operator
+        Gamma
+
+    Representation Class
+        Omega
+
+
+PRIMITIVE OBJECTS
+=================
+
+    Fundamental:
+        R
+        G
+        SID
+        Q
+        Xi
+        Gamma
+
+    Non-Fundamental:
+        location
+        position
+        distance
+        frame
+        coordinate
+        metric
+        manifold
+
+
+AXIOM 0
+========
+
+    There exists no fundamental location.
+
+    not exists p_fundamental
+
+    p is not primitive.
+
+
+AXIOM 1
+========
+
+    Relations are ontologically prior.
+
+    R < p
+
+    Read:
+
+        Relations precede location.
+
+
+AXIOM 2
+========
+
+    All location is reconstructed.
+
+    p_eff = Gamma(R)
+
+    where
+
+        p_eff = effective location
+        Gamma = reconstruction operator
+        R     = relational structure
+
+
+AXIOM 3
+========
+
+    Geometry is reconstructed.
+
+    g_eff = Gamma_g(R)
+
+    where
+
+        g_eff = effective metric
+
+    More generally:
+
+        (M_eff, g_eff)
+            =
+        Gamma(R)
+
+    where
+
+        M_eff = effective manifold
+        g_eff = effective geometry
+
+
+AXIOM 4
+========
+
+    Distance is reconstructed.
+
+    d_eff(i,j)
+        =
+    Gamma_d(R)
+
+    Distance is an observable.
+
+    Distance is not primitive.
+
+
+AXIOM 5
+========
+
+    Frames are reconstructed.
+
+    F_eff
+        =
+    Gamma_F(R)
+
+    No preferred frame exists
+    prior to reconstruction.
+
+
+COPERNICUS LIMIT
+================
+
+    not exists p_fundamental
+
+    and
+
+    forall p_eff:
+
+        p_eff = Gamma(R)
+
+    Every location is derived.
+
+    No location is fundamental.
+
+
+REPRESENTATION EQUIVALENCE
+==========================
+
+    X1 ~ X2
+
+    iff
+
+    Gamma(X1)
+        =
+    Gamma(X2)
+
+    where
+
+        X1
+        X2
+
+    are different representations.
+
+    Physics lives in the equivalence class.
+
+    Omega
+        =
+    { X : Gamma(X) = R }
+
+
+SUBSTRATE INDEPENDENCE
+======================
+
+    Let
+
+        Sigma
+
+    be a substrate choice.
+
+    Examples:
+
+        manifold
+        quantum field
+        spin network
+        lattice
+        information graph
+
+    A relational invariant satisfies
+
+        Q(Sigma_1)
+            =
+        Q(Sigma_2)
+
+    for all admissible substrates.
+
+    Symbolically:
+
+        dQ/dSigma = 0
+
+    Interpretation:
+
+        Physics does not depend
+        on the chosen substrate.
+
+
+SID DECOMPOSITION
+=================
+
+    SID
+        =
+    (S,I,D)
+
+    S = Structure
+
+    I = Interaction
+
+    D = Dynamics
+
+
+Structure:
+
+    S = S(R)
+
+Interaction:
+
+    I = I(R)
+
+Dynamics:
+
+    D = D(R)
+
+Evolution:
+
+    D :
+        (S,I)
+            ->
+        (S',I')
+
+
+PED CORRESPONDENCE
+==================
+
+    PED
+        =
+    (P,E,D)
+
+    P = Power
+
+    E = Evaluation
+
+    D = Dynamics
+
+Correspondence:
+
+    SID <-> PED
+
+
+RDG EVOLUTION
+=============
+
+    Q(n+1)
+        =
+    Xi(Q(n))
+
+    where
+
+        Xi = transformation operator
+
+    and
+
+        Q stores relational standing,
+        memory,
+        residual structure.
+
+
+RECONSTRUCTION CHAIN
+====================
+
+    R
+        ->
+    Gamma
+        ->
+    p_eff
+        ->
+    g_eff
+        ->
+    M_eff
+
+    Relations
+        ->
+    Location
+        ->
+    Geometry
+        ->
+    Manifold
+
+
+MASTER RDG EQUATION
+===================
+
+    R
+        ->
+    Gamma
+        ->
+    (p_eff, g_eff, M_eff)
+
+    with
+
+        not exists p_fundamental
+
+    and
+
+        not exists M_fundamental
+
+
+ONE-LINE FORM
+=============
+
+    Location is not fundamental.
+
+    p_eff = Gamma(R)
+
+    Geometry is not fundamental.
+
+    (M_eff, g_eff) = Gamma(R)
+
+    Relation is fundamental.
+
+    R is primitive.
