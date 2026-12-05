@@ -49,13 +49,13 @@ S:
 18th Amendment, 
 Volstead Act, 
 Federal enforcement apparatus
- 
+
 I:
 Citizens, 
 Businesses, 
 Local governments, 
 Criminal organizations
- 
+
 D:
 Bootlegging, 
 Evasion, 
