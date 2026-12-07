@@ -689,3 +689,6 @@ AR(n)
 ```
 
 The dominant generators 2 and 3 establish the primary modular horizon 6. The horizon induces a natural six-fold partition. Residual primes survive exclusively through the channels 6k±1 and form the persistent arithmetic cores beyond direct 2-3 reduction.
+
+# EXTERNAL LINKS
+- JD Redding, "HEXAGONAL RELATIONAL LATTICE MODEL (RDG-Compatible Derived Form) CORE THESIS" https://x.com/JDRedding/status/2129644716417597866 12:30 PM · Dec 6, 2026
