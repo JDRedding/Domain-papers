@@ -741,3 +741,6 @@ Monster Symmetry
 ```
 
 ---
+
+# External links
+- JD Redding, DUAL RELATIONAL PROPAGATION FRAMEWORK ARITHMETIC CHAIN, [https://x.com/JDRedding/status/2129641348613681395]
