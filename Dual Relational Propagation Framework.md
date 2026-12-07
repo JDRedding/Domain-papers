@@ -176,7 +176,7 @@ The generators
 
 are treated as dominant arithmetic directions.
 
-RDG notation:
+Relational Dynamic Geometry notation:
 
 ```text
 2  -> MF
@@ -532,7 +532,7 @@ Monster Fixed Point
 
 ---
 
-# RDG Interpretation
+# RELATIONAL DYNAMIC GEOMETRY
 
 ## S : Structure
 
