@@ -1,6 +1,8 @@
 # HEXAGONAL RELATIONAL LATTICE MODEL (HRLM)
 ## Relational Dynamic Geometry-Compatible Derived Form
 
+The Hexagonal Relational Lattice Model (HRLM) emerged from the Relational Dynamic Geometry (RDG) research program and its associated Dual Relational Propagation Framework. The organizational structures presented here, including relation arity, arity spectra, residual spectra, survivor channels, and 2–3 reduction, were developed within that program and subsequently expressed in arithmetic form.
+
 ### STATUS
 
 This document separates:
