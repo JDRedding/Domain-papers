@@ -1,5 +1,9 @@
 # Bruhat-Tits Tree
 
+## Abstract
+
+The Bruhat-Tits tree is an infinite regular graph associated with the groups `PGL(2,K)` and `SL(2,K)` over a non-Archimedean local field `K`. Its vertices correspond to equivalence classes of lattices in `K²`, and its geometry encodes algebraic, arithmetic, and group-theoretic information. The tree provides one of the simplest examples of a building and serves as a discrete geometric model of negatively curved space.
+
 # Fundamental Variables
 
 | Symbol | Meaning |
@@ -65,10 +69,6 @@ The Bruhat-Tits tree is therefore a discrete, negatively curved, exponentially g
 $$
 \boxed{\deg(v)=q+1}
 $$
-
-## Abstract
-
-The Bruhat-Tits tree is an infinite regular graph associated with the groups `PGL(2,K)` and `SL(2,K)` over a non-Archimedean local field `K`. Its vertices correspond to equivalence classes of lattices in `K²`, and its geometry encodes algebraic, arithmetic, and group-theoretic information. The tree provides one of the simplest examples of a building and serves as a discrete geometric model of negatively curved space.
 
 ---
 
