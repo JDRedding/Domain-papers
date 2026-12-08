@@ -730,8 +730,7 @@ $$
 and
 
 $$
-\varepsilon
-> 0.
+\varepsilon > 0.
 $$
 
 ---
