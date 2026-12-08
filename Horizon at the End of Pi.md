@@ -1,4 +1,6 @@
 # The Horizon at the End of Pi
+*Every admitted prefix establishes a horizon. Expansion shifts the horizon. Expansion does not eliminate the horizon.*
+
 ## The Pi-Horizon Principle
 
 ### Abstract
