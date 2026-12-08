@@ -587,7 +587,7 @@ $$
 
 The visual similarity between a Bruhat-Tits tree, a hyperbolic tessellation, and a Convergental arises from a shared structural feature:
 
-**rapid recursive expansion.**
+$${rapid} {recursive} {expansion}.$$
 
 The mathematical distinction is that classical hyperbolic constructions leave at least one horizon open, whereas Convergentals explicitly bound both the large-scale and small-scale limits.
 
