@@ -580,3 +580,258 @@ p=11
 $$
 
 ---
+
+## Appendix: Convergentals, Bruhat-Tits Trees, and Hyperbolic Growth
+
+### Motivation
+
+The visual similarity between a Bruhat-Tits tree, a hyperbolic tessellation, and a Convergental arises from a shared structural feature:
+
+**rapid recursive expansion.**
+
+The mathematical distinction is that classical hyperbolic constructions leave at least one horizon open, whereas Convergentals explicitly bound both the large-scale and small-scale limits.
+
+---
+
+## Hyperbolic Growth
+
+For Euclidean space,
+
+$$
+|B(r)| \sim r^n
+$$
+
+where the volume of a ball grows polynomially with radius.
+
+For hyperbolic space,
+
+$$
+|B(r)| \sim e^{kr}
+$$
+
+for some curvature-dependent constant \(k>0\).
+
+Growth is exponential.
+
+---
+
+## Bruhat-Tits Trees
+
+A \((q+1)\)-regular Bruhat-Tits tree satisfies
+
+$$
+N(r) =
+(q+1)q^{r-1}
+$$
+
+for the number of vertices exactly distance \(r\) from a chosen root.
+
+The associated ball growth is
+
+$$
+|B(r)|
+\sim
+q^r =
+e^{r\log q}.
+$$
+
+Thus Bruhat-Tits trees exhibit the same exponential growth law characteristic of negatively curved geometry.
+
+This is one reason Bruhat-Tits trees are often regarded as discrete analogs of hyperbolic spaces.
+
+---
+
+## Boundary Objects
+
+Hyperbolic geometry possesses an ideal boundary:
+
+$$
+\partial H^n.
+$$
+
+Bruhat-Tits trees possess a boundary of geodesic-ray equivalence classes:
+
+$$
+\partial T.
+$$
+
+For the tree associated with \(PGL(2,K)\),
+
+$$
+\partial T
+\cong
+\mathbf P^1(K).
+$$
+
+The boundary is never reached by finite traversal.
+
+Instead it serves as a horizon.
+
+---
+
+## Convergentals
+
+Convergentals modify the recursive picture by imposing two finite cuts.
+
+### Macro Cut
+
+Extent is bounded by
+
+$$
+R_{\max}.
+$$
+
+Thus
+
+$$
+r
+\le
+R_{\max}.
+$$
+
+---
+
+### Micro Cut
+
+Recursive descent is bounded by
+
+$$
+\varepsilon.
+$$
+
+Thus
+
+$$
+\lambda_{\min}
+\ge
+\varepsilon.
+$$
+
+---
+
+## Dual Truncation Principle
+
+Classical recursive geometries allow at least one infinite direction:
+
+| System | Macro Limit | Micro Limit |
+|----------|----------|----------|
+| Euclidean Fractals | Infinite | Infinite |
+| Hyperbolic Space | Infinite | Finite |
+| Bruhat-Tits Tree | Infinite Depth | Finite Branch Rule |
+| Convergentals | Finite \(R_{\max}\) | Finite \(\varepsilon\) |
+
+Convergentals are therefore defined by
+
+$$
+R_{\max}
+< \infty
+$$
+
+and
+
+$$
+\varepsilon
+> 0.
+$$
+
+---
+
+## Horizon Comparison
+
+Bruhat-Tits trees maintain an open horizon:
+
+$$
+r
+\rightarrow
+\infty.
+$$
+
+Convergentals instead terminate expansion at
+
+$$
+r =
+R_{\max}.
+$$
+
+Likewise, recursive subdivision terminates at
+
+$$
+\lambda =
+\varepsilon.
+$$
+
+The result is a finite recursive object rather than an infinitely extending one.
+
+---
+
+## Detail Preservation
+
+Classical smoothing flows often produce
+
+$$
+\rho
+\rightarrow
+0.
+$$
+
+Convergentals instead preserve a target detail invariant
+
+$$
+\rho_\star.
+$$
+
+Convergence requires
+
+$$
+\rho =
+\rho_\star,
+$$
+
+not
+
+$$
+\rho =
+0.
+$$
+
+The final object therefore retains finite-scale structure.
+
+---
+
+## Convergental Interpretation
+
+Hyperbolic geometries demonstrate how local branching rules generate exponentially expanding horizons.
+
+Bruhat-Tits trees provide a discrete realization of this principle.
+
+Convergentals ask the complementary question:
+
+> What recursive geometry results when both the macro horizon and the micro horizon are finite?
+
+The answer is a bounded recursive object governed by
+
+$$
+S_{t+1} =
+\Phi(S_t,G)
+$$
+
+with convergence occurring at
+
+$$
+r =
+R_{\max},
+$$
+
+$$
+\lambda_{\min} =
+\varepsilon,
+$$
+
+and
+
+$$
+\rho =
+\rho_\star.
+$$
+
+In this sense, a Convergental may be viewed as a finite, geometry-regulated descendant of hyperbolic-style recursive growth.
