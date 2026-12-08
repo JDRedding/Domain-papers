@@ -35,8 +35,7 @@ N(r)=(q+1)q^{r-1}
 $$
 
 $$
-|B_r(v)|
-=
+|B_r(v)| =
 1+(q+1)\frac{q^r-1}{q-1}
 $$
 
@@ -52,14 +51,12 @@ $$
 $$
 
 $$
-d(g\cdot u,g\cdot v)
-=
+d(g\cdot u,g\cdot v) =
 d(u,v)
 $$
 
 $$
-\rho(A)
-=
+\rho(A) =
 2\sqrt q
 $$
 
@@ -108,16 +105,14 @@ $$
 Uniformizer.
 
 $$
-k
-=
+k =
 \mathcal O_K / \pi \mathcal O_K
 $$
 
 Residue field.
 
 $$
-|k|
-=
+|k| =
 q
 $$
 
@@ -200,8 +195,7 @@ Edge set.
 Vertices are homothety classes:
 
 $$
-V(T_q)
-=
+V(T_q) =
 \{[L]\}
 $$
 
@@ -236,8 +230,7 @@ neighbors.
 Therefore
 
 $$
-\deg(v)
-=
+\deg(v) =
 q+1
 $$
 
@@ -324,8 +317,7 @@ Every pair of distinct boundary points determines a unique apartment.
 Let
 
 $$
-S_r(v)
-=
+S_r(v) =
 \{u:d(u,v)=r\}
 $$
 
@@ -334,8 +326,7 @@ denote the sphere of radius `r`.
 The number of vertices at exactly distance `r` is
 
 $$
-N(r)
-=
+N(r) =
 (q+1)q^{r-1}
 $$
 
@@ -358,16 +349,14 @@ $$
 Define
 
 $$
-B_r(v)
-=
+B_r(v) =
 \{u:d(u,v)\le r\}
 $$
 
 Then
 
 $$
-|B_r(v)|
-=
+|B_r(v)| =
 1+(q+1)\sum_{k=0}^{r-1} q^k
 $$
 
@@ -380,8 +369,7 @@ $$
 this becomes
 
 $$
-|B_r(v)|
-=
+|B_r(v)| =
 1+
 (q+1)
 \frac{q^r-1}{q-1}
@@ -442,8 +430,7 @@ An end of the tree is an equivalence class of geodesic rays.
 Thus
 
 $$
-\mathrm{Ends}(T_q)
-=
+\mathrm{Ends}(T_q) =
 \partial T_q
 $$
 
@@ -462,8 +449,7 @@ $$
 where
 
 $$
-\mathbf P^1(K)
-=
+\mathbf P^1(K) =
 (K^2\setminus\{0\})/K^\times
 $$
 
@@ -488,8 +474,7 @@ $$
 preserving distance:
 
 $$
-d(g\cdot u,g\cdot v)
-=
+d(g\cdot u,g\cdot v) =
 d(u,v)
 $$
 
@@ -512,8 +497,7 @@ $$
 by
 
 $$
-(Af)(v)
-=
+(Af)(v) =
 \sum_{u\sim v}
 f(u)
 $$
@@ -529,8 +513,7 @@ means adjacency.
 For a regular tree:
 
 $$
-\deg(v)
-=
+\deg(v) =
 q+1
 $$
 
@@ -541,8 +524,7 @@ $$
 For the infinite regular tree:
 
 $$
-\rho(A)
-=
+\rho(A) =
 2\sqrt q
 $$
 
@@ -567,8 +549,7 @@ $$
 and therefore
 
 $$
-\deg(v)
-=
+\deg(v) =
 p+1
 $$
 
