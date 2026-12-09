@@ -69,3 +69,46 @@ Artifact Value:
 ```
 
 Regardless of later interpretation, the dimensions preserved in Kings and Chronicles construct a circumference-to-diameter ratio of exactly 3 within the artifact record itself. 
+
+## Appendix: The Biblical Cubit
+
+The primary unit of length used in the Hebrew Bible is the cubit (Hebrew: אַמָּה, *ammah*), typically understood as the length from the elbow to the tip of the middle finger. The cubit appears throughout Biblical architectural descriptions, including the Tabernacle, Temple, altar, and Molten Sea. 
+
+For the Molten Sea:
+
+```text
+Diameter      = 10 cubits
+Height        = 5 cubits
+Circumference = 30 cubits
+```
+
+The exact physical length of a cubit likely varied by region and period. However, the mathematical ratio extracted from the text is independent of the unit selected:
+
+```text
+π_B = C/D
+
+π_B = 30 cubits / 10 cubits
+
+π_B = 3
+```
+
+Because the cubit appears in both numerator and denominator, the unit cancels:
+
+```text
+30 u / 10 u = 3
+```
+
+Thus the Biblical π approximation derived from the Molten Sea description depends only on the stated ratio of circumference to diameter, not on the physical length assigned to the cubit itself.
+
+Archaeological extraction:
+
+```text
+X_B
+
+D = 10 cubits
+C = 30 cubits
+
+π_B = 3
+```
+
+Interpretation of the result is a separate historical and theological question.
