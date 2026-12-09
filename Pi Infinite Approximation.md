@@ -1,4 +1,4 @@
-**# $\pi_{\text{Infinite}}$ Approximation**
+# $\pi_{\text{Infinite}}$ Approximation
 
 - 511 Mathematics — General Principles and History of Mathematics  
 - Projection, Structure, Residual, and Closure  
