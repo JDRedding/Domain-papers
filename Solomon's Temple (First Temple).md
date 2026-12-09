@@ -532,6 +532,14 @@ Approximate:
 h_pillar ≈ 27 ft
 ```
 
+Reconstruction Candidates
+```
+A: Free-standing entrance pillars
+B: Pillars integrated into porch structure
+C: Pillars integrated on top of porch structure
+D: Regional temple-style porch pillars
+```
+
 ---
 
 ## X_HolyPlace^Temple
