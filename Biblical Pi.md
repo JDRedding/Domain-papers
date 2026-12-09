@@ -4,7 +4,7 @@
 
 *Archaeological Observation*
 
-The significance of π_B = 3 may not lie in its agreement with modern π, but in its role as a consistent geometric constant within the artifact's measurement framework. As with Imperial and SI units, systematic use of a single convention can maintain internal consistency even when the convention differs from a later standard.
+The significance of $\pi_B$ = 3 may not lie in its agreement with modern π, but in its role as a consistent geometric constant within the artifact's measurement framework. As with Imperial and SI units, systematic use of a single convention can maintain internal consistency even when the convention differs from a later standard.
 
 Artifact:
 
