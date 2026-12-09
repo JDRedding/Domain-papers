@@ -70,6 +70,14 @@ Artifact Value:
 
 Regardless of later interpretation, the dimensions preserved in Kings and Chronicles construct a circumference-to-diameter ratio of exactly 3 within the artifact record itself. 
 
+*Observation*:
+
+The textual dimensions are reported as whole-number values (10 and 30 cubits). The reported measurement pair yields an integer ratio:
+
+30 / 10 = 3
+
+No fractional cubits are required by the artifact description.
+
 ## Appendix: The Biblical Cubit
 
 The primary unit of length used in the Hebrew Bible is the cubit (Hebrew: אַמָּה, *ammah*), typically understood as the length from the elbow to the tip of the middle finger. The cubit appears throughout Biblical architectural descriptions, including the Tabernacle, Temple, altar, and Molten Sea. 
