@@ -1,355 +1,144 @@
-# $\pi_{Infinite}$ Approximation
-- 511 Mathematics, General Principles and History of Mathematics
-- Projection, Structure, Residual, and Closure
-- Topic: Geometric Interpretation of Pi Approximations
-- Status: Expository Mathematical Note
+**# $\pi_{\text{Infinite}}$ Approximation**
+
+- 511 Mathematics — General Principles and History of Mathematics  
+- Projection, Structure, Residual, and Closure  
+- Topic: Geometric Interpretation of Pi Approximations  
+- Status: Expository Mathematical Note  
 
 ---
 
-# Introduction
+## Introduction
 
-Many historical approximations of pi are numerical projections of deeper geometric relationships. While decimal approximations such as 3.14, 22/7, or 355/113 provide increasingly accurate numerical values, the underlying structure resides in exact geometric ratios.
+Many historical approximations of $\pi$ are numerical projections of an exact geometric relationship. While decimal forms such as $3.14$, $22/7$, or $355/113$ improve numerical accuracy, the underlying structure is an exact ratio.
 
-The decomposition
+On the unit circle a $60^\circ$ central angle yields:
 
-```text
-pi/3 = 1 + lambda
-```
+- Arc length $= \pi/3$  
+- Chord length $= 1$  
 
-with
-
-```text
-lambda = pi/3 - 1
-```
-
-yields the exact geometric identity
+This gives the exact decomposition
 
 ```text
 Arc = Chord + Residual
 ```
 
-and the closure relation
+or equivalently
 
 ```text
-12*(1 + lambda) = 12*(pi/3) = 4*pi
+π/3 = 1 + λ
 ```
 
-The decimal is a projection. The ratio is the structure. The residual is the curvature excess.  The closure is exact. A particularly simple example occurs in the unit circle at an angle of 60 degrees. The corresponding arc length is:
+where the residual (curvature excess) is
 
 ```text
-Arc = pi/3
+λ = π/3 − 1
 ```
 
-The corresponding chord length is:
+Multiplying through by 12 recovers the closed identity
 
 ```text
-Chord = 1
+12(1 + λ) = 12(π/3) = 4π
 ```
 
-This permits an exact decomposition:
-
-```text
-Arc = Chord + Residual
-```
-
-which separates the straight-line component from the curvature contribution.
-
-The decomposition may also be expressed as:
-
-```text
-pi/3 = 1 + lambda
-```
-
-where the residual term represents the excess of the arc over the chord.
+The decimal is a projection. The ratio is the structure. The residual is the exact curvature excess. The closure is exact.
 
 ---
 
-# Interpretation
-
-The decomposition
-
-```text
-pi/3 = 1 + lambda
-```
-
-separates circular motion into a straight component and a curvature excess.
-
-```text
-Arc = Chord + Residual
-```
-
-The decimal is a projection.
-
-The ratio is the structure.
-
-The residual is the curvature excess.
-
-The closure is exact.
-
----
-
-# Types
+## Types
 
 ```text
 R        := Real number
-
-Circle   := Unit circle unless otherwise stated
-
+Circle   := Unit circle (unless otherwise stated)
 Arc      := Circular arc length
-
 Chord    := Straight-line distance between arc endpoints
-
-Residual := Arc - Chord
-
-lambda   := Residual
-
-pi       := Circular constant
-
-theta    := Central angle
+Residual := Arc − Chord
+λ        := Residual
+π        := Circular constant
+θ        := Central angle
 ```
 
 ---
 
-# Fundamental Definitions
+## Fundamental Definitions
 
-For a unit circle and central angle:
+For a unit circle and central angle $\theta = \pi/3$:
 
 ```text
-theta = pi/3
+Arc   = θ = π/3
+Chord = 2 sin(θ/2) = 2 sin(π/6) = 1
 ```
 
-the arc length is:
+Define the residual
 
 ```text
-Arc = theta
-    = pi/3
+λ = Arc − Chord = π/3 − 1
 ```
 
-The corresponding chord length is:
+Hence the exact identity
 
 ```text
-Chord = 2*sin(theta/2)
-      = 2*sin(pi/6)
-      = 1
-```
-
-Define the residual as:
-
-```text
-Residual = Arc - Chord
-```
-
-or
-
-```text
-lambda = pi/3 - 1
-```
-
-Therefore:
-
-```text
-Arc = Chord + Residual
-```
-
-and consequently:
-
-```text
-pi/3 = 1 + lambda
-```
-
-where
-
-```text
-lambda = pi/3 - 1
+π/3 = 1 + λ
 ```
 
 ---
 
-# Projection
+## Projection, Structure, Residual, Closure
 
-The decimal representation is an approximation:
-
+**Projection** (numerical continuum)  
 ```text
-pi/3 ~= 1.0471975511965977...
+π/3 ≈ 1.0471975511965977… ≈ 1.0472
 ```
 
-or, rounded,
-
+**Structure** (exact ratio)  
 ```text
-1.0472
+π/3
 ```
 
-This decimal value is a projection onto the numerical continuum.
+**Residual** (exact geometric excess)  
+```text
+λ = π/3 − 1 ≈ 0.0471975511965977…
+```
+Unlike approximation error, $\lambda$ is an exact geometric quantity.
+
+**Closure**  
+```text
+12(1 + λ) = 12(π/3) = 4π
+```
+(The earlier symbolic remark “$12 = 0$” can be read as modular return: $12 \bmod 12 = 0$.)
+
+---
+
+## Historical Context
+
+Successive civilizations produced increasingly accurate projections of the same irrational structure:
 
 ```text
-Projection:
-    1.0472
+Hebrew (Biblical)     π ≈ 3
+Babylonian            π ≈ 25/8 = 3.125
+Egyptian              π ≈ 256/81 ≈ 3.16049…
+Archimedes            223/71 < π < 22/7
+Ptolemy               π ≈ 377/120
+Zu Chongzhi           π ≈ 355/113
+Aryabhata             π ≈ 62832/20000
+Modern computation    trillions of digits
+```
+
+Each is a projection toward the exact ratio.
+
+---
+
+## Four-Fold Principle
+
+```text
+Projection  : Numerical representation     →  1.0472
+Structure   : Exact ratio                  →  π/3
+Residual    : Exact geometric excess       →  λ = π/3 − 1
+Closure     : Exact identity recovered     →  12(π/3) = 4π
 ```
 
 ---
 
-# Structure
+## External Links
 
-The exact geometric relationship is:
-
-```text
-Structure:
-    pi/3
-```
-
-The ratio exists independently of any decimal expansion.
-
-All decimal representations are projections of this exact relation.
-
----
-
-# Residual
-
-The residual is the curvature excess:
-
-```text
-lambda = Arc - Chord
-```
-
-which for the 60-degree unit-circle case becomes:
-
-```text
-lambda = pi/3 - 1
-```
-
-Numerically:
-
-```text
-lambda ~= 0.0471975511965977...
-```
-
-The residual measures the excess of the curved path over the straight path.
-
-```text
-Residual:
-    lambda = pi/3 - 1
-```
-
-Unlike a numerical approximation error, this residual is an exact geometric quantity.
-
----
-
-# Closure
-
-Multiplying the decomposition by twelve yields:
-
-```text
-12*(1 + lambda)
-=
-12*(pi/3)
-=
-4*pi
-```
-
-Equival*ntly:
-
-```text
-12*Arc = 12*(Chord + Resid*al) = 12*(1 + lambda) = 12*(pi/3) = 4*pi
-```
-
-This forms an exact closure identity.
-
-```text
-Closure:     12*(pi/3) = 4*pi
-```
-
-In the motivating discussion, the symbolic statement
-
-```text
-12 = 0
-```
-
-may be interpreted as cyclical closure:
-
-```text
-12 mod 12 = 0
-```
-
-representing a return to the origin after a complete cycle.
-
----
-
-# Historical Context
-
-Throughout history, civilizations developed increasingly accurate projections of pi.
-
-Examples include:
-
-```text
-Hebrew Biblical Approximation:
-    pi ~= 3
-
-Babylonian Approximation:
-    pi ~= 25/8
-         = 3.125
-
-Egyptian Approximation:
-    pi ~= 256/81
-         = 3.16049...
-
-Archimedes:
-    223/71 < pi < 22/7
-
-Ptolemy:
-    pi ~= 377/120
-
-Zu Chongzhi:
-    pi ~= 355/113
-
-Aryabhata:
-    pi ~= 62832/20000
-
-Modern Computation:
-    Trillions of digits
-```
-
-Each approximation is a projection toward an exact but irrational structure.
-
----
-
-# Four-Fold Principle
-
-```text
-Projection:
-    Numerical representation
-
-Structure:
-    Exact ratio
-
-Residual:
-    Exact geometric excess
-
-Closure:
-    Exact identity recovered from the structure
-```
-
-Applied to the present example:
-
-```text
-Projection:
-    1.0472
-
-Structure:
-    pi/3
-
-Residual:
-    lambda = pi/3 - 1
-
-Decomposition:
-    pi/3 = 1 + lambda
-
-Closure:
-    12*(pi/3) = 4*pi
-```
-
----
-
-# External Links
-
-- JD Redding, "Pi Appr*ximations", https://github.com/JDRedding/Domain-papers/blob/main/500-599%20Science/511%20pi%20approximations.md
-- Infinite Space Mechanic (@rslaakkonen) "They chased Pi for centuries".https://x.com/rslaakkonen/status/2130483798580384004
+- JD Redding, “Pi Approximations”, https://github.com/JDRedding/Domain-papers/blob/main/500-599%20Science/511%20pi%20approximations.md  
+- Infinite Space Mechanic (@rslaakkonen), “They chased Pi for centuries”, https://x.com/rslaakkonen/status/2130483798580384004
