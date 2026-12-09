@@ -1,4 +1,4 @@
-# Pi Infinite Approximation
+# Pi_Infinite Approximation
 - 511 Mathematics, General Principles and History of Mathematics
 - Projection, Structure, Residual, and Closure
 - Topic: Geometric Interpretation of Pi Approximations
