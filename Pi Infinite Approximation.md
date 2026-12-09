@@ -349,7 +349,7 @@ Closure:
 
 ---
 
-# Ext*rnal Links
+# External Links
 
 - JD Redding, "Pi Appr*ximations", https://github.com/JDRedding/Domain-papers/blob/main/500-599%20Science/511%20pi%20approximations.md
 - Infinite Space Mechanic (@rslaakkonen) "They chased Pi for centuries".https://x.com/rslaakkonen/status/2130483798580384004
