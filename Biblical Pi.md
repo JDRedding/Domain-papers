@@ -52,13 +52,9 @@ Common Scholarly Explanations:
 
 ```text
 Rounding
-
 Inside vs Outside Measurement
-
 Wall Thickness
-
 Architectural Description
-
 Symbolic or Literary Convention
 ```
 
@@ -90,9 +86,7 @@ The exact physical length of a cubit likely varied by region and period. However
 
 ```text
 π_B = C/D
-
 π_B = 30 cubits / 10 cubits
-
 π_B = 3
 ```
 
@@ -108,10 +102,8 @@ Archaeological extraction:
 
 ```text
 X_B
-
 D = 10 cubits
 C = 30 cubits
-
 π_B = 3
 ```
 
