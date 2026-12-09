@@ -8,7 +8,33 @@
 
 # Introduction
 
-Many historical approximations of pi are numerical projections of deeper geometric relationships. While decimal approximations such as 3.14, 22/7, or 355/113 provide increasingly accurate numerical values, the underlying structure resides in exact geometric ratios. A particularly simple example occurs in the unit circle at an angle of 60 degrees.  The corresponding arc length is:
+Many historical approximations of pi are numerical projections of deeper geometric relationships. While decimal approximations such as 3.14, 22/7, or 355/113 provide increasingly accurate numerical values, the underlying structure resides in exact geometric ratios.
+
+The decomposition
+
+```text
+pi/3 = 1 + lambda
+```
+
+with
+
+```text
+lambda = pi/3 - 1
+```
+
+yields the exact geometric identity
+
+```text
+Arc = Chord + Residual
+```
+
+and the closure relation
+
+```text
+12*(1 + lambda) = 12*(pi/3) = 4*pi
+```
+
+The decimal is a projection. The ratio is the structure. The residual is the curvature excess.  The closure is exact. A particularly simple example occurs in the unit circle at an angle of 60 degrees. The corresponding arc length is:
 
 ```text
 Arc = pi/3
@@ -28,6 +54,14 @@ Arc = Chord + Residual
 
 which separates the straight-line component from the curvature contribution.
 
+The decomposition may also be expressed as:
+
+```text
+pi/3 = 1 + lambda
+```
+
+where the residual term represents the excess of the arc over the chord.
+
 ---
 
 # Interpretation
@@ -35,28 +69,43 @@ which separates the straight-line component from the curvature contribution.
 The decomposition
 
 ```text
-pi/3 = 1 + epsilon
+pi/3 = 1 + lambda
 ```
 
 separates circular motion into a straight component and a curvature excess.
 
 ```text
-Arc      = Chord + Residual
-Structure = Projection + Residual
+Arc = Chord + Residual
 ```
 
-The decimal is a projection. The ratio is the structure. The residual is the curvature excess. The closure is exact.
+The decimal is a projection.
+
+The ratio is the structure.
+
+The residual is the curvature excess.
+
+The closure is exact.
+
+---
 
 # Types
 
 ```text
 R        := Real number
+
 Circle   := Unit circle unless otherwise stated
+
 Arc      := Circular arc length
+
 Chord    := Straight-line distance between arc endpoints
-Residual := Arc minus Chord
-epsilon  := Residual
+
+Residual := Arc - Chord
+
+lambda   := Residual
+
 pi       := Circular constant
+
+theta    := Central angle
 ```
 
 ---
@@ -80,7 +129,7 @@ The corresponding chord length is:
 
 ```text
 Chord = 2*sin(theta/2)
-     *= 2*sin(pi/6)
+      = 2*sin(pi/6)
       = 1
 ```
 
@@ -93,7 +142,7 @@ Residual = Arc - Chord
 or
 
 ```text
-epsilon = pi/3 - 1
+lambda = pi/3 - 1
 ```
 
 Therefore:
@@ -105,13 +154,13 @@ Arc = Chord + Residual
 and consequently:
 
 ```text
-pi/3 = 1 + epsilon
+pi/3 = 1 + lambda
 ```
 
 where
 
 ```text
-epsilon = pi/3 - 1
+lambda = pi/3 - 1
 ```
 
 ---
@@ -133,7 +182,8 @@ or, rounded,
 This decimal value is a projection onto the numerical continuum.
 
 ```text
-Projection: 1.0472
+Projection:
+    1.0472
 ```
 
 ---
@@ -143,10 +193,13 @@ Projection: 1.0472
 The exact geometric relationship is:
 
 ```text
-Structure:  pi/3
+Structure:
+    pi/3
 ```
 
-The ratio exists independently of any decimal expansion. All decimal representations are projections of this exact relation.
+The ratio exists independently of any decimal expansion.
+
+All decimal representations are projections of this exact relation.
 
 ---
 
@@ -155,26 +208,29 @@ The ratio exists independently of any decimal expansion. All decimal representat
 The residual is the curvature excess:
 
 ```text
-epsilon = Arc - Chord
+lambda = Arc - Chord
 ```
 
 which for the 60-degree unit-circle case becomes:
 
 ```text
-epsilon = pi/3 - 1
+lambda = pi/3 - 1
 ```
 
 Numerically:
 
 ```text
-epsilon ~= 0.0471975511965977...
+lambda ~= 0.0471975511965977...
 ```
 
 The residual measures the excess of the curved path over the straight path.
 
 ```text
-Residual: epsilon = pi/3 - 1
+Residual:
+    lambda = pi/3 - 1
 ```
+
+Unlike a numerical approximation error, this residual is an exact geometric quantity.
 
 ---
 
@@ -183,20 +239,38 @@ Residual: epsilon = pi/3 - 1
 Multiplying the decomposition by twelve yields:
 
 ```text
-12*(1 + epsilon) = 12*(pi/3) = 4*pi
+12*(1 + lambda)
+=
+12*(pi/3)
+=
+4*pi
 ```
 
-Equivalently:
+Equival*ntly:
 
 ```text
-12*Arc = 12*(Chord + Residual) = 4*pi
+12*Arc = 12*(Chord + Resid*al) = 12*(1 + lambda) = 12*(pi/3) = 4*pi
 ```
 
 This forms an exact closure identity.
 
 ```text
-Closure: 12*(pi/3) = 4*pi
+Closure:     12*(pi/3) = 4*pi
 ```
+
+In the motivating discussion, the symbolic statement
+
+```text
+12 = 0
+```
+
+may be interpreted as cyclical closure:
+
+```text
+12 mod 12 = 0
+```
+
+representing a return to the origin after a complete cycle.
 
 ---
 
@@ -248,7 +322,7 @@ Structure:
     Exact ratio
 
 Residual:
-    Difference between projection components
+    Exact geometric excess
 
 Closure:
     Exact identity recovered from the structure
@@ -264,7 +338,10 @@ Structure:
     pi/3
 
 Residual:
-    epsilon = pi/3 - 1
+    lambda = pi/3 - 1
+
+Decomposition:
+    pi/3 = 1 + lambda
 
 Closure:
     12*(pi/3) = 4*pi
@@ -272,7 +349,7 @@ Closure:
 
 ---
 
-# External Links
+# Ext*rnal Links
 
-- JD Redding, "Pi Approximations", https://github.com/JDRedding/Domain-papers/blob/main/500-599%20Science/511%20pi%20approximations.md
-- Infinite Space Mechanic (@rslaakkonen), "pi = 3*(1 + 0.0472), 12*1.0472 ~= 4*pi" https://x.com/rslaakkonen/status/2130483798580384004
+- JD Redding, "Pi Appr*ximations", https://github.com/JDRedding/Domain-papers/blob/main/500-599%20Science/511%20pi%20approximations.md
+- Infinite Space Mechanic (@rslaakkonen) "They chased Pi for centuries".https://x.com/rslaakkonen/status/2130483798580384004
