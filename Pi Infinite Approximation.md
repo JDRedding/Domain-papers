@@ -1,6 +1,6 @@
 # Pi Infinite Approximation
-- Projection, Structure, Residual, and Closure
 - 511 Mathematics, General Principles and History of Mathematics
+- Projection, Structure, Residual, and Closure
 - Topic: Geometric Interpretation of Pi Approximations
 - Status: Expository Mathematical Note
 
