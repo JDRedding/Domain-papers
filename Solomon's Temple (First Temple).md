@@ -4,8 +4,8 @@
 ## Classification
 
 Type: Ancient Temple / Sacred Architecture / Religious Center
-
-Tradition: Ancient Israelite Religion
+Tradition: Judeo‑Christian, (Christo-judaic)
+Heritage: Ancient Israelite Religion
 
 Location:
 
