@@ -175,8 +175,7 @@ $$
 Eigenmode Reduction:
 
 $$
-E
-=
+E =
 \lambda
 \int_\Omega
 \psi^2\,d\Omega
