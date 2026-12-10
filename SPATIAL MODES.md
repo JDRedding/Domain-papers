@@ -1,5 +1,33 @@
 # SPATIAL MODES
 
+$$
+\psi_{N,\rho}(r,\theta) =
+\rho\,J_N(kr)
+\left[
+A\cos(N\theta)+B\sin(N\theta)
+\right]
+$$
+
+$$
+\text{ObservedStructure} =
+\Gamma(D(C(\psi_{N,\rho})))
+$$
+
+$$
+\text{Distinction}
+\rightarrow
+\text{Relation}
+\rightarrow
+\text{Dynamics}
+\rightarrow
+\text{Constraint}
+\rightarrow
+\text{Closure}
+\rightarrow
+\text{Geometry}
+$$
+
+
 ## Types
 
 $$
@@ -274,33 +302,4 @@ C(
 )
 \big)
 \Big)
-$$
-
-## Compressed RDGMFEQ Form
-
-$$
-\psi_{N,\rho}(r,\theta) =
-\rho\,J_N(kr)
-\left[
-A\cos(N\theta)+B\sin(N\theta)
-\right]
-$$
-
-$$
-\text{ObservedStructure} =
-\Gamma(D(C(\psi_{N,\rho})))
-$$
-
-$$
-\text{Distinction}
-\rightarrow
-\text{Relation}
-\rightarrow
-\text{Dynamics}
-\rightarrow
-\text{Constraint}
-\rightarrow
-\text{Closure}
-\rightarrow
-\text{Geometry}
 $$
