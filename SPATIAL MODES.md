@@ -126,8 +126,7 @@ $$
 Rotational Closure:
 
 $$
-\Theta\!\left(\theta+\frac{2\pi}{N}\right)
-=
+\Theta\!\left(\theta+\frac{2\pi}{N}\right) =
 \Theta(\theta)
 $$
 
