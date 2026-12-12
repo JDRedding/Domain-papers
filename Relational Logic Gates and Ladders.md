@@ -1,4 +1,4 @@
-# Boolean Logic Gates, Ladder Logic, 
+# Boolean Logic Gates and Ladder Logic
 ## Relational Foundations 
 
 Boolean gates, truth tables, and ladder diagrams are distinct representations of the same combinational functions.
