@@ -12,13 +12,13 @@ Boolean gates, truth tables, and ladder diagrams are distinct representations of
 The central preservation condition is:
 
 $$
-\boxed{\operatorname{Sem}_G=\operatorname{Sem}_L\circ\operatorname{Compile}}
+\boxed{{Sem}_G={Sem}_L\circ{Compile}}
 $$
 
 The corresponding admissibility condition is:
 
 $$
-\boxed{Q(g,\operatorname{Compile}(g))=1\iff R(g,\operatorname{Compile}(g))=0}
+\boxed{Q(g,{Compile}(g))=1\iff R(g,{Compile}(g))=0}
 $$
 
 **Fundamental principle:** Distinct representations may preserve identical relational behavior without sharing notation, geometry, or execution mechanisms. Equivalence is established relative to explicitly defined semantics and observational constraints.
@@ -147,13 +147,13 @@ A correct combinational translation satisfies:
 
 $$
 \forall g\in G,\ \forall x\in X:
-\operatorname{Sem}_G(g)(x)=\operatorname{Sem}_L(\operatorname{Compile}(g))(x)
+{Sem}_G(g)(x)={Sem}_L({Compile}(g))(x)
 $$
 
 Equivalently:
 
 $$
-\operatorname{Sem}_G=\operatorname{Sem}_L\circ\operatorname{Compile}
+{Sem}_G={Sem}_L\circ{Compile}
 $$
 
 This establishes truth-table equivalence between Boolean gates and their ladder representations.
@@ -190,7 +190,7 @@ $$
 Translation closure:
 
 $$
-\operatorname{Sem}_L(\operatorname{Compile}(g))=\operatorname{Sem}_G(g)
+{Sem}_L({Compile}(g))={Sem}_G(g)
 $$
 
 The invariant Boolean function is preserved across distinct representations.
@@ -242,7 +242,7 @@ R : G x L -> {0,1,2,3,4}
 Translation residual:
 
 $$
-R(g,l)=\sum_{x\in X}\left|\operatorname{Sem}_G(g)(x)-\operatorname{Sem}_L(l)(x)\right|
+R(g,l)=\sum_{x\in X}\left|{Sem}_G(g)(x)-{Sem}_L(l)(x)\right|
 $$
 
 Admissibility predicate:
@@ -258,7 +258,7 @@ $$
 Equivalent multiplicative form:
 
 $$
-Q(g,l)=\prod_{x\in X}\left(1-\left|\operatorname{Sem}_G(g)(x)-\operatorname{Sem}_L(l)(x)\right|\right)
+Q(g,l)=\prod_{x\in X}\left(1-\left|{Sem}_G(g)(x)-{Sem}_L(l)(x)\right|\right)
 $$
 
 Thus:
