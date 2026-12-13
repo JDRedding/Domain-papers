@@ -199,7 +199,7 @@ Testing identified two distinct outcomes:
 
 **Private, signed-out session**: The converted watch URL opens successfully in the standard video interface.
 
-The same video identifier and URL transformation were used in both cases.
+The same video identifier and URL transformation were used in both cases. The distinction is between resource identity, URL representation, and session-dependent presentation. The underlying video identifier remains unchanged regardless of which interface YouTube ultimately displays. Consequently, successful URL conversion does not guarantee that YouTube will honor the requested presentation mode.
 
 ---
 
