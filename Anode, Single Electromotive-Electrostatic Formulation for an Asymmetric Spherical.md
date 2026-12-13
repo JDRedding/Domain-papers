@@ -556,6 +556,8 @@ This consolidated formulation effectively isolates the core electrodynamic bottl
 ## Appendix: Concentric Spherical Section with Diode and Capacitor
 A concentric spherical section consists of two spherical surfaces sharing a common center. When the surfaces are conductive and separated by an insulating dielectric, they form a spherical capacitor.
 
+This appendix establishes the idealized electrostatic geometry and component relationships. Distributed environmental coupling, time-dependent electromagnetic excitation, nonlinear threshold firing, and resonant system behavior are treated separately.
+
 ***Physical Interpretation***
 
 **Geometry:**
