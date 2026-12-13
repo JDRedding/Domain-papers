@@ -3,7 +3,7 @@ Q□ provisionally identifies the unresolved factor in the proposed converse-tri
 
 Q□ functions as the irrational/irrelational generator substrate (not a set). It is the sole locus of irrationality; all observables arise only after reflection, quotienting, and rationalization. This formalizes *a quality factor with unresolved admissibility* that couples forward (T⁺) and converse (T⁻) relational orientations while keeping an open/unsealed state (□) until explicit mapping, compatibility, reconstruction, and admissibility tests are satisfied.
 
-For futher information, see the broader radical finite relationalism program (SID/PED, RDGA, mathematical archaeology, portable reconstruction). The paper’s emphasis on open coupling and delayed sealing is consistent with the framework’s treatment of residual/admissibility boundaries.
+For further information, see the broader radical finite relationalism program (SID/PED, RDGA, mathematical archaeology, portable reconstruction). Thos paper’s emphasis is on the open coupling, and the delayed sealing, whis is consistent with the framework’s treatment of residual/admissibility boundaries.
 
 **Fundamental Principle:** An unresolved condition is neither accepted nor rejected. Admissibility must be established before closure.
 
