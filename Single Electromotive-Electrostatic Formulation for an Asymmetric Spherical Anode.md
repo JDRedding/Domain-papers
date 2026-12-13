@@ -1,8 +1,60 @@
 # Single Electromotive-Electrostatic Formulation for an Asymmetric Spherical Anode
+The asymmetric spherical anode supports two distinct electrical processes:
+
+1. External shell charging through environmental charge transfer and electromagnetic coupling.
+2. Internal shell-core charge separation through capacitive and nonlinear electrical interactions.
+
+The governing distinction is:
+
+$$
+\text{External shell charging}\neq\text{Internal shell-core charge separation}
+$$
+
+The present equations describe an idealized floating-core configuration. They do not establish that environmental charging alone continuously accumulates negative-core charge.
+
+A complete predictive model requires explicit atmospheric boundary conditions, charge-transfer laws, material properties, circuit parameters, and any additional internal electromagnetic coupling mechanisms.
+
+The conventional mathematical formulation should be established before translation into SID/PED and subsequent RDG-MFE-Q representations.
 
 ## Introduction
 
-This model couples distributed electromagnetic fields, atmospheric charge transfer, conductive shell dynamics, and nonlinear shell-to-core electrostatic storage.
+This model couples distributed electromagnetic fields, atmospheric charge transfer, conductive shell dynamics, and nonlinear shell-to-core electrostatic storage. The reduced idealized floating-core model is:
+
+$$
+V_{\mathrm{SC}}=V_{\mathrm{shell}}-V_{\mathrm{core}}
+$$
+
+$$
+C_{\mathrm{int}}=C_0+C_m
+$$
+
+$$
+Q_{\mathrm{shell}}=C_{\mathrm{int}}V_{\mathrm{SC}}+C_{\mathrm{ext}}V_{\mathrm{shell}}+Q_{\mathrm{ind}}
+$$
+
+$$
+Q_{\mathrm{core}}=-C_{\mathrm{int}}V_{\mathrm{SC}}
+$$
+
+$$
+\frac{dV_{\mathrm{shell}}}{dt}=\frac{I_{\mathrm{env}}-dQ_{\mathrm{ind}}/dt}{C_{\mathrm{ext}}}
+$$
+
+$$
+\frac{dV_{\mathrm{SC}}}{dt}=-\frac{I_D+I_{\mathrm{leak}}}{C_{\mathrm{int}}}
+$$
+
+$$
+I_D=I_S\left[\exp\left(\frac{V_{\mathrm{SC}}}{nV_T}\right)-1\right]
+$$
+
+$$
+U_{\mathrm{internal}}=\frac12C_{\mathrm{int}}V_{\mathrm{SC}}^2
+$$
+
+$$
+\frac{dU_{\mathrm{capacitive}}}{dt}=V_{\mathrm{shell}}\left(I_{\mathrm{env}}-\frac{dQ_{\mathrm{ind}}}{dt}\right)-V_{\mathrm{SC}}(I_D+I_{\mathrm{leak}})
+$$
 
 ### Physical Configuration
 
@@ -489,62 +541,3 @@ Forward diode conduction reduces positive shell-to-core voltage.
 Sustained negative-core charge accumulation requires an internal charge-separation mechanism or an additional coupling path that supplies energy against the diode and leakage response.
 
 Potential extensions include explicitly modeled electromagnetic feedthroughs, apertures, or other asymmetric excitation mechanisms.
-
-## 14. Final Recomposed Equations
-
-The reduced idealized floating-core model is:
-
-$$
-V_{\mathrm{SC}}=V_{\mathrm{shell}}-V_{\mathrm{core}}
-$$
-
-$$
-C_{\mathrm{int}}=C_0+C_m
-$$
-
-$$
-Q_{\mathrm{shell}}=C_{\mathrm{int}}V_{\mathrm{SC}}+C_{\mathrm{ext}}V_{\mathrm{shell}}+Q_{\mathrm{ind}}
-$$
-
-$$
-Q_{\mathrm{core}}=-C_{\mathrm{int}}V_{\mathrm{SC}}
-$$
-
-$$
-\frac{dV_{\mathrm{shell}}}{dt}=\frac{I_{\mathrm{env}}-dQ_{\mathrm{ind}}/dt}{C_{\mathrm{ext}}}
-$$
-
-$$
-\frac{dV_{\mathrm{SC}}}{dt}=-\frac{I_D+I_{\mathrm{leak}}}{C_{\mathrm{int}}}
-$$
-
-$$
-I_D=I_S\left[\exp\left(\frac{V_{\mathrm{SC}}}{nV_T}\right)-1\right]
-$$
-
-$$
-U_{\mathrm{internal}}=\frac12C_{\mathrm{int}}V_{\mathrm{SC}}^2
-$$
-
-$$
-\frac{dU_{\mathrm{capacitive}}}{dt}=V_{\mathrm{shell}}\left(I_{\mathrm{env}}-\frac{dQ_{\mathrm{ind}}}{dt}\right)-V_{\mathrm{SC}}(I_D+I_{\mathrm{leak}})
-$$
-
-## Conclusion
-
-The asymmetric spherical anode supports two distinct electrical processes:
-
-1. External shell charging through environmental charge transfer and electromagnetic coupling.
-2. Internal shell-core charge separation through capacitive and nonlinear electrical interactions.
-
-The governing distinction is:
-
-$$
-\text{External shell charging}\neq\text{Internal shell-core charge separation}
-$$
-
-The present equations describe an idealized floating-core configuration. They do not establish that environmental charging alone continuously accumulates negative-core charge.
-
-A complete predictive model requires explicit atmospheric boundary conditions, charge-transfer laws, material properties, circuit parameters, and any additional internal electromagnetic coupling mechanisms.
-
-The conventional mathematical formulation should be established before translation into SID/PED and subsequent RDG-MFE-Q representations.
