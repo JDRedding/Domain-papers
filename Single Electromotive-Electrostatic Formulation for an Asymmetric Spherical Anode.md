@@ -184,7 +184,7 @@ $$
 $$
 
 $$
-\mathbf{E}_{\mathrm{AC}}(\mathbf{r},t)=\operatorname{Re}\left[\hat{\mathbf{E}}(\mathbf{r},\omega)e^{i\omega t}\right]
+\mathbf{E}_{\mathrm{AC}}(\mathbf{r},t)={Re}\left[\hat{\mathbf{E}}(\mathbf{r},\omega)e^{i\omega t}\right]
 $$
 
 For linear, time-invariant media:
