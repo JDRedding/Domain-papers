@@ -187,6 +187,20 @@ Video Asset
 
 No video metadata, content, ownership, or playback resource is modified by the conversion.
 
+### 6.1 Session-Dependent Behavior: Private vs. Logged-In Browsing
+
+YouTube may redirect standard watch URLs back to the Shorts interface depending on browser session state. This behavior has been reported for certain accounts and signed-out visitors.
+
+**Behavior**
+
+Testing identified two distinct outcomes:
+
+**Normal, logged-in session**: The bookmarklet converts the URL, but YouTube redirects the browser back to the Shorts interface.
+
+**Private, signed-out session**: The converted watch URL opens successfully in the standard video interface.
+
+The same video identifier and URL transformation were used in both cases.
+
 ---
 
 # 7. Conclusion
