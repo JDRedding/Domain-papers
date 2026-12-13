@@ -87,7 +87,8 @@ The objective is to derive charge, voltage, current, and energy relationships wi
 | $\sigma,\sigma_s$ | Bulk and shell conductivity | S/m |
 | $\varepsilon$ | Permittivity | F/m |
 | $\rho,\rho_s$ | Volume and surface charge densities | C/m³, C/m² |
-| $\mathbf{J}_c,\mathbf{J}_{\mathrm{total}}$ | Current densities | A/m² |
+| ${J}_{c}$ | Current densities | A/m² |
+| ${J}_{\mathrm{total}}$ | Current densities total | A/m² |
 | $\mathbf{K}_s$ | Tangential sheet current | A/m |
 | $j_{\mathrm{env}},j_{\mathrm{terminal}}$ | Surface current fluxes | A/m² |
 | $C_m,C_0,C_{\mathrm{int}},C_{\mathrm{ext}}$ | Capacitances | F |
