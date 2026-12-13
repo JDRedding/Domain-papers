@@ -552,3 +552,173 @@ This consolidated formulation effectively isolates the core electrodynamic bottl
 2. Diode Polarity & Equilibrium: With the diode anode on the outer shell and cathode on the inner core, any positive potential difference ($V_{SC} = V_{\text{shell}} - V_{\text{core}} > 0$) forward-biases the diode. This drives $V_{SC} \to 0$ rather than pumping charge separation. Conversely, if $V_{SC} < 0$ (core more positive than shell), the diode blocks conventional reverse current (up to $-I_{S}$), trapping a positive core charge rather than a negative one.
  
 4. Power Balance: In the final power equation, $-V_{SC}(I_D + I_{\text{leak}})$ represents pure internal dissipation (Joule heating/recombination in the diode and dielectric leakage) whenever $V_{SC}$ and $(I_D + I_{\text{leak}})$ share the same sign, leaving $V_{\text{shell}}(I_{\text{env}} - \dot{Q}_{\text{ind}})$ as the only net power exchange with the environment.
+
+## Appendix: Concentric Spherical Section with Diode and Capacitor
+A concentric spherical section consists of two spherical surfaces sharing a common center. When the surfaces are conductive and separated by an insulating dielectric, they form a spherical capacitor.
+
+***Physical Interpretation***
+
+**Geometry:**
+The concentric spherical surfaces establish the capacitor's spatial configuration.
+
+**Dielectric:**
+The material between the conductors determines the permittivity and influences the electric field and capacitance.
+
+**Capacitor:**
+The conductive spheres store separated electric charge and electrostatic energy.
+
+**Diode:**
+An external diode introduces nonlinear current-voltage behavior and may regulate charge transfer. A diode may be incorporated into an external circuit connected to the capacitor, but it is not equivalent to the dielectric material between the spherical conductors.
+
+### 1. Geometry: Concentric Spherical Section
+
+A concentric spherical capacitor is defined by its geometry, conductor configuration, and dielectric properties.
+
+Its capacitance is:
+
+     C = 4 * pi * epsilon * a * b / (b - a)
+
+A diode can be incorporated into the associated electrical circuit to introduce nonlinear charging or discharging behavior.
+
+The spherical geometry determines the electrostatic capacitance, while the diode and external circuit determine aspects of the system's electrical dynamics.
+
+
+Two concentric spheres have radii:
+
+    a : Inner sphere radius (m)
+    b : Outer sphere radius (m)
+
+Constraints:
+
+    0 < a < b
+
+The volume between the spheres is:
+
+    V_shell = (4/3) * pi * (b^3 - a^3)
+
+For a spherical sector of radius r and half-aperture angle phi:
+
+    V_sector = (2/3) * pi * r^3 * (1 - cos(phi))
+
+Equivalently, using spherical-cap height h:
+
+    h = r * (1 - cos(phi))
+    V_sector = (2/3) * pi * r^2 * h
+
+### 2. Dielectric and Electric Field
+
+Assume the region between the spherical conductors contains a homogeneous, isotropic, linear dielectric.
+
+Notation:
+
+    Q       : Electric charge (C)
+    r       : Radial coordinate (m)
+    epsilon : Absolute permittivity (F/m)
+    epsilon_0 : Vacuum permittivity (F/m)
+    kappa   : Relative permittivity (dimensionless)
+    E(r)    : Radial electric field magnitude (V/m)
+
+Definitions:
+
+    epsilon = kappa * epsilon_0
+
+For charge +Q on the inner conductor and -Q on the outer conductor:
+
+    E(r) = Q / (4 * pi * epsilon * r^2)
+
+Domain:
+
+    a < r < b
+
+For the same free charge Q, a dielectric reduces the electric field relative to vacuum by the factor kappa.
+
+### 3. Concentric Spherical Capacitor
+
+The capacitance of two concentric spherical conductors is:
+
+    C = 4 * pi * epsilon * a * b / (b - a)
+
+Notation:
+
+    C       : Capacitance (F)
+    Delta_V : Potential difference (V)
+
+The potential difference is:
+
+    Delta_V = Q / (4 * pi * epsilon) * (1/a - 1/b)
+
+Using:
+
+    C = Q / Delta_V
+
+Substitution gives:
+
+    C = 4 * pi * epsilon * a * b / (b - a)
+
+### 4. Special Cases
+
+#### Isolated Sphere
+
+As the outer conductor approaches infinity:
+
+    b -> infinity
+    C -> 4 * pi * epsilon * a
+
+This is the capacitance of an isolated conducting sphere in an infinite, uniform dielectric medium.
+
+#### Thin Spherical Shell
+
+For a small separation:
+
+    d = b - a
+    d << a
+
+The capacitance approaches:
+
+    C ~ 4 * pi * epsilon * a^2 / d
+
+Thus, capacitance increases as the separation between the spherical conductors decreases.
+
+### 5. Diode and Capacitor Circuit
+
+A diode is a nonlinear electrical component that permits current preferentially in one direction.
+
+When connected to a spherical capacitor, it may control charging and discharging behavior depending on circuit configuration and applied voltage.
+
+Notation:
+
+    I_D : Diode current (A)
+    V_D : Diode voltage (V)
+    I_S : Reverse saturation current (A)
+    n   : Diode ideality factor (dimensionless)
+    V_T : Thermal voltage (V)
+    t   : Time (s)
+
+An idealized diode current relation is:
+
+    I_D = I_S * (exp(V_D / (n * V_T)) - 1)
+
+For a capacitor with constant capacitance:
+
+    Q = C * V_C
+    I_C = dQ/dt
+    I_C = C * dV_C/dt
+
+The diode and capacitor equations can be coupled through circuit constraints to describe charging, rectification, or controlled discharge.
+
+The precise dynamics depend on the circuit topology, applied voltage, and component characteristics.
+
+### 6. Numerical Example
+
+Given:
+
+    a = 0.05 m
+    b = 0.10 m
+    epsilon = 8.85e-12 F/m
+
+The capacitance is:
+
+    C = 4 * pi * epsilon * a * b / (b - a)
+    C = 4 * pi * (8.85e-12) * (0.05 * 0.10) / 0.05
+    C ~ 1.11e-11 F
+    C ~ 11.1 pF
