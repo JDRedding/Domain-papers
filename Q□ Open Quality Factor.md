@@ -1,6 +1,8 @@
 # Q□: Open Quality Factor
 Q□ provisionally identifies the unresolved factor in the proposed converse-triangle construction. The central question is whether the forward and converse relations support admissible reconstruction. Until that relationship is established, Q□ remains open.
 
+Q□ functions as the irrational/irrelational generator substrate (not a set). It is the sole locus of irrationality; all observables arise only after reflection, quotienting, and rationalization. This formalizes *a quality factor with unresolved admissibility* that couples forward (T⁺) and converse (T⁻) relational orientations while keeping an open/unsealed state (□) until explicit mapping, compatibility, reconstruction, and admissibility tests are satisfied.
+
 **Fundamental Principle:** An unresolved condition is neither accepted nor rejected. Admissibility must be established before closure.
 
 1. Q chooses, filters, holds, and seals admissible projections.
