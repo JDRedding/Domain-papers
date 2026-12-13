@@ -541,3 +541,13 @@ Forward diode conduction reduces positive shell-to-core voltage.
 Sustained negative-core charge accumulation requires an internal charge-separation mechanism or an additional coupling path that supplies energy against the diode and leakage response.
 
 Potential extensions include explicitly modeled electromagnetic feedthroughs, apertures, or other asymmetric excitation mechanisms.
+
+## Appendix: Key Physical Takeaways of Model
+
+This consolidated formulation effectively isolates the core electrodynamic bottleneck of an enclosed, shielded-core collector:
+
+1. Faraday Cage Decoupling: Because $Q_{\text{core}} = -C_{\text{int}} V_{SC}$ depends only on the internal potential difference $V_{SC}$ and not on $V_{\text{shell}}$ relative to infinity, external charging ($I_{\text{env}}$) simply raises the common-mode potential of the entire assembly. Without an internal path to a separate reference ground or an internal EMF source, $V_{\text{shell}}$ and $V_{\text{core}}$ float upward together.
+
+2. Diode Polarity & Equilibrium: With the diode anode on the outer shell and cathode on the inner core, any positive potential difference ($V_{SC} = V_{\text{shell}} - V_{\text{core}} > 0$) forward-biases the diode. This drives $V_{SC} \to 0$ rather than pumping charge separation. Conversely, if $V_{SC} < 0$ (core more positive than shell), the diode blocks conventional reverse current (up to $-I_{S}$), trapping a positive core charge rather than a negative one.
+ 
+4. Power Balance: In the final power equation, $-V_{SC}(I_D + I_{\text{leak}})$ represents pure internal dissipation (Joule heating/recombination in the diode and dielectric leakage) whenever $V_{SC}$ and $(I_D + I_{\text{leak}})$ share the same sign, leaving $V_{\text{shell}}(I_{\text{env}} - \dot{Q}_{\text{ind}})$ as the only net power exchange with the environment.
