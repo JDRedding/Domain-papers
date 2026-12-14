@@ -151,7 +151,7 @@ The sidestep therefore exposes a prover's mechanism, not an independent proof th
 
 ## Future Work
 
-Theorema Transitus provides an initial test case for Lean Structural De-Obfuscation (LSD), using RSE, RDGA, and SID to expose relational structure and distinguish proved invariants, assumed premises, inherited properties, and unresolved semantic obligations. Future work will extend this examination to formal theorems generally, making their structural dependencies and mathematical interpretations independently examinable. Reflexive examination must also apply to the extracted representations themselves, ensuring de-obfuscation exposes rather than merely relocates obscurity.
+Theorema Transitus provides an initial test case for Lean Structural De-obfuscation (LSD), using RSE, RDGA, and SID to expose relational structure and distinguish proved invariants, assumed premises, inherited properties, and unresolved semantic obligations. Future work will extend this examination to formal theorems generally, making their structural dependencies and mathematical interpretations independently examinable. Reflexive examination must also apply to the extracted representations themselves, ensuring de-obfuscation exposes rather than merely relocates obscurity.
 
 ## Appendix A: Reflexivity, Recursion, and Circularity
 
