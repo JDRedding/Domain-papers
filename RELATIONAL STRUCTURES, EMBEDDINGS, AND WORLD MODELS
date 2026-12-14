@@ -1,0 +1,93 @@
+RELATIONAL STRUCTURES, EMBEDDINGS, AND WORLD MODELS
+
+1. FUNDAMENTALS
+D: Distinctions (entities, states, concepts)
+R: Relations among distinctions
+N: Neighborhoods defined by relational adjacency
+G: Graph structures encoding D and R
+K: Knowledge structures with typed relations
+A: Attention patterns weighting relational influence
+E: Embeddings mapping structure into vectors
+L: Latent spaces containing learned representations
+W: World models representing states and dynamics
+
+2. TYPES AND VARIABLES
+D = {d_i}, d_i: entity or distinction
+R subseteq D x T x D, T: relation types
+G = (D,R), typed directed graph
+N_k(d_i) = {d_j | dist_G(d_i,d_j) <= k}
+K = (D,R,T,C), C: constraints
+e: D -> R^m, embedding function
+z_i = e(d_i), z_i in L subseteq R^m
+a_ij = attention weight from i to j
+A = [a_ij], attention matrix
+x_t in X, system state at time t
+u_t in U, action or external input
+F: X x U -> X, state transition
+W = (X,U,F,O), O: observation model
+
+3. STRUCTURAL REPRESENTATION
+Relations -> Neighborhoods -> Graphs
+Graphs -> Embeddings -> Latent Spaces
+
+4. RELATIONAL LEARNING
+Relations -> Graphs -> Knowledge Structures
+Knowledge Structures -> Attention Patterns
+Attention Patterns -> Embeddings -> Latent Spaces
+Latent Spaces + Dynamics -> World Models
+
+5. CORE OPERATIONS
+R(d_i,d_j,t): typed relational connection
+N_k(d_i): k-hop relational neighborhood
+z_i = e(d_i): vector representation
+a_ij = softmax_j(q_i^T k_j / sqrt(m))
+h_i' = sum_j(a_ij v_j): attention aggregation
+z_(t+1) = F_L(z_t,u_t): latent transition
+x_hat_t = decode(z_t): state reconstruction
+
+6. RELATIONAL PRINCIPLES
+Relations establish dependencies.
+Neighborhoods expose local relational context.
+Graphs encode explicit relational topology.
+Knowledge structures organize typed relations.
+Attention dynamically weights information exchange.
+Embeddings project structure into vector spaces.
+Latent spaces organize learned representations.
+World models introduce state evolution and prediction.
+
+7. REPRESENTATION CONSTRAINTS
+Structure != Representation != Dynamics
+Embedding != Exact relational reconstruction
+Attention != Causation
+Latent similarity != Relational equivalence
+World model != Territory
+
+8. RDG-MFE-Q INTERPRETATION
+Distinction -> Relation -> Dynamics -> Structure
+Structure -> Geometry -> Frames -> Projections
+Projections -> Triangulation -> Territory
+
+RDGA: Relational algebraic representation
+SID: Structural decomposition and reconstruction
+PED: Dynamic influence and evaluation
+Q: Admissibility and projection control
+MFE: Dynamic field and phase representation
+
+9. FUNDAMENTAL QUESTION
+Can a relational structure be projected into
+graphs, embeddings, and latent spaces while
+preserving the information required for exact
+reconstruction?
+
+Exact reconstruction requires an injective
+encoding over the admissible structure class,
+or sufficient retained reconstruction metadata.
+
+CORE PRINCIPLE
+Relations are foundational.
+Graphs encode relations.
+Embeddings represent relational information.
+Latent spaces organize learned representations.
+Dynamics governs relational change.
+World models approximate evolving systems.
+Geometry is derived, not presumed fundamental.
