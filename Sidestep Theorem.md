@@ -149,3 +149,64 @@ $$
 
 The sidestep therefore exposes a prover's mechanism, not an independent proof that its assumptions hold, nor a guarantee that the construction corresponds to the intended mathematical truth.
 
+## Appendix A: Reflexivity, Recursion, and Circularity
+
+Theorema Transitus is reflexive: its epistemological examination applies to its own premises, construction, and interpretation. Formal closure and semantic justification remain distinct but interdependent concerns.
+
+### Types and Notation
+- $T$: Theorema Transitus.
+- $\mathcal J$: Set of justification records.
+- $\mathcal O$: Set of possible epistemological obligations.
+- $J_n\in\mathcal J$: Justification record at depth $n\in\mathbb N$.
+- $E:\mathcal J\to\mathcal J\times\mathcal P(\mathcal O)$: Examination operator.
+- $O_n\subseteq\mathcal O$: Outstanding obligations.
+- $H\in\mathbb N$: Finite examination horizon.
+- $a\prec_J b$: Justification of $b$ depends on $a$.
+
+### Reflexive Examination
+$$
+E(J_n)=(J_{n+1},O_{n+1})
+$$
+
+$$
+J_0=J(T),\qquad J(T)\in{Dom}(E)
+$$
+
+The examination recursively evaluates its own justification without necessarily establishing semantic adequacy.
+
+### Recursion Versus Circularity
+Recursion iterates examination:
+
+$$
+J_0\to J_1\to\cdots\to J_H
+$$
+
+Circularity occurs when justification dependencies form a cycle:
+
+$$
+a_0\prec_J a_1\prec_J\cdots\prec_J a_0
+$$
+
+Therefore:
+
+$$
+\boxed{\text{Recursion}\not\Rightarrow\text{Circularity}}
+$$
+
+Recursive examination is not circular justification unless its dependencies introduce an unsupported justificatory cycle.
+
+### Closure and Epistemological Horizon
+At finite horizon $H$, unresolved obligations may remain:
+
+$$
+O_H\neq\varnothing
+$$
+
+Thus:
+
+$$
+\boxed{\text{Formal Closure}\not\Rightarrow\text{Exhaustive Justification}}
+$$
+
+**Reflexive Principle:** Theorema Transitus both establishes structural closure and exposes the epistemological limits of that closure, including its own.
+
