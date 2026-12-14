@@ -136,12 +136,6 @@ theorem sidestep_submonoid
 5. Arbitrary finite compositions remain within the submonoid.
 6. Existing Mathlib submonoid theorems become reusable.
 
-An invariant predicate defines a subset.
-Preservation under composition establishes closure.
-Associativity is inherited from the ambient monoid.
-Arbitrary finite compositions remain within the submonoid.
-Existing Mathlib submonoid theorems become reusable.
-
 The essential transition is:
 
 $$
