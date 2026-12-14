@@ -1,0 +1,156 @@
+# The Sidestep Theorem (Theorema Transitus)
+
+The Sidestep Theorem (*Theorema Transitus*) exposes the sleight-of-hand transition from local invariant preservation to structural closure. Its value lies in proof exposure: establish identity and composition preservation once, construct the corresponding submonoid, and inherit the available algebraic results. Its broader significance concerns the distinction between formal verification and mathematical interpretation.
+
+**Lean verifies the presupposed formal implication. The mathematical obligations and semantic correspondence remain separate questions.**
+
+The critical question is whether the proof's premises, definitions, and dependencies were selected to establish the intended mathematical proposition or adjusted merely to obtain a formally accepted conclusion.
+
+The sidestep therefore exposes a prover's mechanism, not an independent proof of the invariants or a guarantee of mathematical truth. The concern is not that Lean can prove any arbitrary proposition from consistent foundations, but that sufficiently permissive or inconsistent assumptions can make otherwise unjustified conclusions formally derivable.
+
+In particular, a formally valid proof can be presented as establishing more than its premises and definitions actually warrant. A formal construction, as demonstrated here, may not correspond to its intended mathematical interpretation.
+
+Formal provability establishes derivability within a specified system. It does not independently establish the legitimacy of the premises, the adequacy of the definitions, or the truth of the intended interpretation.
+
+## Invariant Preservation to Structural Closure
+
+The sidestep replaces repeated closure proofs with a reusable structural construction.
+
+Instead of independently proving preservation for every finite composition, a generated proof establishes:
+
+$$P(e)$$
+
+$$P(x)\land P(y)\Rightarrow P(x\circ y)$$
+
+Then it constructs the submonoid.
+
+Subsequent finite-composition properties follow from its algebraic structure.
+
+The reused mechanism:
+
+1. Define the invariant.
+2. Verify identity preservation.
+3. Verify binary composition preservation.
+4. Construct the submonoid.
+5. Reuse established submonoid properties.
+
+### 1. Types, Variables, and Notation
+
+* `α : Type*` - Arbitrary type.
+* `M : Type*` - Monoid carrier.
+* `[Monoid M]` - Associative multiplication with identity.
+* `op : α → α → α` - Binary composition operator.
+* `P : M → Prop` - Invariant predicate.
+* `S_P = {x : M | P x}` - Invariant-preserving subset.
+* `e = 1` - Monoid identity.
+* `x, y, z : M` - Elements.
+* `hid : P 1` - Identity satisfies the invariant.
+* `hpres` - Composition preserves the invariant.
+* `Submonoid M` - Subset containing identity and closed under multiplication.
+
+### 2. Mathematical Fundamentals
+
+Let $(M,\circ,e)$ be a monoid and $P:M\to\mathrm{Prop}$ an invariant predicate.
+
+Define:
+
+$$S_P=\{x\in M\mid P(x)\}$$
+
+Monoid properties:
+
+**Closure**
+
+$$\forall x,y\in M,\quad x\circ y\in M$$
+
+**Associativity**
+
+$$(x\circ y)\circ z=x\circ(y\circ z)$$
+
+**Identity**
+
+$$e\circ x=x\circ e=x$$
+
+A monoid does not require commutativity or inverses.
+
+### 3. Sidestep Theorem
+
+Hypotheses:
+
+$$H_1=P(e)$$
+
+$$H_2=\forall x,y\in M,\quad P(x)\land P(y)\Rightarrow P(x\circ y)$$
+
+Theorem:
+
+$$\boxed{ H_1\land H_2 \Rightarrow S_P\text{ is a submonoid of }M }$$
+
+Equivalently:
+
+$$\boxed{ P(e)\land \left[ \forall x,y,\, P(x)\land P(y)\Rightarrow P(x\circ y) \right] \Rightarrow {Submonoid}(S_P) }$$
+
+Here, ${Submonoid}(S_P)$ means that $S_P$ carries the induced submonoid structure.
+
+### 4. Lean 4 Formalization
+
+```lean
+import Mathlib.Algebra.Group.Submonoid.Basic
+
+def isClosedUnderComposition {α : Type*}
+    (op : α → α → α) (S : Set α) : Prop :=
+  ∀ x y, x ∈ S → y ∈ S → op x y ∈ S
+
+-- Generic invariant-preservation sidestep
+theorem sidestep_closure {α : Type*}
+    (op : α → α → α)
+    (P : α → Prop)
+    (hpres : ∀ x y, P x → P y → P (op x y)) :
+    isClosedUnderComposition op {x | P x} := by
+  intro x y hx hy
+  exact hpres x y hx hy
+
+-- Monoid specialization
+theorem sidestep_submonoid
+    {M : Type*} [Monoid M]
+    (P : M → Prop)
+    (hid : P 1)
+    (hpres : ∀ x y, P x → P y → P (x * y)) :
+    ∃ S : Submonoid M,
+      (S : Set M) = {x | P x} := by
+  let S : Submonoid M := {
+    carrier := {x | P x}
+    one_mem' := hid
+    mul_mem' := by
+      intro x y hx hy
+      exact hpres x y hx hy
+  }
+  exact ⟨S, rfl⟩
+
+```
+
+### 5. What the Theorem Establishes
+
+1. An invariant predicate defines a subset.
+2. Preservation under composition establishes closure.
+3. Identity preservation establishes membership of the identity.
+4. Associativity is inherited from the ambient monoid.
+5. Arbitrary finite compositions remain within the submonoid.
+6. Existing Mathlib submonoid theorems become reusable.
+
+An invariant predicate defines a subset.
+Preservation under composition establishes closure.
+Associativity is inherited from the ambient monoid.
+Arbitrary finite compositions remain within the submonoid.
+Existing Mathlib submonoid theorems become reusable.
+
+The essential transition is:
+
+$$
+\boxed{ 
+\text{Identity and Composition Preservation} 
+\Rightarrow 
+\text{Structural Closure} 
+}
+$$
+
+The sidestep therefore exposes a prover's mechanism, not an independent proof that its assumptions hold, nor a guarantee that the construction corresponds to the intended mathematical truth.
+
