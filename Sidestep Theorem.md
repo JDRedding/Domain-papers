@@ -7,7 +7,7 @@ The Sidestep Theorem (Theorema Transitus) exposes the sleight-of-hand transition
     Lean verifies the presupposed formal implication. The mathematical obligations and
     semantic correspondence remain separate questions.
 
-The critical question is whether the proof's premises, definitions, and dependencies were selected to establish the intended mathematical proposition or adjusted merely to obtain a formally accepted conclusion. They prover hasn't necessarily proved the proposition, only engineered a proposition that the prover can successfully verify.
+The critical question is whether the proof's premises, definitions, and dependencies were selected to establish the intended mathematical proposition or adjusted merely to obtain a formally accepted conclusion. The prover hasn't necessarily proved the proposition, only engineered a proposition that the prover can successfully verify.
 
 The sidestep therefore exposes a prover's mechanism, not an independent proof of the invariants or a guarantee of mathematical truth. The concern is not that Lean can prove any arbitrary proposition from consistent foundations, but that sufficiently permissive or inconsistent assumptions can make otherwise unjustified conclusions formally derivable.
 
