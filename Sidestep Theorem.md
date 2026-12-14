@@ -1,4 +1,5 @@
-# The Sidestep Theorem (Theorema Transitus)
+# The Sidestep Theorem 
+## Theorema Transitus
 
 The Sidestep Theorem (*Theorema Transitus*) exposes the sleight-of-hand transition from local invariant preservation to structural closure. Its value lies in proof exposure: establish identity and composition preservation once, construct the corresponding submonoid, and inherit the available algebraic results. Its broader significance concerns the distinction between formal verification and mathematical interpretation.
 
