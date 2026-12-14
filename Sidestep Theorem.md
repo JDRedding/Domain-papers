@@ -9,9 +9,9 @@ The Sidestep Theorem (Theorema Transitus) exposes the sleight-of-hand transition
 
 The critical question is whether the proof's premises, definitions, and dependencies were selected to establish the intended mathematical proposition or adjusted merely to obtain a formally accepted conclusion. The prover hasn't necessarily proved the proposition, only engineered a proposition that the prover can successfully verify.
 
-The sidestep therefore exposes a prover's mechanism, not an independent proof of the invariants or a guarantee of mathematical truth. The concern is not that Lean can prove any arbitrary proposition from consistent foundations, but that sufficiently permissive or inconsistent assumptions can make otherwise unjustified conclusions formally derivable.
+The sidestep therefore exposes a prover's mechanism, not an independent proof of the invariants or a guarantee of mathematical truth. The concern is that Lean can prove any arbitrary proposition from consistent foundations, and, more importantly here, that sufficiently permissive or inconsistent assumptions can make otherwise unjustified conclusions formally derivable.
 
-In particular, a formally valid proof can be presented as establishing more than its premises and definitions actually warrant. A formal construction, as demonstrated here, may not correspond to its intended mathematical interpretation. Formal provability establishes derivability within a specified system. It does not independently establish the legitimacy of the premises, the adequacy of the definitions, or the truth of the intended interpretation. The sidestep both accomplishes structural closure and exposes the limits of what that closure establishes.
+In particular, a formally valid proof can be presented as establishing more than its premises and definitions actually warrant. A formal construction, as demonstrated here, may or may not correspond to its intended mathematical interpretation. Formal provability establishes derivability within a specified system. It does not independently establish the legitimacy of the premises, the adequacy of the definitions, or the truth of the intended interpretation. The sidestep both accomplishes structural closure and exposes the limits of what that closure establishes.
 
 ## Invariant Preservation to Structural Closure
 
