@@ -1,4 +1,5 @@
-# Nikola Tesla's Electric Arc Lamp, US335786 (1886)
+# Nikola Tesla's Electric Arc Lamp
+## US335786 (1886)
 
 The central relationship is the position dependence of magnetic inductance. A changing current modifies magnetic flux linkage, while armature movement modifies the magnetic geometry. Both effects contribute to induced EMF. The same inductance gradients determine electromagnetic force through magnetic co-energy.
 
