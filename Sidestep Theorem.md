@@ -4,8 +4,8 @@ Epistemological examinations
 ## Theorema Transitus
 The Sidestep Theorem (Theorema Transitus) exposes the sleight-of-hand transition from local invariant preservation to structural closure, revealing how a formally valid construction may conceal unresolved semantic obligations. Its value lies in proof exposure: establish identity and composition preservation once, construct the corresponding submonoid, and inherit the available algebraic results. Its broader significance concerns the distinction between formal verification and mathematical interpretation.
 
-    Lean verifies the presupposed formal implication. The mathematical obligations and semantic
-    correspondence remain separate questions.**
+    Lean verifies the presupposed formal implication. The mathematical obligations and
+    semantic correspondence remain separate questions.**
 
 The critical question is whether the proof's premises, definitions, and dependencies were selected to establish the intended mathematical proposition or adjusted merely to obtain a formally accepted conclusion. They prover hasn't necessarily proved the proposition, only engineered a proposition that the prover can successfully verify.
 
