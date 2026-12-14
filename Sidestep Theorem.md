@@ -2,7 +2,7 @@
 Epistemological examinations
 
 ## Theorema Transitus
-The Sidestep Theorem (*Theorema Transitus*) exposes the sleight-of-hand transition from local invariant preservation to structural closure. Its value lies in proof exposure: establish identity and composition preservation once, construct the corresponding submonoid, and inherit the available algebraic results. Its broader significance concerns the distinction between formal verification and mathematical interpretation.
+The Sidestep Theorem (*Theorema Transitus*) exposes the sleight-of-hand transition from local invariant preservation to structural closure. The transition from local preservation to closure, exposing how a formally valid construction may conceal semantic obligations. Its value lies in proof exposure: establish identity and composition preservation once, construct the corresponding submonoid, and inherit the available algebraic results. Its broader significance concerns the distinction between formal verification and mathematical interpretation.
 
 **Lean verifies the presupposed formal implication. The mathematical obligations and semantic correspondence remain separate questions.**
 
