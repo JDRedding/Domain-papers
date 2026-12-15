@@ -1,14 +1,14 @@
 # Tesla's System of Electrical Distribution
-Methodological system analysis of the raw object (data artifact) to a meaningful, verified interpretation.
-
-**Method:** Artifact → Structure → Relations → Equations → Invariants → Interpretation
-
 ## Patent US381970 (1888)
 
 **Inventor:** Nikola Tesla  
 **Filed:** December 23, 1887  
 **Patented:** May 1, 1888  
 **Source:** [U.S. Patent 381,970](https://patents.google.com/patent/US381970A/en)  
+
+Methodological system analysis of the raw object (data artifact) to a meaningful, verified interpretation.
+
+**Method:** Artifact → Structure → Relations → Equations → Invariants → Interpretation
 
 ## Abstract
 
