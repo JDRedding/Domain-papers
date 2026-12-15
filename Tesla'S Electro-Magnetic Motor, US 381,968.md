@@ -232,7 +232,7 @@ $$
 $$
 
 $$
-\psi(\theta,t)=\operatorname{Re}\Psi(\theta,t)
+\psi(\theta,t)={Re}\Psi(\theta,t)
 $$
 
 The individual winding contributions oscillate along fixed axes, while their resultant magnetic configuration rotates.
@@ -610,7 +610,7 @@ $$
 The resultant angular orientation is:
 
 $$
-\boxed{\theta_{\max}(t)=\operatorname{atan2}(B\sin(\omega t),A\cos(\omega t))}
+\boxed{\theta_{\max}(t)={atan2}(B\sin(\omega t),A\cos(\omega t))}
 $$
 
 For $A\neq B$, angular progression is generally nonuniform.
