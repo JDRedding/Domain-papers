@@ -1,4 +1,6 @@
 # Tesla's System of Electrical Distribution
+Methodological system analysis of the raw object (data artifact) to a meaningful, verified interpretation.
+
 **Method:** Artifact → Structure → Relations → Equations → Invariants → Interpretation
 
 ## Patent US381970 (1888)
