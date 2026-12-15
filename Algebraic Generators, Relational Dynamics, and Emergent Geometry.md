@@ -740,7 +740,7 @@ Its central unresolved challenge is proving that admissibility-constrained relat
 
 ## References
 
-1. Hamilton, W. R. (1844). *On a New Species of Imaginary Quantities Connected with a Theory of Quaternions*. Proceedings of the Royal Irish Academy, 2, 424–434. [Historical text](https://www.maths.tcd.ie/pub/HistMath/People/Hamilton/Quatern1/Quatern1.pdf).
+1. Hamilton, W. R. (1844). *On a New Species of Imaginary Quantities Connected with a Theory of Quaternions*. Proceedings of the Royal Irish Academy, 2, 424–434. [Historical text](https://archive.org/details/jstor-20520177).
 2. Hamilton, W. R. (1844–1850). *On Quaternions; or on a New System of Imaginaries in Algebra*. Philosophical Magazine. [Historical text](https://emis.de/classics/Hamilton/OnQuat.pdf).
 3. Steinmetz, C. P. (1897). *Theory and Calculation of Alternating Current Phenomena*. W. J. Johnston Company. [Historical edition](https://archive.org/details/theoryandcalcul04berggoog).
 4. Weisstein, E. W. *Quaternion Rotation*. MathWorld. [Mathematical reference](https://mathworld.wolfram.com/QuaternionRotation.html).
