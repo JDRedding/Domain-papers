@@ -652,7 +652,30 @@ It does not independently establish:
 
 These require additional definitions, constructions, and proofs.
 
-## 11. Comparative Analysis
+## 11. Future Work
+
+The principal research tasks are:
+
+1. **Generator reconstruction:** Identify generators from observable relational transformations.
+2. **Admissibility composition:** Determine when admissible sequences remain admissible under further composition.
+3. **Noncommutative dynamics:** Examine ordered generator effects on relational coherence and closure.
+4. **Pseudometric construction:** Derive $d_\Gamma$ explicitly from closure dynamics.
+5. **Standing and persistence:** Establish sufficient conditions for stable relational organization.
+6. **Cross-scale generation:** Determine how effective generators transform under coarse-graining.
+7. **Predictive validation:** Test inferred geometry against withheld relational observations.
+
+A minimal constructive experiment should compare commutative, noncommutative, and admissibility-constrained generation on finite relational systems.
+
+The resulting geometry must be evaluated independently of the observations used to construct it.
+
+## External Links and References
+
+1. Hamilton, W. R. (1844). *On a New Species of Imaginary Quantities Connected with a Theory of Quaternions*. Proceedings of the Royal Irish Academy, 2, 424–434. [Historical text](https://archive.org/details/jstor-20520177).
+2. Hamilton, W. R. (1844–1850). *On Quaternions; or on a New System of Imaginaries in Algebra*. Philosophical Magazine. [Historical text](https://emis.de/classics/Hamilton/OnQuat.pdf).
+3. Steinmetz, C. P. (1897). *Theory and Calculation of Alternating Current Phenomena*. W. J. Johnston Company. [Historical edition](https://archive.org/details/theoryandcalcul04berggoog).
+4. Weisstein, E. W. *Quaternion Rotation*. MathWorld. [Mathematical reference](https://mathworld.wolfram.com/QuaternionRotation.html).
+
+## Appendix: Comparative Analysis
 
 ### Steinmetz
 
@@ -688,7 +711,7 @@ These require additional definitions, constructions, and proofs.
 
 The comparison identifies complementary mathematical principles without treating the three frameworks as equivalent.
 
-## 12. Historical Relations
+## Appendix: Historical Relations
 
 Steinmetz demonstrates how physical periodicity can be translated into calculable algebraic phase relationships. Hamilton demonstrates how noncommutative multiplication preserves composition order and supports spatial rotation. Relation Dynamic Geometry proposes that relational generators, admissibility, and dynamical closure precede the reconstruction of geometric structure. The distinction is not between systems with and without algebraic constraints. Complex numbers and quaternions possess well-defined algebraic laws. Rather, the proposed extension makes **relational admissibility and persistent organization explicit components of generation**.
 
@@ -699,26 +722,3 @@ This separates:
 3. What generated organizations achieve closure.
 4. What structures persist.
 5. What geometry can be reconstructed from those structures.
-
-## 13. Future Work
-
-The principal research tasks are:
-
-1. **Generator reconstruction:** Identify generators from observable relational transformations.
-2. **Admissibility composition:** Determine when admissible sequences remain admissible under further composition.
-3. **Noncommutative dynamics:** Examine ordered generator effects on relational coherence and closure.
-4. **Pseudometric construction:** Derive $d_\Gamma$ explicitly from closure dynamics.
-5. **Standing and persistence:** Establish sufficient conditions for stable relational organization.
-6. **Cross-scale generation:** Determine how effective generators transform under coarse-graining.
-7. **Predictive validation:** Test inferred geometry against withheld relational observations.
-
-A minimal constructive experiment should compare commutative, noncommutative, and admissibility-constrained generation on finite relational systems.
-
-The resulting geometry must be evaluated independently of the observations used to construct it.
-
-## External Links and References
-
-1. Hamilton, W. R. (1844). *On a New Species of Imaginary Quantities Connected with a Theory of Quaternions*. Proceedings of the Royal Irish Academy, 2, 424–434. [Historical text](https://archive.org/details/jstor-20520177).
-2. Hamilton, W. R. (1844–1850). *On Quaternions; or on a New System of Imaginaries in Algebra*. Philosophical Magazine. [Historical text](https://emis.de/classics/Hamilton/OnQuat.pdf).
-3. Steinmetz, C. P. (1897). *Theory and Calculation of Alternating Current Phenomena*. W. J. Johnston Company. [Historical edition](https://archive.org/details/theoryandcalcul04berggoog).
-4. Weisstein, E. W. *Quaternion Rotation*. MathWorld. [Mathematical reference](https://mathworld.wolfram.com/QuaternionRotation.html).
