@@ -9,9 +9,7 @@
 
 Hamilton's quaternion algebra and Steinmetz's symbolic method demonstrate how algebraic multiplication generates transformations, phase relationships, and geometric representations. Hamilton establishes noncommutative composition, while Steinmetz applies commutative complex multiplication to alternating-current phenomena.
 
-This paper compares these constructions with Relational Dynamic Geometry–Momentum Flux Engine–Quality Factor (RDG–MFE–Q), a proposed generative framework in which relational distinctions and dynamics precede geometry. The central extension is admissibility-constrained generation: algebraic composition determines possible transformations, while Q□ determines which relational constructions are admissible.
-
-The comparison distinguishes established algebraic identities from proposed relational constructions and identifies the requirements for dynamical closure, persistence, emergent geometry, and cross-scale consistency.
+This paper compares these constructions with Relational Dynamic Geometry–Momentum Flux Engine–Quality Factor (RDG–MFE–Q), a proposed generative framework in which relational distinctions and dynamics precede geometry. The central extension is admissibility-constrained generation: algebraic composition determines possible transformations, while Q□ determines which relational constructions are admissible. The comparison distinguishes established algebraic identities from proposed relational constructions and identifies the requirements for dynamical closure, persistence, emergent geometry, and cross-scale consistency.
 
 ## 1. Introduction
 
@@ -25,9 +23,7 @@ Three mathematical approaches are compared:
 2. **Hamilton:** Noncommutative quaternion multiplication distinguishes ordered compositions.
 3. **Relation Dynamic Geometry:** Relational generators produce candidate structures subject to admissibility, closure, and persistence.
 
-The first two operate within established algebras. Relation Dynamic Geometry proposes that relational organization and geometry can emerge from generative dynamics rather than being assumed as primitives.
-
-The comparison does not assert equivalence between these frameworks.
+The first two operate within established algebras. Relation Dynamic Geometry proposes that relational organization and geometry can emerge from generative dynamics rather than being assumed as primitives. The comparison does not assert equivalence between these frameworks.
 
 ### Overview
 
