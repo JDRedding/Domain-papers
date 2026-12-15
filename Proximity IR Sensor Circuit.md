@@ -287,5 +287,162 @@ $$
 
 The observed LED configuration is a finite projection of an underlying continuous optical interaction. The inferred distance depends on the admissibility of the signal and the stability of the assumed optical conditions.
 
+### External Articles and References
 
+- [Texas Instruments LM3914 Datasheet](https://www.ti.com/lit/ds/symlink/lm3914.pdf)
+- [BC547 Transistor Pinout and Specifications](https://www.rs-online.com/designspark/basics-of-bc547)
 
+## Appendix: Circuit Layout, Pinouts, and Fundamentals
+### Circuit Overview
+
+The proximity IR sensor converts reflected infrared intensity into discrete LED states using an IR emitter, phototransistor receiver, BC547 amplifier, and LM3914 bar-graph driver.
+
+```text
+IR EMITTER -> OBJECT -> IR RECEIVER
+                            |
+                            v
+                       BC547 NPN
+                            |
+                            v
+                       LM3914 IC
+                            |
+                            v
+                      LED1..LED10
+```
+
+The LED display represents reflected signal strength, not directly measured distance.
+
+### Circuit Layout
+
+Proposed 9 V circuit topology:
+
+```text
+                         +9V
+                          |
+          +---------------+----------------+
+          |               |                |
+       R_IR 220R       R_C 10k         LM3914
+          |               |           Pin 3 (V+)
+       IR LED             +---- V_C ------+
+          |               |               |
+         GND              C               |
+                        BC547             |
+                          B               |
+                          E               |
+                          |               |
+                         GND              |
+                                          |
++9V                                       |
+ |                                        |
+IR PHOTOTRANSISTOR                        |
+ |                                        |
+ +---- R_B 10k ---- BC547 BASE            |
+ |                                        |
+R_PD 10k                                  |
+ |                                        |
+GND                                       |
+                                          |
+V_C -> Signal conditioning -> LM3914 Pin 5
+                                          |
+                                     LED1..LED10
+```
+
+The diagram is a proposed topology, not a verified reconstruction of the original circuit. Signal conditioning must scale the transistor output to the LM3914 reference range. The collector voltage may decrease with increasing reflected IR.
+
+### LM3914 Pinout
+
+DIP-18 package, top view, notch upward:
+
+```text
+                LM3914
+             +----------+
+     LED1  1 |o        | 18 LED2
+     GND   2 |         | 17 LED3
+     V+    3 |         | 16 LED4
+     RLO   4 |         | 15 LED5
+     SIG   5 |         | 14 LED6
+     RHI   6 |         | 13 LED7
+     REFOUT7 |         | 12 LED8
+     REFADJ8 |         | 11 LED9
+     MODE  9 |         | 10 LED10
+             +----------+
+```
+
+Basic configuration:
+
+```text
+Pin 2  -> GND
+Pin 3  -> +9V
+Pin 4  -> GND
+Pin 5  -> Conditioned sensor voltage
+Pin 6  -> Pin 7
+Pin 7  -> R_SET 1.2k -> Pin 8
+Pin 8  -> GND
+Pin 9  -> +9V (bar mode)
+
+Pin 1  -> LED1 cathode
+Pin 18 -> LED2 cathode
+Pin 17 -> LED3 cathode
+Pin 16 -> LED4 cathode
+Pin 15 -> LED5 cathode
+Pin 14 -> LED6 cathode
+Pin 13 -> LED7 cathode
+Pin 12 -> LED8 cathode
+Pin 11 -> LED9 cathode
+Pin 10 -> LED10 cathode
+
+All LED anodes -> +9V
+```
+
+The LM3914 provides ten current-regulated LED outputs.
+
+- Bar mode: Pin 9 connected to V+.
+- Dot mode: Pin 9 left open.
+- Reference voltage: Approximately 1.25 V in the illustrated configuration.
+- LED current: Approximately 12.5 V/R_SET, with R_SET in ohms and current in amperes.
+
+For R_SET = 1.2 kOhm:
+
+$$
+I_{\mathrm{LED}}\approx\frac{12.5}{1200}=10.4\,\mathrm{mA}
+$$
+
+### BC547 Pinout
+
+TO-92 package, flat face forward, leads downward:
+
+```text
+          BC547
+       +---------+
+       |         |
+       |  BC547  |
+       +---------+
+         | | |
+         C B E
+         1 2 3
+```
+
+- C: Collector.
+- B: Base.
+- E: Emitter.
+- Type: NPN bipolar junction transistor.
+- Function: Signal amplification or switching.
+
+Verify the pin arrangement against the specific manufacturer's datasheet.
+
+### LED Connections
+
+```text
+                 +9V
+                  |
+       +----------+----------+
+       |          |          |
+      LED1       LED2      LED10
+       |          |          |
+     Pin 1      Pin 18     Pin 10
+       |          |          |
+       v          v          v
+       LM3914 CURRENT-SINK OUTPUTS
+```
+
+Each LED anode connects to +9 V. Each cathode connects to its corresponding LM3914 output. Outputs remain electrically separate.
