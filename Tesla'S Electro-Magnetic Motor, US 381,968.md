@@ -658,8 +658,6 @@ The drawings establish a basis for reconstructing the principle, while complete 
 
 **Central distinction:** The evolving electromagnetic relation is the reconstructed mathematical object; the machines are constrained physical realizations of it.
 
-**Primary source:** Nikola Tesla, *Electro-Magnetic Motor*, US Patent 381,968, May 1, 1888. [Complete Patent and Drawings](https://patents.google.com/patent/US381968A/en).
-
 ## 14. Future Work
 
 1. **Circuit topology:** Extract the independent electrical loops, winding connections, contact rings, and brushes as explicit graphs.
@@ -668,3 +666,6 @@ The drawings establish a basis for reconstructing the principle, while complete 
 4. **Residual analysis:** Separate magnetic distortion, induced-current delay, slip, and energy dissipation.
 5. **Reverse reconstruction:** Derive the rotating magnetic configuration directly from circuit topology, excitation phases, and electromagnetic coupling without prescribing rotation in advance.
 6. **Formal verification:** Test discrete closure, continuous reconstruction, harmonic decomposition, and carrier equivalence as separate mathematical propositions.
+
+## External Articles and References
+- **Primary source:** Nikola Tesla, *Electro-Magnetic Motor*, US Patent 381,968, May 1, 1888. [Complete Patent and Drawings](https://patents.google.com/patent/US381968A/en).
