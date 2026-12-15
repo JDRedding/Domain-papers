@@ -287,7 +287,7 @@ $$
 
 The observed LED configuration is a finite projection of an underlying continuous optical interaction. The inferred distance depends on the admissibility of the signal and the stability of the assumed optical conditions.
 
-### External Articles and References
+## External Articles and References
 
 - [Texas Instruments LM3914 Datasheet](https://www.ti.com/lit/ds/symlink/lm3914.pdf)
 - [BC547 Transistor Pinout and Specifications](https://www.rs-online.com/designspark/basics-of-bc547)
