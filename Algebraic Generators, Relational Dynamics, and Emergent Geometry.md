@@ -13,6 +13,30 @@ This paper compares these constructions with Relational Dynamic Geometry–Momen
 
 The comparison distinguishes established algebraic identities from proposed relational constructions and identifies the requirements for dynamical closure, persistence, emergent geometry, and cross-scale consistency.
 
+## Overview
+
+Hamilton and Steinmetz demonstrate complementary uses of algebraic generation.
+
+Steinmetz's complex-number method represents harmonic phase relationships through commutative multiplication. Hamilton's quaternion algebra establishes noncommutative composition and supports ordered spatial rotations.
+
+Relation Dynamic Geometry proposes an additional generative level in which relational distinctions produce candidate transformations, Q□ constrains admissibility, dynamical closure establishes reachable organization, and persistent relational structure supports geometric reconstruction.
+
+The proposed sequence is:
+
+$$
+\boxed{
+\text{Algebraic Generation}
+\to\text{Relational Admissibility}
+\to\text{Dynamical Closure}
+\to\text{Persistent Structure}
+\to\text{Emergent Geometry}
+}
+$$
+
+This is a comparative mathematical research program, not a demonstrated equivalence between Hamilton, Steinmetz, and Relation Dynamic Geometry.
+
+Its central unresolved challenge is proving that admissibility-constrained relational generation produces nontrivial, persistent, and independently testable emergent geometry.
+
 ## 1. Introduction
 
 The central question is:
@@ -714,31 +738,7 @@ A minimal constructive experiment should compare commutative, noncommutative, an
 
 The resulting geometry must be evaluated independently of the observations used to construct it.
 
-## 14. Conclusion
-
-Hamilton and Steinmetz demonstrate complementary uses of algebraic generation.
-
-Steinmetz's complex-number method represents harmonic phase relationships through commutative multiplication. Hamilton's quaternion algebra establishes noncommutative composition and supports ordered spatial rotations.
-
-Relation Dynamic Geometry proposes an additional generative level in which relational distinctions produce candidate transformations, Q□ constrains admissibility, dynamical closure establishes reachable organization, and persistent relational structure supports geometric reconstruction.
-
-The proposed sequence is:
-
-$$
-\boxed{
-\text{Algebraic Generation}
-\to\text{Relational Admissibility}
-\to\text{Dynamical Closure}
-\to\text{Persistent Structure}
-\to\text{Emergent Geometry}
-}
-$$
-
-This is a comparative mathematical research program, not a demonstrated equivalence between Hamilton, Steinmetz, and Relation Dynamic Geometry.
-
-Its central unresolved challenge is proving that admissibility-constrained relational generation produces nontrivial, persistent, and independently testable emergent geometry.
-
-## References
+## External Links and References
 
 1. Hamilton, W. R. (1844). *On a New Species of Imaginary Quantities Connected with a Theory of Quaternions*. Proceedings of the Royal Irish Academy, 2, 424–434. [Historical text](https://archive.org/details/jstor-20520177).
 2. Hamilton, W. R. (1844–1850). *On Quaternions; or on a New System of Imaginaries in Algebra*. Philosophical Magazine. [Historical text](https://emis.de/classics/Hamilton/OnQuat.pdf).
