@@ -88,6 +88,7 @@ This is a comparative program, not a equivalence between Hamilton, Steinmetz, an
 6. Geometry is derived from relational organization rather than assumed as primitive.
 
 ## 3. Steinmetz: Commutative Phase Generation
+Physical periodicity is represented through commutative algebraic phase generation. The algebra is established independently of the particular circuit.
 
 ### 3.1 Complex Multiplication
 
@@ -156,9 +157,8 @@ $$
 
 Steinmetz's symbolic method translates periodic electrical behavior into algebraic calculations of magnitude and phase.
 
-**Interpretation:** Physical periodicity is represented through commutative algebraic phase generation. The algebra is established independently of the particular circuit.
-
 ## 4. Hamilton: Noncommutative Generation
+Hamilton demonstrates how noncommutative algebraic generators encode ordered transformations. The quaternion algebra itself remains predefined.
 
 ### 4.1 Quaternion Algebra
 
@@ -223,8 +223,6 @@ v'=qvq^{-1}
 $$
 
 Quaternion multiplication supplies the composition structure; conjugation supplies the corresponding spatial rotation.
-
-**Interpretation:** Hamilton demonstrates how noncommutative algebraic generators encode ordered transformations. The quaternion algebra itself remains predefined.
 
 ## 5. Relation Dynamic Geometry: Admissible Relational Generation
 
@@ -691,17 +689,9 @@ These require additional definitions, constructions, and proofs.
 
 The comparison identifies complementary mathematical principles without treating the three frameworks as equivalent.
 
-## 12. Historical and Relational Interpretation
+## 12. Historical Relations
 
-Steinmetz demonstrates how physical periodicity can be translated into calculable algebraic phase relationships.
-
-Hamilton demonstrates how noncommutative multiplication preserves composition order and supports spatial rotation.
-
-Relation Dynamic Geometry proposes that relational generators, admissibility, and dynamical closure precede the reconstruction of geometric structure.
-
-The distinction is not between systems with and without algebraic constraints. Complex numbers and quaternions possess well-defined algebraic laws.
-
-Rather, the proposed extension makes **relational admissibility and persistent organization explicit components of generation**.
+Steinmetz demonstrates how physical periodicity can be translated into calculable algebraic phase relationships. Hamilton demonstrates how noncommutative multiplication preserves composition order and supports spatial rotation. Relation Dynamic Geometry proposes that relational generators, admissibility, and dynamical closure precede the reconstruction of geometric structure. The distinction is not between systems with and without algebraic constraints. Complex numbers and quaternions possess well-defined algebraic laws. Rather, the proposed extension makes **relational admissibility and persistent organization explicit components of generation**.
 
 This separates:
 
