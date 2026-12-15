@@ -1,4 +1,5 @@
-# Edison's Electrical Induction Signaling System
+# Means for Transmitting Signals Electrically  
+## Edison's Electrical Induction Signaling System
 
 **Inventor:** Thomas Alva Edison  
 **Patent:** Means for Transmitting Signals Electrically  
