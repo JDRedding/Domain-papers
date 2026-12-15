@@ -500,6 +500,7 @@ Distinct states may have zero pseudodistance.
 The central constructive requirement is deriving $d_\Gamma$ from closure dynamics without presupposing the geometry being reconstructed.
 
 ### 8.4 Neighborhood Cluster Standing Geometry
+**NCSG interprets geometry as a derived organization of dynamically evolving neighborhoods, coherent clusters, persistent standing, and selected invariants.**
 
 For $\varepsilon>0$:
 
@@ -536,8 +537,6 @@ I_\Gamma,\Gamma_t)
 $$
 
 Here, $F$ and $\mathcal G$ remain functionals requiring explicit realization.
-
-**NCSG interprets geometry as a derived organization of dynamically evolving neighborhoods, coherent clusters, persistent standing, and selected invariants.**
 
 ## 9. Cross-Scale Generation
 
