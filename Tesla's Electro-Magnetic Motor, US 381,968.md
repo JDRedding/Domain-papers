@@ -1,4 +1,4 @@
-# Tesla'S Electro-Magnetic Motor, US 381,968
+# Tesla's Electro-Magnetic Motor, US 381,968
 ## Electro-Magnetic Motor (1888)
 Relational Extraction, Rotational Closure, Dynamic Coupling, and Geometric Reconstruction
 
