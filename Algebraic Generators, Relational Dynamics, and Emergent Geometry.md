@@ -39,7 +39,7 @@ $$
 }
 $$
 
-This is a comparative program, not a equivalence between Hamilton, Steinmetz, and Relation Dynamic Geometry. Its central challenge is proving that admissibility-constrained relational generation produces nontrivial, persistent, and independently testable emergent geometry.
+This is a comparative program, not an assertion of equivalence between Hamilton, Steinmetz, and Relation Dynamic Geometry. Its central challenge is proving that admissibility-constrained relational generation produces nontrivial, persistent, and independently testable emergent geometry.
 
 
 ## 2. Types, Variables, and Fundamentals
