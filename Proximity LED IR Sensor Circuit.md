@@ -292,7 +292,7 @@ The observed LED configuration is a finite projection of an underlying continuou
 - [Texas Instruments LM3914 Datasheet](https://www.ti.com/lit/ds/symlink/lm3914.pdf)
 - [BC547 Transistor Pinout and Specifications](https://www.rs-online.com/designspark/basics-of-bc547)
 
-## Appendix: Circuit Layout, Pinouts, and Fundamentals
+## Appendix: Circuit Layout and Pinouts 
 ### Circuit Overview
 
 The proximity IR sensor converts reflected infrared intensity into discrete LED states using an IR emitter, phototransistor receiver, BC547 amplifier, and LM3914 bar-graph driver.
