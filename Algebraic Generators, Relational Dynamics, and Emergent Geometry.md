@@ -15,13 +15,7 @@ The comparison distinguishes established algebraic identities from proposed rela
 
 ## Overview
 
-Hamilton and Steinmetz demonstrate complementary uses of algebraic generation.
-
-Steinmetz's complex-number method represents harmonic phase relationships through commutative multiplication. Hamilton's quaternion algebra establishes noncommutative composition and supports ordered spatial rotations.
-
-Relation Dynamic Geometry proposes an additional generative level in which relational distinctions produce candidate transformations, Q□ constrains admissibility, dynamical closure establishes reachable organization, and persistent relational structure supports geometric reconstruction.
-
-The proposed sequence is:
+Hamilton and Steinmetz demonstrate complementary uses of algebraic generation. Steinmetz's complex-number method represents harmonic phase relationships through commutative multiplication. Hamilton's quaternion algebra establishes noncommutative composition and supports ordered spatial rotations. Relation Dynamic Geometry proposes an additional generative level in which relational distinctions produce candidate transformations, Q□ constrains admissibility, dynamical closure establishes reachable organization, and persistent relational structure supports geometric reconstruction. The proposed sequence is:
 
 $$
 \boxed{
@@ -33,9 +27,7 @@ $$
 }
 $$
 
-This is a comparative mathematical research program, not a demonstrated equivalence between Hamilton, Steinmetz, and Relation Dynamic Geometry.
-
-Its central unresolved challenge is proving that admissibility-constrained relational generation produces nontrivial, persistent, and independently testable emergent geometry.
+This is a comparative program, not a equivalence between Hamilton, Steinmetz, and Relation Dynamic Geometry. Its central challenge is proving that admissibility-constrained relational generation produces nontrivial, persistent, and independently testable emergent geometry.
 
 ## 1. Introduction
 
