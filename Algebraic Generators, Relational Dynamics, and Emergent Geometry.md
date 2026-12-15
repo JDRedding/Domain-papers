@@ -1,5 +1,5 @@
 # Algebraic Generators, Relational Dynamics, and Emergent Geometry
-## From Hamilton's Quaternions and Steinmetz's Symbolic Method to Relation Dynamic Geometry
+## From Hamilton's Quaternions and Steinmetz's Symbolic Method to Relational Dynamic Geometry
 
 **Author:** JD Redding  
 **Classification:** 510 Mathematics; 530 Mathematical Physics  
@@ -21,13 +21,13 @@ Three mathematical approaches are compared:
 
 1. **Steinmetz:** Commutative complex multiplication generates phase transformations.
 2. **Hamilton:** Noncommutative quaternion multiplication distinguishes ordered compositions.
-3. **Relation Dynamic Geometry:** Relational generators produce candidate structures subject to admissibility, closure, and persistence.
+3. **Relational Dynamic Geometry:** Relational generators produce candidate structures subject to admissibility, closure, and persistence.
 
-The first two operate within established algebras. Relation Dynamic Geometry proposes that relational organization and geometry can emerge from generative dynamics rather than being assumed as primitives. The comparison does not assert equivalence between these frameworks.
+The first two operate within established algebras. Relational Dynamic Geometry proposes that relational organization and geometry can emerge from generative dynamics rather than being assumed as primitives. The comparison does not assert equivalence between these frameworks.
 
 ### Overview
 
-Hamilton and Steinmetz demonstrate complementary uses of algebraic generation. Steinmetz's complex-number method represents harmonic phase relationships through commutative multiplication. Hamilton's quaternion algebra establishes noncommutative composition and supports ordered spatial rotations. Relation Dynamic Geometry proposes an additional generative level in which relational distinctions produce candidate transformations, Q□ constrains admissibility, dynamical closure establishes reachable organization, and persistent relational structure supports geometric reconstruction. The proposed sequence is:
+Hamilton and Steinmetz demonstrate complementary uses of algebraic generation. Steinmetz's complex-number method represents harmonic phase relationships through commutative multiplication. Hamilton's quaternion algebra establishes noncommutative composition and supports ordered spatial rotations. Relational Dynamic Geometry proposes an additional generative level in which relational distinctions produce candidate transformations, Q□ constrains admissibility, dynamical closure establishes reachable organization, and persistent relational structure supports geometric reconstruction. The proposed sequence is:
 
 $$
 \boxed{
@@ -39,7 +39,7 @@ $$
 }
 $$
 
-This is a comparative program, not an assertion of equivalence between Hamilton, Steinmetz, and Relation Dynamic Geometry. Its central challenge is proving that admissibility-constrained relational generation produces nontrivial, persistent, and independently testable emergent geometry.
+This is a comparative program, not an assertion of equivalence between Hamilton, Steinmetz, and Relational Dynamic Geometry. Its central challenge is proving that admissibility-constrained relational generation produces nontrivial, persistent, and independently testable emergent geometry.
 
 
 ## 2. Types, Variables, and Fundamentals
@@ -224,11 +224,11 @@ $$
 
 Quaternion multiplication supplies the composition structure; conjugation supplies the corresponding spatial rotation.
 
-## 5. Relation Dynamic Geometry: Admissible Relational Generation
+## 5. Relational Dynamic Geometry: Admissible Relational Generation
 
 ### 5.1 Generative Foundation
 
-Relation Dynamic Geometry proposes:
+Relational Dynamic Geometry proposes:
 
 $$
 \text{Distinctions}\to\text{Relations}\to\text{Dynamics}
@@ -318,7 +318,7 @@ $$
 q_1,q_2\in\mathbb H\implies q_1q_2\in\mathbb H
 $$
 
-Relation Dynamic Geometry introduces an additional condition: whether a generated relational transition is admissible.
+Relational Dynamic Geometry introduces an additional condition: whether a generated relational transition is admissible.
 
 Define:
 
@@ -389,7 +389,7 @@ $$
 
 Composition order changes the algebraic result.
 
-### 7.3 Relation Dynamic Geometry: Admissibility-Constrained Composition
+### 7.3 Relational Dynamic Geometry: Admissibility-Constrained Composition
 
 For generators acting on $P$:
 
@@ -697,7 +697,7 @@ The resulting geometry must be evaluated independently of the observations used 
 - **Closure:** Established algebraically.
 - **Admissibility:** External to quaternion multiplication.
 
-### Relation Dynamic Geometry
+### Relational Dynamic Geometry
 
 - **Foundation:** Relational distinctions and generative dynamics.
 - **Composition:** Determined by the selected relational realization.
@@ -713,7 +713,7 @@ The comparison identifies complementary mathematical principles without treating
 
 ## Appendix: Historical Relations
 
-Steinmetz demonstrates how physical periodicity can be translated into calculable algebraic phase relationships. Hamilton demonstrates how noncommutative multiplication preserves composition order and supports spatial rotation. Relation Dynamic Geometry proposes that relational generators, admissibility, and dynamical closure precede the reconstruction of geometric structure. The distinction is not between systems with and without algebraic constraints. Complex numbers and quaternions possess well-defined algebraic laws. Rather, the proposed extension makes **relational admissibility and persistent organization explicit components of generation**.
+Steinmetz demonstrates how physical periodicity can be translated into calculable algebraic phase relationships. Hamilton demonstrates how noncommutative multiplication preserves composition order and supports spatial rotation. Relational Dynamic Geometry proposes that relational generators, admissibility, and dynamical closure precede the reconstruction of geometric structure. The distinction is not between systems with and without algebraic constraints. Complex numbers and quaternions possess well-defined algebraic laws. Rather, the proposed extension makes **relational admissibility and persistent organization explicit components of generation**.
 
 This separates:
 
