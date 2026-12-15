@@ -1,20 +1,27 @@
 # Proximity IR Sensor Circuit
-## Condensed Mathematical Archaeology
+## Condensed LED lattice
+The proximity IR sensor illustrates the transformation of continuous physical relations into discrete observable structures.
+
+$$
+\boxed{\Omega_{\mathrm{prox}}=Q\{E\rightarrow I_r(d)\rightarrow A\rightarrow D(L)\}}
+$$
+
+Its LED lattice is an observable projection of reflected intensity, while distance remains a conditional geometric inference. The essential distinction is between the underlying physical interaction, its electrical transformation, and its finite observable representation. The circuit therefore distinguishes:
+
+1. **Physical relation:** IR emission, reflection, and reception.
+2. **Signal dynamics:** Electrical conversion and amplification.
+3. **Admissibility:** Detection criteria and threshold conditions.
+4. **Observable structure:** Discrete LED states.
+5. **Geometric inference:** Conditional interpretation of signal strength as proximity.
 
 ### Introduction
 The proximity IR sensor is a finite relational system that transforms reflected infrared intensity into discrete observable states through emission, reflection, reception, amplification, thresholding, and projection.
 
-Physical interaction:
+Physical interaction: ${E} \rightarrow {O} \rightarrow {R}$
 
-E -> O -> R
+Signal transformation: ${R} \rightarrow {A} \rightarrow {D}$
 
-Signal transformation:
-
-R -> A -> D
-
-Observable projection:
-
-D -> L
+Observable projection: ${D} \rightarrow {L}$
 
 The LED lattice represents the measured interaction, not the interaction itself. Distance is inferred conditionally from reflected signal strength rather than measured directly.
 
@@ -278,26 +285,7 @@ $$
 \text{Interaction}\rightarrow\text{Signal}\rightarrow\text{Threshold}\rightarrow\text{Projection}
 $$
 
-The observed LED configuration is a finite projection of an underlying continuous optical interaction.
+The observed LED configuration is a finite projection of an underlying continuous optical interaction. The inferred distance depends on the admissibility of the signal and the stability of the assumed optical conditions.
 
-The inferred distance depends on the admissibility of the signal and the stability of the assumed optical conditions.
 
-The circuit therefore distinguishes:
 
-1. **Physical relation:** IR emission, reflection, and reception.
-2. **Signal dynamics:** Electrical conversion and amplification.
-3. **Admissibility:** Detection criteria and threshold conditions.
-4. **Observable structure:** Discrete LED states.
-5. **Geometric inference:** Conditional interpretation of signal strength as proximity.
-
-### Conclusion
-
-The proximity IR sensor illustrates the transformation of continuous physical relations into discrete observable structures.
-
-$$
-\boxed{\Omega_{\mathrm{prox}}=Q\{E\rightarrow I_r(d)\rightarrow A\rightarrow D(L)\}}
-$$
-
-Its LED lattice is an observable projection of reflected intensity, while distance remains a conditional geometric inference.
-
-The essential distinction is between the underlying physical interaction, its electrical transformation, and its finite observable representation.
