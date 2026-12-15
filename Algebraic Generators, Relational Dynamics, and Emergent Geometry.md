@@ -565,8 +565,7 @@ More general constructions may involve residuals:
 
 $$
 \mathcal R_{\ell m,t} =
-C_{\ell\to m}\circ\Gamma_t^{(\ell)}
--
+C_{\ell\to m}\circ\Gamma_t^{(\ell)} -
 \Gamma_t^{(m)}\circ C_{\ell\to m}
 $$
 
