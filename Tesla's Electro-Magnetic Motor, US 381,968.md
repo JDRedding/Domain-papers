@@ -9,7 +9,9 @@ Relational Extraction, Rotational Closure, Dynamic Coupling, and Geometric Recon
 **Source:** [US 381,968, Complete Patent and Drawings](https://patents.google.com/patent/US381968A/en)  
 **Artifacts:** Four sheets, Figs. 1–19.
 
-The complete four-sheet artifact supports a mathematical reconstruction centered on phase-organized electromagnetic evolution rather than any particular motor geometry. The eight-position diagrams provide a finite observational sequence. The subsequent machine figures illustrate alternative physical implementations of the underlying rotating-field principle. The principal reconstructed relation is:
+The complete four-sheet artifact supports a mathematical reconstruction centered on phase-organized electromagnetic evolution rather than any particular motor geometry. The eight-position diagrams provide a finite observational sequence. The subsequent machine figures illustrate alternative physical implementations of the underlying rotating-field principle. 
+
+The principal reconstructed relation is:
 
 $$
 \boxed{\psi(\theta,t)=\psi_0(\theta-\Omega t)}
