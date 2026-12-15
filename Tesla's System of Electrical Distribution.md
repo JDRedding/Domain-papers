@@ -1,5 +1,5 @@
-# Tesla U.S. Patent 381,970 (1888)
-## System of Electrical Distribution
+# Tesla's System of Electrical Distribution
+## Patent US381970 (1888)
 
 **Inventor:** Nikola Tesla  
 **Filed:** December 23, 1887  
