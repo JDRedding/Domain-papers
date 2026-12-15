@@ -555,8 +555,7 @@ $$
 An exact compatibility condition is:
 
 $$
-C_{\ell\to m}\circ\Gamma_t^{(\ell)}
-=
+C_{\ell\to m}\circ\Gamma_t^{(\ell)} =
 \Gamma_t^{(m)}\circ C_{\ell\to m}
 $$
 
@@ -565,8 +564,7 @@ This is a special case, not a universal requirement.
 More general constructions may involve residuals:
 
 $$
-\mathcal R_{\ell m,t}
-=
+\mathcal R_{\ell m,t} =
 C_{\ell\to m}\circ\Gamma_t^{(\ell)}
 -
 \Gamma_t^{(m)}\circ C_{\ell\to m}
