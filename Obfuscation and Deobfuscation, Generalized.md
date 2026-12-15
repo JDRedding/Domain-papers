@@ -1,62 +1,245 @@
+
 # Generalized Obfuscation and Deobfuscation
 
-## Working Specification v0.1
-Generalized mathematical deobfuscation reconstructs mathematical structure and candidate construction histories from transformed representations. Known invertible transformations support deterministic reconstruction. Unknown histories require admissible inverse transformations, structural analysis, tuple-slice tracking, provenance, and probabilistic inference.
+## Working Specification v0.2
 
-**The objective is not merely to recover notation, but to expose the mathematical relationships, transformation dependencies, phase transitions, and possible construction sequences underlying an observed artifact.**
+Generalized Mathematical Deobfuscation (GMD) seeks to recover any admissible mathematical structure obscured within an observed artifact, independently of its original notation, encoding, implementation, or construction history.
 
-### Development Status
-**Working architecture:**
-- Language-independent AST.
-- Layered obfuscation and deobfuscation.
-- Mathematical precedence and rewriting.
-- Deterministic and inferential reconstruction.
-- Tuple-slice transformation records.
-- Phase-transition tracking.
-- Provenance classification.
-- Branching candidate histories.
-- Probabilistic ranking framework.
+**The primary objective is mathematical structure recovery. Construction-history reconstruction is secondary, desirable, but not required.**
 
-### 1. Purpose
-Develop a language-independent method for constructing, encoding, transforming, deobfuscating, and reconstructing mathematical expressions. Preserve mathematical structure, dependencies, transformation phases, provenance, and candidate construction histories.
+The framework distinguishes transformation from obfuscation, mathematical equivalence from exact recovery, and verified structure from inferred construction history.
 
-### 2. Types and Notation
-- `M : MathExpr` Original mathematical expression.
-- `C : Context` Assumptions, domains, and constraints.
-- `A : AST` Abstract Syntax Tree.
-- `F : FormalExpr` Formal representation.
-- `Y : EncodedExpr` Obfuscated artifact.
-- `O : FormalExpr -> EncodedExpr` Obfuscation operator.
-- `D : EncodedExpr -> FormalExpr` Deobfuscation operator.
-- `T_i : Expr -> Expr` Mathematical transformation.
-- `E_i : Expr` Expression at reconstruction stage `i`.
-- `R : Set(RewriteRule)` Admissible transformation rules.
+## 1. Foundational Principles
+
+1. Obfuscation is not synonymous with transformation.
+2. Obfuscation is relational to an observer or interpretive context.
+3. Encryption is a specialized instance of information concealment.
+4. Deobfuscation may recover exact information, equivalent mathematical structure, or candidate construction histories.
+5. Mathematical structure recovery does not require reconstruction of the original transformation sequence.
+6. Recovering mathematical structure does not establish historical construction.
+7. ASTs, mathematical libraries, and symbolic systems are reconstruction instruments, not foundational requirements.
+8. RDG and other mathematical frameworks may consume recovered structures but are not dependencies of GMD.
+
+## 2. Objectives
+
+### 2.1 Primary: Mathematical Structure Recovery
+
+Given an observed artifact `Y` and mathematical context `C`, recover its admissible mathematical structures:
+
+$$
+\mathcal{M}(Y,C)=\{M_i:M_i\text{ is an admissible mathematical interpretation of }Y\}
+$$
+
+Recovered structures may include:
+
+- Mathematical objects, variables, and types.
+- Equations, functions, and operators.
+- Relations, mappings, and dependencies.
+- Constraints, assumptions, and invariants.
+- Algebraic, geometric, and topological structures.
+- Transformations, dynamics, and closure relations.
+
+**Success means recovering and validating mathematical relationships, not reproducing original notation or construction history.**
+
+When the available evidence determines a unique mathematical structure up to the chosen equivalence relation, primary reconstruction is complete.
+
+When multiple interpretations remain admissible, recovery preserves and distinguishes the supported candidates rather than arbitrarily selecting one.
+
+### 2.2 Secondary: Construction History Recovery
+
+After recovering mathematical structure, the framework may investigate possible construction histories:
+
+$$
+\mathcal{H}(M,C)=\{H_i:H_i\text{ is an admissible construction history for }M\}
+$$
+
+Possible classifications:
+
+- **Verified:** Original construction history established through sufficient evidence.
+- **Inferred:** Candidate history supported by mathematical, structural, or empirical evidence.
+- **Unknown:** Mathematical structure recovered, but historical construction undetermined.
+
+Historical reconstruction is optional. Its absence does not invalidate successful mathematical recovery.
+
+## 3. Types and Notation
+
+- `X : Artifact` Original or reference artifact.
+- `Y : Artifact` Observed artifact.
+- `M : MathStructure` Recovered mathematical structure.
+- `C : Context` Mathematical assumptions, domains, and constraints.
+- `K : InterpretiveContext` Observer knowledge, representation, and available information.
+- `T : Artifact -> Artifact` General transformation.
+- `O : Artifact -> Artifact` Obfuscating transformation.
+- `D : Artifact -> Artifact` Deobfuscating transformation.
+- `A : AST` Optional abstract syntax tree.
+- `R : Set(RewriteRule)` Admissible mathematical rewriting rules.
+- `N : MathStructure -> MathStructure` Normalization operator.
 - `H_i : History` Candidate construction history.
-- `H(E,C) : Set(History)` Admissible candidate histories.
-- `tau_i : TupleSlice` Transformation record.
-- `k_i : Nat` Reconstruction index.
-- `p_i : ASTPath` Transformation location.
-- `r_i : RewriteRule` Applied transformation.
-- `phi_i : PhaseTransition` Representation-phase transition.
-- `q_i : [0,1]` Estimated transition probability.
-- `pi_i : Provenance` Supporting evidence.
-- `N : Expr -> Expr` Normalization operator.
+- `tau_i : TupleSlice` Transformation or reconstruction record.
+- `Omega : Transformation × Artifact × InterpretiveContext -> Real` Obscurity-change measure.
 - `~_C` Mathematical equivalence under context `C`.
 - `~=` Structural equivalence.
-- `n : Nat` Number of transformations.
+- `≅` Mathematical or structural isomorphism, as specified by context.
 
-All operators are defined on their admissible domains. Inverse operators are partial unless invertibility is established.
+Operators may be partial and are defined only over their admissible domains.
 
-### 3. Abstract Syntax Tree
-An AST represents mathematical structure independently of textual notation.
+## 4. Transformation and Obfuscation
 
-Original equation:
+A transformation changes an artifact or its representation.
+
+An obfuscating transformation additionally obscures information, structure, relationships, or interpretation relative to an observer or interpretive context.
+
+Therefore:
+
+**Not every transformation is obfuscation.**
+
+Let:
 
 $$
-M: y=2(a+b),\qquad a,b,y\in\mathbb R
+\Omega(T,X,K)
 $$
 
-AST:
+represent the change in obscurity produced by transformation `T` on artifact `X` relative to interpretive context `K`.
+
+An obfuscating transformation satisfies:
+
+$$
+\Omega(T,X,K)>0
+$$
+
+The measure must be explicitly defined for the relevant observer, information domain, and reconstruction objective.
+
+Obfuscation may be intentional or incidental.
+
+### 4.1 Obfuscation Classes
+
+1. **Lexical:** Symbol substitution, identifier renaming, character rearrangement.
+2. **Syntactic:** Alternative expression forms, nesting, grouping, and notation.
+3. **Structural:** Concealment of mathematical relationships, dependencies, or organization.
+4. **Algebraic:** Transformations that obscure recognizable mathematical relationships.
+5. **Semantic:** Concealment of meaning through representation or interpretation.
+6. **Cryptographic:** Key-dependent mathematical concealment of information.
+
+These classes may overlap.
+
+Algebraic equivalence or representational change alone does not establish obfuscation.
+
+### 4.2 Encryption and Decryption
+
+Encryption and decryption are specialized cryptographic operations within the broader concealment-and-recovery framework.
+
+For encryption operator `E_k`, decryption operator `D_k`, plaintext `X`, and appropriate key `k`:
+
+$$
+D_k(E_k(X))=X
+$$
+
+Generalized deobfuscation does not necessarily require exact recovery:
+
+$$
+D(Y,C)\sim_C X
+$$
+
+Here, `D(Y,C)` denotes a recovered mathematical interpretation when such a recovery is admissible.
+
+Cryptographic recovery requires the appropriate cryptographic conditions. Mathematical deobfuscation may instead recover structural or semantic equivalence.
+
+## 5. Generalized Reconstruction Architecture
+
+```text
+Observed Artifact
+       |
+       v
+Representation Analysis
+       |
+       v
+Structural Deobfuscation
+       |
+       v
+Mathematical Structure Extraction
+       |
+       v
+Equivalence and Constraint Verification
+       |
+       v
+RECOVERED MATHEMATICAL STRUCTURE
+       |
+       +-- PRIMARY OBJECTIVE COMPLETE
+       |
+       v
+Optional Construction History Analysis
+       |
+       v
+Candidate Histories and Provenance
+```
+
+The architecture is language-independent.
+
+An AST, parser, compiler representation, mathematical library, symbolic engine, or formal proof system may assist reconstruction without defining its foundational scope.
+
+## 6. Mathematical Structure Recovery
+
+The primary reconstruction operator maps observed artifacts and mathematical contexts to admissible candidate structures:
+
+$$
+\mathcal{M}:\mathrm{Artifact}\times\mathrm{Context}\rightarrow\mathcal{P}(\mathrm{MathStructure})
+$$
+
+Where:
+
+- `Artifact`: Domain of observed representations.
+- `Context`: Mathematical assumptions and constraints.
+- `MathStructure`: Domain of reconstructed mathematical structures.
+- `P(MathStructure)`: Set of candidate mathematical structures.
+
+For observed artifact `Y`:
+
+$$
+\mathcal{M}(Y,C)=\{M_1,M_2,\ldots,M_n\}
+$$
+
+Each candidate must satisfy explicitly defined admissibility and verification criteria.
+
+### 6.1 Recovery Criteria
+
+1. **Exact Recovery:** Original representation and retained information are recovered.
+2. **Structural Recovery:** Mathematical objects, relations, and dependencies are recovered up to structural equivalence.
+3. **Semantic Recovery:** Mathematical meaning is recovered under context `C`.
+4. **Historical Recovery:** Original construction history is established through sufficient provenance evidence.
+
+These criteria are distinct and do not automatically imply one another.
+
+**Primary success requires validated mathematical structure recovery, not exact or historical recovery.**
+
+### 6.2 Mathematical Equivalence
+
+For expressions `M_1` and `M_2`:
+
+$$
+M_1\sim_C M_2
+$$
+
+indicates mathematical equivalence under context `C`.
+
+A normalization operator may establish common representations:
+
+$$
+M_1\sim_C M_2\implies N(M_1)=N(M_2)
+$$
+
+This implication requires a suitable normalization system and equivalence theory. It is not automatic.
+
+## 7. Mathematical Reconstruction Instruments
+
+### 7.1 Abstract Syntax Trees
+
+An AST exposes mathematical operators, operands, nesting, and dependencies independently of surface notation.
+
+Example:
+
+$$
+y=2(a+b)
+$$
 
 ```text
 EQ(
@@ -68,230 +251,208 @@ EQ(
 )
 ```
 
-The AST preserves variables, operators, operands, nesting, dependencies, and relational structure. Assumptions and domains are retained in context `C`.
+The AST is an optional reconstruction instrument.
 
-### 4. Forward Construction
-```text
-Mathematics -> Assumptions -> AST -> Formalization
--> Algebraic Transformation -> Encoding -> Obfuscated Artifact
-```
+### 7.2 Mathematical Libraries
 
-$$
-A={Parse}(M,C)
-$$
+Mathematical library definitions may provide semantic information necessary to interpret operations.
 
-$$
-F={Encode}(A)
-$$
+Relevant information includes:
 
-$$
-E_n=T_n\circ T_{n-1}\circ\cdots\circ T_1(F)
-$$
+- Operator definitions.
+- Operand and result types.
+- Mathematical domains.
+- Constraints and assumptions.
+- Function composition.
+- Numerical or symbolic semantics.
 
-$$
-Y=O(E_n)
-$$
+Library semantics can function as interpretive reconstruction information without constituting cryptographic keys.
 
-### 5. Obfuscation Classes
-1. **Lexical:** Symbol substitution, keyword replacement, identifier renaming, ROT13.
-2. **Syntactic:** Prefix/infix/postfix conversion, regrouping, alternative representations.
-3. **Algebraic:** Distribution, factoring, expansion, simplification, substitution, equivalent rewriting.
+### 7.3 Symbolic Reconstruction
 
-Transformations may preserve exact representation, structural equivalence, or mathematical meaning. These guarantees are distinct.
+Admissible mathematical rewriting can expose equivalent structures.
 
-### 6. Mathematical Precedence
-- **Operator precedence:** Determines expression grouping.
-- **Dependency precedence:** Determines required construction dependencies.
-- **Transformation precedence:** Governs admissible rewriting sequences.
-- **Inverse precedence:** Reverses known transformations in opposite order.
-- **Commutativity:** Determines whether transformation order is interchangeable.
-- **Termination:** Rewriting eventually stops.
-- **Confluence:** Alternative rewriting paths can converge to a common result.
-- **Canonicalization:** Produces a common normal form when supported by the chosen equivalence theory and normalization rules.
-
-Commutativity condition:
+Example:
 
 $$
-T_i(T_j(E))=T_j(T_i(E))
+y=2a+2b
 $$
 
-Canonicalization objective:
+Factoring gives:
 
 $$
-E_1\sim_C E_2\implies N(E_1)=N(E_2)
+y=2(a+b)
 $$
 
-This implication requires a suitable normalization system; it is not automatic.
+Both expressions are equivalent over the reals.
 
-### 7. Reverse Reconstruction
-```text
-Obfuscated Artifact -> Decode -> Recover AST
--> Extract Mathematical Structure -> Generate Predecessors
--> Verify Transformations -> Rank Histories
--> Reconstruct Mathematics
-```
+The recovered relationship is mathematically valid, but the transformation does not establish which expression was historically constructed first.
 
-Known invertible transformations:
+## 8. Transformation and Inverse Reconstruction
 
-$$
-E_n=T_n\circ\cdots\circ T_1(E_0)
-$$
-
-$$
-E_0=T_1^{-1}\circ\cdots\circ T_n^{-1}(E_n)
-$$
-
-Exact decoding:
-
-$$
-D(O(X))=X
-$$
-
-Exact reconstruction requires sufficient preserved information and valid inverses.
-
-### 8. Tuple-Slice Reconstruction
-Each transformation records when, where, and how a candidate reconstruction occurs.
-
-$$
-\tau_i=(k_i,p_i,r_i,\phi_i,E_i,q_i,\pi_i)
-$$
-
-- `k_i`: Inferred reconstruction index.
-- `p_i`: AST node path.
-- `r_i`: Applied reverse transformation.
-- `phi_i`: Transition between representation phases.
-- `E_i`: Reconstructed expression.
-- `q_i`: Estimated likelihood.
-- `pi_i`: Evidence or provenance.
-
-Transition:
-
-$$
-\phi_i:E_i\xrightarrow{r_i}E_{i+1}
-$$
-
-The reconstruction direction and hypothesized original construction direction remain explicitly distinguished.
-
-### 9. Example
-Observed expression:
-
-$$
-E_0:y=2a+2b
-$$
-
-Candidate predecessor:
-
-$$
-E_1:y=2(a+b)
-$$
-
-Tuple:
-
-```text
-k   = 1
-p   = root.right
-r   = FACTOR_COMMON
-phi = expanded -> factored
-E   = y = 2(a+b)
-q   = unknown
-pi  = ALGEBRAIC_IDENTITY
-```
-
-Reverse reconstruction:
-
-$$
-2a+2b\rightarrow2(a+b)
-$$
-
-Hypothesized forward construction:
-
-$$
-2(a+b)\rightarrow2a+2b
-$$
-
-The algebraic equivalence is valid over the reals. The historical construction remains unverified.
-
-### 10. Probabilistic Reconstruction
 Let:
-- `E`: Observed expression.
-- `C`: Mathematical context.
-- `H_i`: Candidate construction history.
 
-Bayesian reconstruction:
+- `F_i`: Forward construction state.
+- `B_i`: Backward reconstruction state.
+- `T_i`: Forward transformation.
+- `n`: Number of transformations.
+
+Forward construction:
 
 $$
-P(H_i\mid E,C)=\frac{P(E\mid H_i,C)P(H_i\mid C)}{P(E\mid C)}
+F_n=T_n\circ T_{n-1}\circ\cdots\circ T_1(F_0)
+$$
+
+When every transformation has a valid inverse:
+
+$$
+F_0=T_1^{-1}\circ T_2^{-1}\circ\cdots\circ T_n^{-1}(F_n)
+$$
+
+Exact inversion requires sufficient preserved information and valid inverse operators.
+
+**Mathematical structure recovery does not require exact inversion of the original transformation sequence.**
+
+When exact inversion is unavailable, reconstruction may use:
+
+- Structural analysis.
+- Mathematical equivalence.
+- Constraint propagation.
+- Admissible rewriting.
+- Symbolic reconstruction.
+- Candidate generation.
+- Verification against observed artifacts.
+
+## 9. Optional Construction History Reconstruction
+
+Construction history is investigated only when useful and supported by available evidence.
+
+Let:
+
+$$
+\mathcal{H}(M,C)=\{H_1,H_2,\ldots,H_m\}
+$$
+
+represent admissible candidate histories for recovered mathematical structure `M`.
+
+### 9.1 Tuple-Slice Records
+
+Each candidate reconstruction step may be recorded as:
+
+$$
+\tau_i=(k_i,p_i,r_i,\phi_i,B_i,q_i,\pi_i)
+$$
+
+Where:
+
+- `k_i : Nat` Reconstruction index.
+- `p_i : ASTPath` Optional structural location.
+- `r_i : RewriteRule` Applied reconstruction transformation.
+- `phi_i : PhaseTransition` Representation-phase transition.
+- `B_i : Expr` Reconstructed expression.
+- `q_i : [0,1]` Estimated transition probability, when available.
+- `pi_i : Provenance` Supporting evidence.
+
+Reconstruction transition:
+
+$$
+\phi_i:B_i\xrightarrow{r_i}B_{i+1}
+$$
+
+Reconstruction direction and hypothesized historical construction direction remain distinct.
+
+### 9.2 Probabilistic Ranking
+
+When candidate histories cannot be uniquely determined, probabilistic inference may rank them:
+
+$$
+P(H_i\mid M,C)=\frac{P(M\mid H_i,C)P(H_i\mid C)}{P(M\mid C)}
 $$
 
 For an exhaustive discrete candidate set:
 
 $$
-P(E\mid C)=\sum_jP(E\mid H_j,C)P(H_j\mid C)
+P(M\mid C)=\sum_jP(M\mid H_j,C)P(H_j\mid C)
 $$
 
 Most probable candidate:
 
 $$
-H^*=\arg\max_{H_i\in\mathcal H(E,C)}P(H_i\mid E,C)
+H^*=\arg\max_{H_i\in\mathcal{H}(M,C)}P(H_i\mid M,C)
 $$
 
-Candidate histories:
+Probabilities require empirical priors or an explicitly defined statistical model.
 
-$$
-\mathcal H(E,C)=\{H_1,H_2,\ldots,H_m\}
-$$
+Mathematical validity does not establish historical likelihood.
 
-Each history contains ordered tuple slices:
+### 9.3 Provenance Classification
 
-$$
-H_j=(\tau_{j,0},\tau_{j,1},\ldots,\tau_{j,n_j})
-$$
-
-Probabilities require empirical priors or an explicitly defined statistical model. Mathematical validity does not establish historical likelihood.
-
-### 11. Provenance Types
 - `EXACT_INVERSE`: Verified inverse transformation.
-- `ALGEBRAIC_IDENTITY`: Valid mathematical equivalence.
+- `ALGEBRAIC_IDENTITY`: Established mathematical equivalence.
 - `EMPIRICAL_PRIOR`: Observed statistical tendency.
-- `HEURISTIC`: Rule-based candidate selection.
+- `HEURISTIC`: Rule-based inference.
 - `UNKNOWN`: Unsupported construction hypothesis.
-
-### 12. Reconstruction Criteria
-1. **Exact:** Recover original AST and retained identifiers.
-2. **Structural:** Recover equivalent mathematical relationships.
-3. **Semantic:** Recover equivalent mathematical meaning under `C`.
-4. **Historical:** Recover actual construction history using sufficient provenance evidence.
-
-These criteria are distinct and do not automatically imply one another.
-
-### 13. Branching Reconstruction
-Unknown construction histories produce multiple candidate predecessors.
-
-$$
-\mathcal H(E,C)=\{H_i:{Forward}(H_i,C)\sim_C E\}
-$$
-
-Each reconstruction level may generate additional tuple slices and phase transitions.
-
-Candidate control:
-- Admissible rewrite rules.
-- Domain and dependency constraints.
-- Search-depth limits.
-- Repeated-state detection.
-- Mathematical equivalence verification.
-- Probabilistic ranking.
-- Provenance preservation.
 
 Competing histories remain available until evidence or explicitly defined selection criteria justify their reduction.
 
+## 10. Reconstruction Success
 
-## Future work
-1. Formal AST grammar and type system.
-2. Mathematical transformation-rule catalog.
-3. Explicit phase-state definitions.
-4. Empirical transformation-frequency distributions.
-5. Canonicalization and equivalence verification.
-6. Reconstruction termination criteria.
-7. Experimental round-trip validation.
-8. Reconstruction accuracy and uncertainty measurement.
+Primary reconstruction succeeds when:
 
+1. Mathematical structures are extracted from the observed artifact.
+2. Recovered relationships are validated under explicit assumptions.
+3. Relevant mathematical dependencies and constraints are preserved.
+4. Ambiguous interpretations remain distinguishable.
+5. The reconstruction's evidentiary limits are documented.
+
+Historical reconstruction is not required.
+
+If a unique admissible mathematical structure is recovered up to the selected equivalence relation, the primary objective is complete.
+
+If multiple admissible structures remain, the framework preserves the supported candidate set and identifies unresolved distinctions.
+
+If mathematical structure cannot be sufficiently recovered, the framework records the unresolved information rather than inventing a definitive interpretation.
+
+## 11. Independence and Applications
+
+Generalized Mathematical Deobfuscation is an independent reconstruction framework.
+
+Potential applications include:
+
+- Mathematical archaeology.
+- Symbolic mathematics.
+- Compiler and AST analysis.
+- Mathematical library interpretation.
+- Formal proof analysis.
+- Structural extraction.
+- Mathematical equivalence verification.
+- Reconstruction of mathematical relationships from transformed representations.
+
+Recovered structures may subsequently be translated into RDG, RDGA, SID/PED, or other mathematical frameworks.
+
+Such translations are downstream applications, not prerequisites for GMD.
+
+## 12. Future Work
+
+1. Formal mathematical structure grammar and type system.
+2. Generalized obscurity measures and observer-relative interpretation.
+3. Mathematical transformation and rewriting catalogs.
+4. Structural equivalence and semantic verification.
+5. AST-independent mathematical extraction.
+6. Library-semantic reconstruction.
+7. Canonicalization and normalization.
+8. Reconstruction termination and ambiguity management.
+9. Experimental mathematical round-trip validation.
+10. Reconstruction accuracy and uncertainty measurement.
+11. Optional tuple-slice history reconstruction.
+12. Optional probabilistic construction-history inference.
+
+## 13. Foundational Statement
+
+**Generalized Mathematical Deobfuscation primarily recovers mathematical structure obscured within an observed artifact, independently of its original notation, encoding, implementation, or construction history.**
+
+Its success is determined by the recovery and validation of mathematical relationships under explicit assumptions and constraints.
+
+Exact representation recovery and historical construction reconstruction are distinct, secondary objectives.
+
+**The mathematics comes first. How it was constructed may be investigated afterward, but mathematical recovery does not depend on recovering its history.**
