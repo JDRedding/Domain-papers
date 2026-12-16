@@ -159,7 +159,7 @@ $$
 
 Distinct decompositions preserve the same global volume invariant.
 
-## 8. Future Work
+## 6. Future Work
 
 The central research question is whether relational convergence, projection-dependent singularity, and invariant preservation can be connected through a common mathematical construction without assuming the resulting geometry in advance.
 
