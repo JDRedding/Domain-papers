@@ -397,7 +397,7 @@ Competing histories remain available until evidence or explicitly defined select
 
 ### 9.4 Independent Evidence Evaluation
 
-Develop optional post-reconstruction measures of structural closeness, historical agreement, and provenance support for recovered mathematical structures and candidate construction histories. Evaluation must preserve admissible alternatives and distinguish mathematical validity, empirical agreement, and historical origin. Historical trust-evaluation approaches, including State Shape and GTE, may provide useful comparative methods without becoming dependencies of GMD.
+Develop optional post-reconstruction measures of structural closeness, historical agreement, and provenance support for recovered mathematical structures and candidate construction histories. Evaluation must preserve admissible alternatives and distinguish mathematical validity, empirical agreement, and historical origin. Historical trust-evaluation approaches, including [State Shape](https://github.com/aiempaths/state_shape) and [GTE](https://github.com/aiempaths/geomag-gte-eval), may provide useful comparative methods without becoming dependencies of GMD.
 
 ## 10. Reconstruction Success
 
