@@ -695,3 +695,32 @@ $$
 
 where $N_A$ is the Avogadro constant, $e$ is the elementary charge, $R$ is the ideal gas constant, and $F$ is the Faraday constant.
 
+## 15. Future Work
+
+Future research will investigate the mathematical relationships among the ten conventional energy categories, emphasizing their shared structure, transformations, conservation laws, and physical constraints.
+
+1. **Unified Representation:** Develop a consistent mathematical representation of energy storage, transfer, and transformation without double-counting overlapping categories.
+2. **Relational Dynamics:** Examine how interactions, constraints, and changing configurations determine energy distributions and observable behavior.
+3. **Energy Transformation:** Construct coupled differential equations describing exchanges among kinetic, potential, thermal, electromagnetic, chemical, and nuclear energy.
+4. **Conservation and Closure:** Investigate conditions under which local energy exchanges produce globally conserved quantities and dynamically stable configurations.
+5. **Field and Flux Analysis:** Extend energy continuity equations to spatially distributed systems, including electromagnetic, acoustic, and mechanical fields.
+6. **Multiscale Dynamics:** Examine relationships between microscopic interactions, macroscopic energy descriptions, and coarse-grained representations.
+7. **Mathematical Archaeology:** Compare historical formulations of energy, work, force, fields, and conservation to identify common invariants, differing assumptions, and representational transformations.
+8. **Computational Verification:** Develop numerical models to test energy conservation, transformation efficiency, coupling behavior, and stability under specified boundary conditions.
+
+### Generalized Energy Exchange
+The objective is not to establish ten independent forms of energy, but to develop a consistent mathematical account of their relationships, transformations, and conservation across physical scales.
+
+Let $E_i(t)$ denote the energy of component $i$, $J_{ij}$ the transfer rate from component $i$ to component $j$, and $P_i^{\mathrm{ext}}$ the external power supplied to component $i$.
+
+$$
+\frac{dE_i}{dt}=\sum_{j\ne i}(J_{ji}-J_{ij})+P_i^{\mathrm{ext}}
+$$
+
+For an isolated system with internally balanced exchanges:
+
+$$
+\frac{d}{dt}\sum_{i=1}^{n}E_i=0
+$$
+
+Future work will investigate admissible coupling functions, conservation constraints, and conditions for stable or evolving energy distributions.
