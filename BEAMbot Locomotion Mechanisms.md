@@ -670,7 +670,9 @@ Oscillator coupling can coordinate gait timing through local interactions. It is
 
 ## 19. Future Work
 
-Future research will extend the 15 BEAMbot locomotion models from idealized kinematics and dynamics toward experimentally validated, adaptive robotic systems.
+Future work should reconstruct selected circuits mathematically, compare their behavior with conventional oscillator and feedback models, and experimentally investigate their applicability to the BEAMbot locomotion mechanisms.
+
+Potential extensions include SID/PED decomposition, RDG-MFE-Q comparative analysis, and independently evaluated RED GOLEM implementations. Patent claims, technical descriptions, and experimentally demonstrated behavior must remain distinct. Patent expiration and freedom to operate also require separate legal verification. Future research will extend the BEAMbot locomotion models from idealized kinematics and dynamics toward experimentally validated, adaptive robotic systems.
 
 1. **Unified Modeling:** Develop a common mathematical representation of locomotion, including generalized coordinates, actuation, constraints, contact forces, and environmental interactions.
 2. **Analog Control:** Investigate BEAM-compatible oscillator networks, feedback circuits, and decentralized control without requiring centralized computation.
@@ -683,6 +685,17 @@ Future research will extend the 15 BEAMbot locomotion models from idealized kine
 9. **Relational Representation:** Translate validated conventional equations into SID/PED and RDG-MFE-Q representations to investigate shared invariants, couplings, constraints, and dynamical structures.
 10. **RED Integration:** Separately evaluate whether proposed Radiant Energy Devices (RED) concepts can provide practical sensing, actuation, or energy-management functions for future BEAMbot and RED GOLEM prototypes.
 
+Further investigation should distinguish:
+
+1. **Original artifacts:** Patent specifications, drawings, circuit diagrams, and claims.
+2. **Electronic structure:** Pulse-delay elements, feedback paths, and control connections.
+3. **Mechanical structure:** Actuators, joints, linkages, and contact mechanisms.
+4. **Dynamical behavior:** Oscillation, sequencing, stabilization, and sensory response.
+5. **Mathematical reconstruction:** Circuit equations, state transitions, and actuator dynamics.
+6. **Comparative interpretation:** Relationships between patented mechanisms and contemporary locomotion models.
+
+The objective is to reconstruct the observable mechanisms before evaluating their correspondence with modern mathematical representations.
+
 ## External Articles and References
 1. [Modern Robotics: Wheeled Mobile Robots](https://modernrobotics.northwestern.edu/nu-gm-book-resource/13-1-wheeled-mobile-robots/)
 2. [Wheeled Mobile Robots: Kinematic Comparison](https://pmc.ncbi.nlm.nih.gov/articles/PMC9589656/)
@@ -691,3 +704,108 @@ Future research will extend the 15 BEAMbot locomotion models from idealized kine
 5. [Quadruped Running Based on the SLIP Model](https://www.mdpi.com/2313-7673/9/1/24)
 6. [Snake Robot Kinematics and Dynamics](https://qikan.cmes.org/jxgcxb/EN/10.3901/JME.2024.15.134)
 7. [Robotic Swimming and Fluid-Body Multiphysics](https://junzhehu-robo.github.io/unified-fluid-robot-multiphysics/)
+8. [US5325031A: Adaptive Robotic Nervous Systems and Control Circuits Therefor](https://patents.google.com/patent/US5325031A/en)
+9.  [Canadian Patent CA2071251A1](https://patents.google.com/patent/CA2071251A1/en)
+10.   [Mark W. Tilden: Patent Listings](https://patents.justia.com/inventor/mark-w-tilden)
+11.   [Mark Woodruff Tilden: Robotics Patent Listings](https://patents.justia.com/inventor/mark-woodruff-tilden)
+12.    [BEAM Robotics: Historical Patent Documentation](http://solarbotics.net/bftgu/patent.html)
+13. [BEAM Robotics: Historical Literature](http://faq.solarbotics.net/literature.html)
+
+## Appendix A. Tilden's BEAM Robotics Patents
+
+### A.1. Historical Background
+
+Mark W. Tilden's work on BEAM (Biology, Electronics, Aesthetics, Mechanics) robotics provides an important historical foundation for decentralized robotic control, artificial nervous networks, and biomorphic locomotion.  His patented designs demonstrate approaches to coordinating robotic actuators through electronic circuits, pulse delays, sensor feedback, and mechanical interactions.
+
+### A.2. Foundational BEAM Patent
+
+**US5325031A: Adaptive Robotic Nervous Systems and Control Circuits Therefor**
+- Inventor: Mark W. Tilden
+- Filed: June 15, 1992
+- Granted: June 28, 1994
+- Reported status: Expired, fee-related
+- [Patent documentation](https://patents.google.com/patent/US5325031A/en)
+
+The patent describes a self-stabilizing robotic control system using pulse-delay circuits functioning as artificial neurons.
+
+Principal mechanisms:
+1. Pulse-delay circuits controlling robotic limbs.
+2. Artificial neuron-like control elements.
+3. Sequencing loops and chains coordinating actuators.
+4. Sensor-dependent modification of actuator sequences.
+5. Pulse-neutralizing circuits for stabilization and reconfiguration.
+
+The architecture provides a historical example of locomotion control through distributed electronic interactions rather than requiring a conventional centralized motion controller.
+
+### A.3. Related Tilden Robotics Patents
+
+**US7942221B2: Method and System for Enabling Bi-Pedal Locomotion**
+- Inventor: Mark Woodruff Tilden
+- Filed: June 19, 2009
+- Granted: May 17, 2011
+- Assignee: Wowwee Group Limited
+- [Patent documentation](https://patents.justia.com/inventor/mark-woodruff-tilden)
+
+Describes a bipedal walking mechanism incorporating articulated legs, hip joints, ankle connections, cables, and coordinated motor actuation.
+
+**US8661928B2: Method and System for Articulating the Upper Limbs of a Humanoid**
+- Inventor: Mark Woodruff Tilden
+- Filed: June 19, 2009
+- Granted: March 4, 2014
+- Assignee: Wowwee Group Limited
+- [Patent documentation](https://patents.justia.com/inventor/mark-woodruff-tilden)
+
+Describes coordinated humanoid arm articulation using coupled transmissions, actuators, and control mechanisms.
+
+**US6936955B2: Conjugated Polymer Actuator Responsive to Electrical Stimulation**
+- Inventors: Elisabeth Smela, Mark W. Tilden, Benjamin R. Mattes
+- Filed: July 30, 2001
+- Granted: August 30, 2005
+- Assignee: Santa Fe Science and Technology, Inc.
+- [Patent documentation](https://patents.justia.com/inventor/mark-w-tilden)
+
+Describes an electrically stimulated polymer actuator whose dimensions and mechanical properties change under applied electrical stimulation.
+
+This patent concerns actuation materials rather than a complete locomotion architecture.
+
+### A.4. Mathematical Interpretation
+
+The following equations are proposed analytical abstractions for comparing the patented mechanisms with the locomotion models developed in this paper. They are not equations attributed directly to Tilden's patent claims.
+
+A generic pulse-delay network can be represented by:
+
+$$
+u_i(t)=F_i\left(u_{j_1}(t-\tau_{ij_1}),\ldots,u_{j_n}(t-\tau_{ij_n}),s_i(t)\right)
+$$
+
+Where:
+- $u_i(t)$: Output of control element $i$.
+- $F_i$: Local circuit response function.
+- $\tau_{ij}$: Signal propagation or pulse delay.
+- $s_i(t)$: Local sensory input.
+- $j_1,\ldots,j_n$: Connected control elements.
+
+A simplified phase-coupled oscillator approximation is:
+
+$$
+\dot\phi_i=\omega_i+\sum_jK_{ij}\sin(\phi_j-\phi_i-\Delta_{ij})
+$$
+
+Where:
+- $\phi_i$: Oscillator phase.
+- $\omega_i$: Natural angular frequency.
+- $K_{ij}$: Coupling strength.
+- $\Delta_{ij}$: Relative phase offset.
+
+The oscillator equation provides a comparative model for rhythmic coordination but is not an exact reconstruction of the patented pulse-delay circuitry.
+
+### A.5. Relationship to the Locomotion Mechanisms
+
+Tilden's work is particularly relevant to:
+- Bipedal walking and coordinated leg articulation.
+- Quadruped and hexapod gait generation.
+- Sensor-responsive locomotion.
+- Distributed actuator sequencing.
+- Analog control and adaptive robotic behavior.
+
+The broader locomotion mechanisms examined in this paper are not all inventions claimed by Tilden.
