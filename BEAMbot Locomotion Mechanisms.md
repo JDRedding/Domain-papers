@@ -1,5 +1,7 @@
 # BEAMbot Locomotion Mechanisms
 
+Locomotion behaviors can emerge from local mechanical interactions, distributed feedback, and coupled oscillations, and which require additional sensing, computation, or active stabilization. The long-term objective is a modular mathematical and experimental framework capable of comparing, generating, and evaluating locomotion architectures across different physical environments.
+
 The mechanisms share recurring structures:
 1. **Kinematics:** Maps actuator or joint motion into body motion.
 2. **Dynamics:** Relates mass, forces, torques, and acceleration.
@@ -7,6 +9,8 @@ The mechanisms share recurring structures:
 4. **Coordination:** Organizes actuator timing and relative phase.
 5. **Feedback:** Adjusts actuation in response to measured states.
 6. **Hybrid transitions:** Handles contact, flight, stance, and swing.
+
+### Research dynamics 
 
 General state-space representation:
 
@@ -663,6 +667,21 @@ $$
 - $\Delta_{ij}$: Desired phase offset.
 
 Oscillator coupling can coordinate gait timing through local interactions. It is one possible BEAM-compatible control architecture, not a requirement of every mechanism.
+
+## 19. Future Work
+
+Future research will extend the 15 BEAMbot locomotion models from idealized kinematics and dynamics toward experimentally validated, adaptive robotic systems.
+
+1. **Unified Modeling:** Develop a common mathematical representation of locomotion, including generalized coordinates, actuation, constraints, contact forces, and environmental interactions.
+2. **Analog Control:** Investigate BEAM-compatible oscillator networks, feedback circuits, and decentralized control without requiring centralized computation.
+3. **Gait Generation:** Derive stable gait transitions through phase coupling, synchronization, and adaptive frequency modulation.
+4. **Energy Efficiency:** Compare mechanical work, actuator losses, energy recovery, and cost of transport across locomotion mechanisms.
+5. **Terrain Adaptation:** Model traction, slip, obstacle negotiation, stability margins, and changing contact conditions.
+6. **Hybrid Locomotion:** Investigate transitions between rolling, walking, hopping, crawling, swimming, and other compatible movement modes.
+7. **Passive Dynamics:** Examine how mechanical geometry, elasticity, damping, and environmental interactions can reduce active control requirements.
+8. **Experimental Validation:** Construct representative BEAMbot prototypes and compare measured trajectories, forces, energy consumption, and stability against mathematical predictions.
+9. **Relational Representation:** Translate validated conventional equations into SID/PED and RDG-MFE-Q representations to investigate shared invariants, couplings, constraints, and dynamical structures.
+10. **RED Integration:** Separately evaluate whether proposed Radiant Energy Devices (RED) concepts can provide practical sensing, actuation, or energy-management functions for future BEAMbot and RED GOLEM prototypes.
 
 ## External Articles and References
 1. [Modern Robotics: Wheeled Mobile Robots](https://modernrobotics.northwestern.edu/nu-gm-book-resource/13-1-wheeled-mobile-robots/)
