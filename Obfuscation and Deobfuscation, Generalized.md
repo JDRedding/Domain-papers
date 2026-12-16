@@ -395,6 +395,10 @@ Mathematical validity does not establish historical likelihood.
 
 Competing histories remain available until evidence or explicitly defined selection criteria justify their reduction.
 
+### 9.4 Independent Evidence Evaluation
+
+Develop optional post-reconstruction measures of structural closeness, historical agreement, and provenance support for recovered mathematical structures and candidate construction histories. Evaluation must preserve admissible alternatives and distinguish mathematical validity, empirical agreement, and historical origin. Historical trust-evaluation approaches, including State Shape and GTE, may provide useful comparative methods without becoming dependencies of GMD.
+
 ## 10. Reconstruction Success
 
 Primary reconstruction succeeds when:
