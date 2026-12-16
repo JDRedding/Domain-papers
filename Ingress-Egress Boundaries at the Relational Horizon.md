@@ -158,3 +158,39 @@ $$
 $$
 
 Distinct decompositions preserve the same global volume invariant.
+
+## 8. Future Work
+
+The central research question is whether relational convergence, projection-dependent singularity, and invariant preservation can be connected through a common mathematical construction without assuming the resulting geometry in advance.
+
+Future research will investigate whether ingress-egress boundary convergence provides a generalizable mathematical model of relational horizons beyond the sine-curve example.
+
+1. **Generalized Boundaries:** Extend the construction to smooth and nonsmooth functions, identifying conditions under which distinct inverse branches converge.
+2. **Horizon Classification:** Distinguish geometric turning points, coordinate singularities, dynamical boundaries, and physical horizons.
+3. **Relational Closure:** Formalize the conditions under which vanishing boundary separation constitutes closure rather than merely positional coincidence.
+4. **Projection Invariance:** Determine which geometric and dynamical invariants survive changes in decomposition, coordinates, and representation.
+5. **Finite Approximation:** Quantify convergence rates and residual errors for alternative discretizations approaching the same limiting structure.
+6. **Emergent Geometry:** Investigate whether ingress-egress relations can arise from underlying dynamics without prescribing the geometry beforehand.
+
+Let $\lambda\in\mathbb{R}$ denote a generalized slicing parameter, $\lambda_h$ its limiting value, and $b_{\mathrm{in}},b_{\mathrm{out}}$ two real-valued boundary functions.
+
+Define:
+
+$$
+\Delta b(\lambda)=b_{\mathrm{out}}(\lambda)-b_{\mathrm{in}}(\lambda)
+$$
+
+The proposed horizon condition is:
+
+$$
+\lim_{\lambda\to\lambda_h}\Delta b(\lambda)=0
+$$
+
+A stronger, projection-dependent condition is:
+
+$$
+\lim_{\lambda\to\lambda_h}\frac{db_{\mathrm{in}}}{d\lambda}=+\infty,\qquad
+\lim_{\lambda\to\lambda_h}\frac{db_{\mathrm{out}}}{d\lambda}=-\infty
+$$
+
+These conditions define a candidate class of convergent boundary structures, not a universal characterization of horizons.
