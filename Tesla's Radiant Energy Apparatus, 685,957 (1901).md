@@ -875,11 +875,7 @@ Historical sources establish what was documented or proposed. Contemporary sourc
 
 16. Jackson, John David (1999). *Classical Electrodynamics.* 3rd edition. Wiley.
 
-17. Griffiths, David J. (2017). *Introduction to Electrodynamics.* 4th edition. Cambridge University Press.
-
-19. Chua, Leon O.; Desoer, Charles A.; Kuh, Ernest S. (1987). *Linear and Nonlinear Circuits.* McGraw-Hill.
-
-20. OpenStax. *University Physics, Volume 2.*
+17. OpenStax. *University Physics, Volume 2.*
     - [OpenStax](https://openstax.org/details/books/university-physics-volume-2)
 
 ## Appendix: Consolidated Equation Set
