@@ -873,8 +873,6 @@ Historical sources establish what was documented or proposed. Contemporary sourc
 
 ### Switching and Electromechanical Ratchet Mechanism
 
-16. Jackson, John David (1999). *Classical Electrodynamics.* 3rd edition. Wiley.
-
 17. OpenStax. *University Physics, Volume 2.*
     - [OpenStax](https://openstax.org/details/books/university-physics-volume-2)
 
