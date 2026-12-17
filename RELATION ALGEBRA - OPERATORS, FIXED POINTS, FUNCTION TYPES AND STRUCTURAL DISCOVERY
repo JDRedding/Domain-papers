@@ -1,0 +1,302 @@
+RELATION ALGEBRA - OPERATORS, FIXED POINTS, FUNCTION TYPES AND STRUCTURAL DISCOVERY
+
+1. FUNDAMENTALS
+Types:
+A,B,C,X,Y: Sets
+R: A -> B, binary relation R subseteq A x B
+S: B -> C, binary relation S subseteq B x C
+P: Rel(X,X) -> Rel(X,X), relational operator
+id_X: X -> X, identity relation
+0_X: Empty relation on X
+1: Singleton set (monoidal unit)
+mu,nu: Least and greatest fixed-point operators
+<=: Relation inclusion
+;: Sequential relational composition
+*: Parallel (monoidal) relational product
+~: Relational converse
+v: Union
+^: Intersection
+R^2: R;R, for R: X -> X
+
+Definitions:
+(a,c) in R;S iff exists b: aRb and bSc
+(b,a) in R~ iff (a,b) in R
+id_X = {(x,x) | x in X}
+R v S = R union S
+R ^ S = R intersection S
+R*S: (A x C) -> (B x D), for R: A -> B, S: C -> D
+((a,c),(b,d)) in R*S iff aRb and cSd
+
+2. RELATIONAL PROPERTIES
+For R: X -> X:
+Reflexive:     id_X <= R
+Irreflexive:   R ^ id_X = 0_X
+Symmetric:     R~ = R
+Antisymmetric: R ^ R~ <= id_X
+Transitive:    R;R <= R
+Dense:         R <= R;R
+Idempotent:    R;R = R
+
+Transitivity: Two relational steps imply a direct relation.
+Density: Every related pair admits an intermediate relational step.
+Idempotence: Composition preserves the relation.
+
+Transitive(R) and Dense(R) iff R;R = R.
+Reflexivity implies generalized relational density.
+For strict orders, density requires a distinct intermediate element.
+
+3. EQUIVALENCE RELATIONS
+E: X -> X
+
+Equivalence(E) iff:
+id_X <= E
+E~ = E
+E;E <= E
+
+Since reflexivity implies E <= E;E:
+Equivalence(E) iff:
+id_X <= E
+E~ = E
+E;E = E
+
+4. RELATIONAL OPERATORS
+square(R) = R;R
+flip(R) = R~
+drop(R) = id_X
+
+equivAlg(R) = R;R v R~ v id_X
+
+Polynomial-style notation:
+P(R) = R^2 + R~ + 1
+
+Interpretation:
++ = Relational union
+Multiplication = Relational composition
+1 = Identity relation
+~ = Converse operation
+
+Fundamental laws:
+R v R = R
+R;id = id;R = R
+R;(S v T) = R;S v R;T
+(R;S)~ = S~;R~
+(R~)~ = R
+R;S != S;R in general
+
+Structure: Idempotent semiring with converse.
+Ordinary ring structure is not generally available because
+additive inverses are absent.
+
+5. FIXED-POINT CONSTRUCTIONS
+Let P: Rel(X,X) -> Rel(X,X) be monotone.
+Let A: X -> X be an initial relation.
+
+close(P,A) = mu R.(A v P(R))
+
+mu: Least fixed point under inclusion.
+The result is the least relation containing A and closed under P.
+
+Transitive closure:
+A+ = mu R.(A v R;R)
+
+Reflexive transitive closure:
+A* = mu R.(A v R;R v id_X)
+
+Equivalence closure:
+EqClose(A) = mu R.(A v R;R v R~ v id_X)
+
+These construct relational structures rather than merely
+testing whether an input already satisfies their properties.
+
+6. GREATEST FIXED POINTS AND INTERIOR
+nu: Greatest fixed point under inclusion.
+
+Proposed:
+interior(P,A) = nu R.(R ^ P(A))
+
+Problem:
+P(A) is independent of R.
+Therefore:
+nu R.(R ^ P(A)) = P(A)
+
+This does not generally construct a greatest subrelation
+of A satisfying P.
+
+A greatest equivalence subrelation need not exist.
+Multiple incomparable maximal subrelations may exist.
+
+Status: The proposed interior requires reformulation.
+Closure and interior cannot automatically be treated as dual
+constructions for arbitrary relational properties.
+
+7. MONOIDAL RELATIONAL STRUCTURE
+Types:
+R: A -> B
+dup_A: A -> A x A
+dup_B: B -> B x B
+del_A: A -> 1
+del_B: B -> 1
+
+Definitions:
+dup_A(a) = (a,a)
+del_A(a) = *
+
+Univalence (at most one output):
+R;dup_B = dup_A;(R*R)
+
+Totality (at least one output):
+R;del_B = del_A
+
+Function (exactly one output):
+Univalent(R) and Total(R)
+
+These equations characterize functional behavior through
+composition, duplication, deletion and parallel application.
+
+8. FUNCTION AND RELATION CLASSIFICATION
+For R: A -> B:
+
+U  = Forward univalence
+T  = Forward totality
+Ur = Converse univalence
+Tr = Converse totality
+
+Definitions:
+U:  Every input has at most one output.
+T:  Every input has at least one output.
+Ur: Every output has at most one input.
+Tr: Every output has at least one input.
+
+General relation:       No required constraints
+Partial function:       U
+Total relation:         T
+Function:               U and T
+Injective function:     U and T and Ur
+Surjective function:    U and T and Tr
+Bijection:              U and T and Ur and Tr
+Partial bijection:      U and Ur
+Surjective partial map: U and Tr
+
+For functions between sets:
+Injection and Surjection iff Bijection.
+Bijection iff Isomorphism.
+
+9. BIDIRECTIONAL NOTATION
+Author's proposed notation:
+A -> B: Total function
+A -| B: Partial function
+A -< B: General relation
+A -[ B: Total nondeterministic relation
+
+Mirrored notation:
+B <- A: Total function
+B |- A: Partial function
+B >- A: General relation
+B ]- A: Total nondeterministic relation
+
+Combined constraints:
+A >-< B: General relation
+A >-> B: Function
+A |-> B: Injection
+A ]-> B: Surjection
+A <-> B: Bijection/isomorphism
+A |-| B: Partial bijection
+A |-[ B: Surjective partial function
+
+These classifications assume the reverse relation is the
+converse of the forward relation, not an independent mapping.
+
+10. CONSTRAINT LATTICE
+Let C = {U,T,Ur,Tr}.
+Each subset K of C specifies a conjunction of constraints.
+
+Function   = U and T
+Injection  = U and T and Ur
+Surjection = U and T and Tr
+Bijection  = U and T and Ur and Tr
+
+Injection and Surjection = Bijection
+
+Constraint addition produces more specialized relation classes.
+Constraint removal produces more general classes.
+
+Formal constraint combinations form a Boolean lattice.
+Actual relation classes may collapse distinctions through
+logical implications or restrictions on their domains.
+
+11. CONSOLIDATED MATHEMATICAL LAYERS
+L1: Relations
+    Domains, codomains, composition, converse and inclusion.
+L2: Properties
+    Reflexivity, symmetry, transitivity, density, idempotence.
+L3: Operators
+    Composition, converse, identity, union and intersection.
+L4: Fixed points
+    Closure construction and greatest-fixed-point analysis.
+L5: Monoidal structure
+    Duplication, deletion and functional characterization.
+L6: Constraint classification
+    Partial functions, functions, injections and surjections.
+L7: Structural comparison
+    Invariants, equivalences and relational classifications.
+
+12. RDGA INTEGRATION
+RDG: Broader relational framework.
+RDGA: Canonical algebraic intermediate representation.
+SID: Structural/geometric relational decomposition.
+PED: Dynamic-field relational decomposition.
+Q: Admissibility controller.
+MFE: Momentum-flux dynamics.
+
+Proposed integration:
+Source mathematical artifact
+-> Relational structure extraction
+-> RDGA representation
+-> Relational operator application
+-> Candidate structure generation
+-> Fixed-point construction
+-> Invariant and constraint evaluation
+-> Structural comparison
+-> Q admissibility
+-> Preserved artifacts, provenance and residuals
+
+Potential applications:
+1. Normalize different mathematical representations.
+2. Generate candidate structures through relational operators.
+3. Detect structural invariants and algebraic properties.
+4. Classify mappings through forward/converse constraints.
+5. Compare independently extracted relational structures.
+6. Preserve operators, inputs, outputs and transformation history.
+7. Support reconstruction and independent verification.
+
+13. MATHEMATICAL STATUS
+Established:
+Relation algebra, composition, converse, equivalence,
+transitive closure, monoidal relational structure,
+functional characterization and constraint classification.
+
+Requires further development:
+General relational interior constructions.
+Operational definitions for candidate-generation strategies.
+Constraint-lattice normalization.
+RDGA operator encoding and exact reconstruction.
+Admissibility criteria and structural comparison procedures.
+
+14. CONCLUSION
+Relation algebra supplies composable operations for describing,
+transforming, constructing and classifying relational structures.
+
+Fixed points extend algebraic characterization into construction.
+Monoidal operations characterize functional behavior.
+Constraint lattices organize relational mapping classes.
+
+For RDGA, these operations are candidates for reusable
+structural-generation and verification components.
+
+The distinction remains:
+Relation algebra describes and transforms relations.
+RDGA represents, composes and reconstructs relational mathematics.
+RDG provides the broader relational framework.
+
+The objective is not merely alternative notation, but reusable
+mathematical machinery for relational structure discovery.
