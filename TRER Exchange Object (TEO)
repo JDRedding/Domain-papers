@@ -1,0 +1,355 @@
+TRER Exchange Object (TEO)
+JSON Schema Draft v0.1.0
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/trer/v0.1/teo.schema.json",
+  "title": "TRER Exchange Object",
+  "description": "Typed Relational Exchange and Reconstruction interoperability payload.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "specVersion",
+    "id",
+    "type",
+    "artifact",
+    "verification",
+    "provenance"
+  ],
+  "properties": {
+    "specVersion": {
+      "type": "string",
+      "const": "0.1.0"
+    },
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "type": {
+      "type": "string",
+      "enum": [
+        "Scalar",
+        "Vector",
+        "Matrix",
+        "LinearOperator",
+        "SymbolicSequence",
+        "QuotedExpression",
+        "RelationalGraph",
+        "CyclicSystem",
+        "Transformation"
+      ]
+    },
+    "artifact": {
+      "$ref": "#/$defs/artifact"
+    },
+    "operator": {
+      "$ref": "#/$defs/operator"
+    },
+    "relations": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/relation"
+      },
+      "default": []
+    },
+    "constraints": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/constraint"
+      },
+      "default": []
+    },
+    "invariants": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/constraint"
+      },
+      "default": []
+    },
+    "transformation": {
+      "$ref": "#/$defs/transformation"
+    },
+    "verification": {
+      "$ref": "#/$defs/verification"
+    },
+    "residuals": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/residual"
+      },
+      "default": []
+    },
+    "provenance": {
+      "$ref": "#/$defs/provenance"
+    },
+    "extensions": {
+      "type": "object",
+      "additionalProperties": true
+    }
+  },
+  "$defs": {
+    "rational": {
+      "type": "string",
+      "pattern": "^-?(0|[1-9][0-9]*)(/[1-9][0-9]*)?$",
+      "description": "Exact rational encoded as an integer or numerator/denominator string."
+    },
+    "artifact": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["representation"],
+      "properties": {
+        "representation": {
+          "type": "string",
+          "minLength": 1
+        },
+        "scalarDomain": {
+          "type": "string",
+          "enum": ["Z", "Q", "R", "C", "Symbolic"]
+        },
+        "dimensions": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 1
+          }
+        },
+        "components": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "values": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/rational"
+          }
+        },
+        "matrix": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "$ref": "#/$defs/rational"
+            }
+          }
+        },
+        "expression": {
+          "type": "string"
+        },
+        "metadata": {
+          "type": "object",
+          "additionalProperties": true
+        }
+      }
+    },
+    "operator": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "class", "domain", "codomain"],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "class": {
+          "type": "string",
+          "enum": [
+            "Linear",
+            "Rewrite",
+            "Quotation",
+            "Reification",
+            "Expansion",
+            "Composition",
+            "Successor",
+            "Permutation",
+            "Projection",
+            "Verification",
+            "Custom"
+          ]
+        },
+        "domain": {
+          "type": "string"
+        },
+        "codomain": {
+          "type": "string"
+        },
+        "parameters": {
+          "type": "object",
+          "additionalProperties": true
+        },
+        "definition": {
+          "type": "string"
+        }
+      }
+    },
+    "relation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "arity", "participants"],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "arity": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "participants": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string"
+          }
+        },
+        "ordered": {
+          "type": "boolean",
+          "default": true
+        }
+      }
+    },
+    "constraint": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "predicate"],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "predicate": {
+          "type": "string"
+        },
+        "assumptions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "operatorId": {
+          "type": "string"
+        }
+      }
+    },
+    "transformation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["input", "operatorId", "output"],
+      "properties": {
+        "input": {
+          "type": "string"
+        },
+        "operatorId": {
+          "type": "string"
+        },
+        "output": {
+          "type": "string"
+        },
+        "iteration": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "parameters": {
+          "type": "object",
+          "additionalProperties": true
+        }
+      }
+    },
+    "verification": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status"],
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": [
+            "Verified",
+            "Failed",
+            "Unverified",
+            "Unsupported",
+            "Indeterminate"
+          ]
+        },
+        "method": {
+          "type": "string"
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "equivalence": {
+          "type": "string",
+          "enum": [
+            "Syntactic",
+            "Structural",
+            "Semantic",
+            "Observational",
+            "NotEvaluated"
+          ]
+        }
+      }
+    },
+    "residual": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["class", "description"],
+      "properties": {
+        "class": {
+          "type": "string",
+          "enum": [
+            "Structural",
+            "Numerical",
+            "Syntactic",
+            "Semantic",
+            "Provenance",
+            "Unsupported"
+          ]
+        },
+        "description": {
+          "type": "string"
+        },
+        "source": {
+          "type": "string"
+        },
+        "target": {
+          "type": "string"
+        },
+        "measure": {
+          "type": "string"
+        },
+        "unmapped": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["source"],
+      "properties": {
+        "source": {
+          "type": "string"
+        },
+        "repository": {
+          "type": "string"
+        },
+        "commit": {
+          "type": "string"
+        },
+        "generator": {
+          "type": "string"
+        },
+        "history": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}
