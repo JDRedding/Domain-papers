@@ -206,7 +206,7 @@ $$
 \nabla\cdot\mathbf E=\frac{\rho_f}{\epsilon}
 $$
 
-## 5. Capacitance
+## Capacitance
 
 For a linear capacitor:
 
@@ -242,7 +242,7 @@ $$
 I_C=C\frac{dV_C}{dt}+V_C\frac{dC}{dt}
 $$
 
-## 6. Radiation-Induced Charging
+## Radiation-Induced Charging
 
 ### Incident Radiant Power
 
