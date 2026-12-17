@@ -880,7 +880,7 @@ Historical sources establish what was documented or proposed. Contemporary sourc
 19. Chua, Leon O.; Desoer, Charles A.; Kuh, Ernest S. (1987). *Linear and Nonlinear Circuits.* McGraw-Hill.
 
 20. OpenStax. *University Physics, Volume 2.*
-   - [OpenStax](https://openstax.org/details/books/university-physics-volume-2)
+    - [OpenStax](https://openstax.org/details/books/university-physics-volume-2)
 
 ## Appendix: Consolidated Equation Set
 ```text
