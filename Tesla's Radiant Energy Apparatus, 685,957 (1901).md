@@ -43,7 +43,7 @@ The recovered conceptual machinery consists of five coupled processes:
 
 The reconstruction establishes conservation relationships and conditional circuit behavior. **Mathematical archaeology recovers the relational and operational structure first. Physical interpretation, experimental validation, and contemporary formal translation follow independently.**
 
-## 1. Methodology
+## Methodology
 
 This recovers invariant relational, geometric, and operational structures from historical artifacts without requiring acceptance of their original physical interpretations.
 
@@ -59,7 +59,7 @@ Reconstruction pipeline:
 
 The equations below are contemporary reconstructions, not expressions explicitly provided by Tesla.
 
-## 2. Artifact Structure
+## Artifact Structure
 
 The patent contains four related apparatus configurations.
 
@@ -90,7 +90,7 @@ The patent contains four related apparatus configurations.
 
 These are candidate structural and operational invariants. Their preservation under arbitrary transformations is not assumed.
 
-## 3. Types and Variables
+## Types and Variables
 
 ### Types
 
@@ -152,7 +152,7 @@ These are candidate structural and operational invariants. Their preservation un
 
 Historical component labels and contemporary symbols are separate notation systems.
 
-## 4. Electrostatic Fundamentals
+## Electrostatic Fundamentals
 
 ### Coulomb's Law
 
@@ -294,7 +294,7 @@ $$
 
 Where $\Delta q_k$ is signed transferred charge per event and $\dot N_k$ is its event rate.
 
-## 7. Charge Conservation
+## Charge Conservation
 
 Choose positive capacitor voltage and incoming current consistently.
 
@@ -318,7 +318,7 @@ $$
 
 The effective charging current is a terminal quantity and need not equal the physical current of particles incident on the exposed plate.
 
-## 8. Ideal Constant-Current Charging
+## Ideal Constant-Current Charging
 
 Assumptions:
 
@@ -467,7 +467,7 @@ $$
 
 This is the capacitor-terminal energy balance, not a complete radiation-conversion model.
 
-## 11. Capacitor Discharge
+## Capacitor Discharge
 
 Assume discharge through resistance $R_d>0$, with charging neglected.
 
@@ -499,7 +499,7 @@ $$
 \Delta U=\frac12 C(V_H^2-V_L^2)
 $$
 
-## 12. Repeated Accumulation and Discharge
+## Repeated Accumulation and Discharge
 
 A possible contemporary threshold-controlled reconstruction uses:
 
@@ -618,7 +618,7 @@ Where:
 
 This formulation distinguishes charge entering a conductor from current flowing through the external circuit.
 
-## 15. Relational Graph Reconstruction
+## Relational Graph Reconstruction
 
 Represent each circuit as a graph:
 
@@ -693,7 +693,7 @@ For electrical equivalence, component types, terminal roles, and constitutive re
 
 The four patent configurations need not be completely isomorphic. Their common relational structure may instead be represented by corresponding labeled subnetworks.
 
-## 16. Archaeological Invariants
+## Archaeological Invariants
 
 | Invariant | Recovered Structure |
 |---|---|
@@ -716,7 +716,7 @@ $$
 
 where the inclusion refers to the selected, explicitly defined invariant vocabulary. Additional predictions made by $FS$ remain contemporary hypotheses until independently supported.
 
-## 17. Generalized Charging Law
+## Generalized Charging Law
 
 The unresolved physical component is the constitutive relationship between incident radiation and effective charging current.
 
@@ -762,7 +762,7 @@ Tesla's Figure 2 describes an intended mechanism combining:
 
 The recovered operational structure is a candidate electrostatically triggered electromechanical relaxation mechanism. The historical description supports the sequence of operations, while the mathematical equations provide contemporary models requiring appropriate assumptions and experimental validation.
 
-## 19. Future Work
+## Future Work
 
 ### Policy
 1. Preserve original patent drawings, labels, descriptions, and claims.
@@ -798,7 +798,7 @@ The recovered operational structure is a candidate electrostatically triggered e
 25. Investigate operating thresholds, hysteresis, and cycle stability.
 26. Compare predicted behavior with controlled physical measurements.
 
-## 20. External Links and References
+## External Links and References
 
 ### Reference Classification
 
