@@ -760,10 +760,9 @@ These equations define a general lumped-parameter reconstruction for constant ca
 ### Policy
 1. Preserve original patent drawings, labels, descriptions, and claims.
 2. Distinguish historical equations from contemporary derivations.
-3. Attribute each reconstructed equation to its mathematical foundationsresolved interpretations and reconstruction residuals.
-8. Do not attribute modern operators or terminology to historical authors without documentary evidence.
-9. Treat structural equivalence as a finding, not proof of transmission.
-10. Maintain traceability from artifact to extracted structure, reconstruction, and subsequent evaluation.
+3. Do not attribute modern operators or terminology without evidence or explinations.
+4. Treat structural equivalence as a finding, not proof of transmission.
+5. Maintain traceability from artifact to extracted structure, reconstruction, and subsequent evaluation.
 
 ### Goals
 1. Reconstruct all four patent figures as labeled electrical networks.
