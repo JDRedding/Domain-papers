@@ -757,6 +757,15 @@ These equations define a general lumped-parameter reconstruction for constant ca
 
 ## 19. Future Work
 
+### Policy
+1. Preserve original patent drawings, labels, descriptions, and claims.
+2. Distinguish historical equations from contemporary derivations.
+3. Attribute each reconstructed equation to its mathematical foundationsresolved interpretations and reconstruction residuals.
+8. Do not attribute modern operators or terminology to historical authors without documentary evidence.
+9. Treat structural equivalence as a finding, not proof of transmission.
+10. Maintain traceability from artifact to extracted structure, reconstruction, and subsequent evaluation.
+
+### Goals
 1. Reconstruct all four patent figures as labeled electrical networks.
 2. Preserve original component labels and connections.
 3. Extract shared subnetworks and figure-specific residuals.
@@ -772,3 +781,142 @@ These equations define a general lumped-parameter reconstruction for constant ca
 14. Establish production model with an external source.
 15. Reconstruct experimental validation of every historical claim.
 16. Translate historical useage into contemporary generators.
+
+## 20. External Links and References
+
+### Primary Historical Sources
+
+1. **Tesla, Nikola (1901).** *Apparatus for the Utilization of Radiant Energy.* U.S. Patent No. 685,957. Filed March 21, 1901; patented November 5, 1901.
+   - [Google Patents: US685957A](https://patents.google.com/patent/US685957A/en)
+   - [Original Patent PDF](https://patentimages.storage.googleapis.com/5c/16/3c/d334ee4f32dd50/US685957.pdf)
+
+2. **Tesla, Nikola (1901).** *Method of Utilizing Radiant Energy.* U.S. Patent No. 685,958.
+   - [Google Patents: US685958A](https://patents.google.com/patent/US685958A/en)
+
+### Mathematical and Physical Foundations
+
+3. **Maxwell, James Clerk (1873).** *A Treatise on Electricity and Magnetism.* Oxford: Clarendon Press.
+   - [Internet Archive: A Treatise on Electricity and Magnetism](https://archive.org/search?query=James+Clerk+Maxwell+A+Treatise+on+Electricity+and+Magnetism)
+
+4. **Heaviside, Oliver (1893–1912).** *Electromagnetic Theory.* Three volumes. London: The Electrician Printing and Publishing Company.
+   - [Internet Archive: Electromagnetic Theory](https://archive.org/search?query=Oliver+Heaviside+Electromagnetic+Theory)
+
+5. **Jackson, John David (1999).** *Classical Electrodynamics.* 3rd edition. Wiley.
+   - Reference for electrostatic fields, boundary conditions, charge distributions, and electromagnetic energy conservation.
+
+6. **Griffiths, David J. (2017).** *Introduction to Electrodynamics.* 4th edition. Cambridge University Press.
+   - Reference for Coulomb's law, Gauss's law, capacitance, current continuity, and electromagnetic energy.
+
+7. **Halliday, David; Resnick, Robert; Walker, Jearl (2018).** *Fundamentals of Physics.* 11th edition. Wiley.
+   - Reference for capacitance, electrostatic energy, resistance, RC circuits, and circuit conservation laws.
+
+### Radiation and Charge-Transfer Physics
+
+8. **Einstein, Albert (1905).** *Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt.* Annalen der Physik, 17, 132–148.
+   - Historical foundation for photon-energy and photoelectric-effect models.
+   - [Original Publication Search](https://scholar.google.com/scholar?q=Einstein+1905+heuristischen+Gesichtspunkt)
+
+9. **Millikan, Robert A. (1916).** *A Direct Photoelectric Determination of Planck's h.* Physical Review, 7, 355–388.
+   - Experimental investigation of the photoelectric relationship.
+   - [DOI: 10.1103/PhysRev.7.355](https://doi.org/10.1103/PhysRev.7.355)
+
+### Circuit Theory and Network Reconstruction
+
+10. **Kirchhoff, Gustav (1845).** *Über den Durchgang eines elektrischen Stromes durch eine Ebene, insbesondere durch eine kreisförmige.* Annalen der Physik und Chemie.
+    - Historical foundation for electrical network analysis.
+
+11. **Van Valkenburg, M. E. (1982).** *Network Analysis.* 3rd edition. Prentice-Hall.
+    - Reference for circuit graphs, network equations, and electrical-system reconstruction.
+
+12. **Chua, Leon O.; Desoer, Charles A.; Kuh, Ernest S. (1987).** *Linear and Nonlinear Circuits.* McGraw-Hill.
+    - Reference for constitutive relationships, network dynamics, and nonlinear circuit models.
+
+### Mathematical Structure and Topology
+
+13. **Euler, Leonhard (1736).** *Solutio problematis ad geometriam situs pertinentis.*
+    - Historical foundation of graph-theoretic reasoning.
+
+14. **Diestel, Reinhard.** *Graph Theory.* Springer.
+    - [Graph Theory: Author's Website](https://diestel-graph-theory.com/)
+    - Reference for graph isomorphisms, connectivity, paths, cycles, and structural equivalence.
+
+15. **Munkres, James R. (2000).** *Topology.* 2nd edition. Prentice Hall.
+    - Reference for topological spaces, continuity, connectedness, and invariants.
+
+### Reference Classification
+
+| Class | References | Purpose |
+|---|---|---|
+| S1: Artifact Evidence | 1–2 | Original diagrams, apparatus, and patent claims |
+| S2: Historical Context | 3–4, 8–10, 13 | Historical mathematical and physical formulations |
+| S3: Physical Reconstruction | 5–9, 16–18 | Contemporary electrodynamics and radiation models |
+| S3: Circuit Reconstruction | 10–12 | Electrical networks and dynamic circuit equations |
+| S3: Structural Reconstruction | 13–15 | Graph theory, topology, and invariant analysis |
+
+Historical sources establish what was documented or proposed. Contemporary sources provide mathematical tools for reconstruction. 
+
+
+## Appendix: Consolidated Equation Set
+```text
+ELECTROSTATICS
+F12 = (q1*q2/(4*pi*epsilon*r^2))*r_hat
+E = F/q
+div(D) = rho_free
+D = epsilon*E
+
+CAPACITANCE
+qC = C*VC
+C = epsilon*Ac/d
+IC = dqC/dt
+IC = C*dVC/dt                  [constant C]
+
+RADIATION
+Prad = Phi*Ap                  [uniform irradiance]
+Ephoton = h*f
+Ndot_photon = Prad/(h*f)
+|Irad| = e*eta_q*Prad/(h*f)    [conditional model]
+
+CHARGE CONSERVATION
+C*dVC/dt = Iin-Iload-Ileak
+
+IDEAL CHARGING
+VC(t) = V0+(I0/C)*t
+qC(t) = C*V0+I0*t
+tth = C*(Vth-V0)/I0
+
+LEAKAGE
+tau = Rleak*C
+Vinf = I0*Rleak
+VC(t) = Vinf+(V0-Vinf)*exp(-t/tau)
+
+STORED ENERGY
+U = qC^2/(2*C)
+U = (1/2)*C*VC^2
+U = (1/2)*qC*VC
+
+ENERGY BALANCE
+dU/dt = VC*(Iin-Iload-Ileak)
+
+DISCHARGE
+VC(t) = V0*exp(-t/(Rd*C))
+|Id(t)| = |V0|/Rd*exp(-t/(Rd*C))
+U(t) = (1/2)*C*V0^2*exp(-2*t/(Rd*C))
+DeltaU = (1/2)*C*(VH^2-VL^2)
+
+REPEATED OPERATION
+tcharge = Rleak*C*ln((Vinf-VL)/(Vinf-VH))
+tdischarge = Rd*C*ln(VH/VL)
+T = tcharge+tdischarge
+fcycle = 1/T
+
+FIELD CONSERVATION
+partial(rho)/partial(t)+div(J) = 0
+UE = (1/2)*integral(E dot D, volume)
+
+NETWORK RECONSTRUCTION
+G = (N,E)
+B*i = 0
+v = transpose(B)*phi
+qC = C*vC
+iC = dqC/dt
+```
