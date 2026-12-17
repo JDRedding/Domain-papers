@@ -947,25 +947,51 @@ qC = C*vC
 iC = dqC/dt
 ```
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ## Appendix: Electrostatic Switching and Electromechanical Ratchet Mechanism
-Tesla's Figure 2 provides a historical example of an intended electrically accumulated, threshold-triggered, electromechanical system. Its essential mathematical relationships are:
+
+## Relations
+
+The mechanism contains three coupled functional subsystems.
+
+### Electrical Accumulation
+
+$$
+q_C=CV_C
+$$
+
+### Electromechanical Transformation
+
+$$
+F_m=\frac12I_M^2\frac{dL_M}{dx}
+$$
+
+### Mechanical Persistence
+
+$$
+\theta_{n+1}=\theta_n+\Delta\theta
+$$
+
+The ratchet introduces an important distinction between reversible armature motion and persistent mechanical displacement. The armature returns toward its initial position after each successful cycle, while the wheel retains its incremental advancement.
+
+Thus:
+
+$$
+x_{\mathrm{final}}\approx x_{\mathrm{initial}}
+$$
+
+while:
+
+$$
+\theta_{\mathrm{final}}>\theta_{\mathrm{initial}}
+$$
+
+for at least one successful advancement.
+
+This represents mechanical accumulation across repeated electrical events.
+
+### Tesla's Figure 
+
+Tesla's Figures provides a historical example of an intended electrically accumulated, threshold-triggered, electromechanical system. Its essential mathematical relationships are:
 
 $$
 q_C=CV_C
@@ -1064,6 +1090,22 @@ Historical component labels are preserved separately from contemporary mathemati
 | J_w | Wheel moment of inertia | kg·m² |
 | V_H | Switch-closing voltage | V |
 | V_L | Switch-release voltage | V |
+
+### Operational Invariants
+
+| Invariant | Description |
+|---|---|
+| I1 | Electrical accumulation precedes threshold-triggered contact closure |
+| I2 | Contact closure connects the condenser to the working circuit |
+| I3 | Coil current produces electromagnetic attraction |
+| I4 | Armature movement drives the pawl mechanism |
+| I5 | Successful pawl engagement produces incremental wheel rotation |
+| I6 | Spring restoration returns the armature |
+| I7 | Ratchet geometry inhibits reverse wheel rotation during reset |
+| I8 | Contact separation restores the open-circuit configuration |
+
+These are operational relationships described by Tesla and represented in the contemporary model. They do not establish numerical efficiency, operating frequency, or mechanical output.
+
 
 ## Electrostatic Charge Accumulation
 
@@ -1586,58 +1628,3 @@ $$
 $$
 
 These equations define a simplified hybrid electromechanical system. A complete implementation must also specify contact dynamics, coil-current interruption, pawl engagement, mechanical stops, and losses.
-
-## F Operational Invariants
-
-| Invariant | Description |
-|---|---|
-| I1 | Electrical accumulation precedes threshold-triggered contact closure |
-| I2 | Contact closure connects the condenser to the working circuit |
-| I3 | Coil current produces electromagnetic attraction |
-| I4 | Armature movement drives the pawl mechanism |
-| I5 | Successful pawl engagement produces incremental wheel rotation |
-| I6 | Spring restoration returns the armature |
-| I7 | Ratchet geometry inhibits reverse wheel rotation during reset |
-| I8 | Contact separation restores the open-circuit configuration |
-
-These are operational relationships described by Tesla and represented in the contemporary model. They do not establish numerical efficiency, operating frequency, or mechanical output.
-
-## FRelational Interpretation
-
-The mechanism contains three coupled functional subsystems.
-
-### Electrical Accumulation
-
-$$
-q_C=CV_C
-$$
-
-### Electromechanical Transformation
-
-$$
-F_m=\frac12I_M^2\frac{dL_M}{dx}
-$$
-
-### Mechanical Persistence
-
-$$
-\theta_{n+1}=\theta_n+\Delta\theta
-$$
-
-The ratchet introduces an important distinction between reversible armature motion and persistent mechanical displacement. The armature returns toward its initial position after each successful cycle, while the wheel retains its incremental advancement.
-
-Thus:
-
-$$
-x_{\mathrm{final}}\approx x_{\mathrm{initial}}
-$$
-
-while:
-
-$$
-\theta_{\mathrm{final}}>\theta_{\mathrm{initial}}
-$$
-
-for at least one successful advancement.
-
-This represents mechanical accumulation across repeated electrical events.
