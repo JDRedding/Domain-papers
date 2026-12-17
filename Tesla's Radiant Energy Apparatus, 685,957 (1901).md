@@ -708,19 +708,13 @@ These are candidate operational invariants across the drawings. Their precise pr
 
 ### Formal Reconstruction Criterion
 
-Let $\mathcal I(A)$ denote the extracted invariant set of artifact $A$.
-
-A reconstruction $FS$ is admissible when its predicted operations and constraints agree with the artifact's documented structure and behavior.
-
-A suitable preservation requirement is:
+Let $\mathcal I(A)$ denote the extracted invariant set of artifact $A$. A reconstruction $FS$ is admissible when its predicted operations and constraints agree with the artifact's documented structure and behavior. A suitable preservation requirement is:
 
 $$
 \mathcal I(FS)\supseteq\mathcal I(A)
 $$
 
-where the inclusion refers to the selected, explicitly defined invariant vocabulary.
-
-Additional predictions made by $FS$ remain contemporary hypotheses until independently supported.
+where the inclusion refers to the selected, explicitly defined invariant vocabulary. Additional predictions made by $FS$ remain contemporary hypotheses until independently supported.
 
 ## 17. Generalized Charging Law
 
@@ -755,6 +749,19 @@ $$
 
 These equations define a general lumped-parameter reconstruction for constant capacitance.
 
+Tesla's Figure 2 describes an intended mechanism combining:
+
+1. Radiation-associated electrical charging.
+2. Capacitive energy accumulation.
+3. Electrostatic contact attraction.
+4. Threshold-dependent circuit closure.
+5. Electromagnetic armature actuation.
+6. Pawl-driven incremental rotation.
+7. Spring-powered mechanical reset.
+8. Repeated accumulation and actuation.
+
+The recovered operational structure is a candidate electrostatically triggered electromechanical relaxation mechanism. The historical description supports the sequence of operations, while the mathematical equations provide contemporary models requiring appropriate assumptions and experimental validation.
+
 ## 19. Future Work
 
 ### Policy
@@ -780,6 +787,16 @@ These equations define a general lumped-parameter reconstruction for constant ca
 14. Establish production model with an external source.
 15. Reconstruct experimental validation of every historical claim.
 16. Translate historical useage into contemporary generators.
+17. Reconstruct the exact circuit connectivity.
+18. Determine the effective voltage across the switching contacts.
+19. Model contact flexibility, electrostatic pull-in, and release.
+20. Evaluate vacuum effects on damping, arcing, and contact behavior.
+21. Derive coil inductance as a function of armature displacement.
+22. Model transient current during contact closure and separation.
+23. Determine the pawl engagement geometry and ratchet tooth count.
+24. Calculate energy transferred per successful mechanical step.
+25. Investigate operating thresholds, hysteresis, and cycle stability.
+26. Compare predicted behavior with controlled physical measurements.
 
 ## 20. External Links and References
 
@@ -841,6 +858,26 @@ These equations define a general lumped-parameter reconstruction for constant ca
 
 15. **Munkres, James R. (2000).** *Topology.* 2nd edition. Prentice Hall.
     - Reference for topological spaces, continuity, connectedness, and invariants.
+
+### Switching and Electromechanical Ratchet Mechanism
+
+16. Tesla, Nikola (1901). *Apparatus for the Utilization of Radiant Energy.* U.S. Patent 685,957.
+   - [Original Patent](https://patents.google.com/patent/US685957A/en)
+
+17 Maxwell, James Clerk (1873). *A Treatise on Electricity and Magnetism.*
+   - https://archive.org/search?query=Maxwell+Treatise+Electricity+Magnetism
+
+18. Jackson, John David (1999). *Classical Electrodynamics.* 3rd edition. Wiley.
+
+19.. Griffiths, David J. (2017). *Introduction to Electrodynamics.* 4th edition. Cambridge University Press.
+
+20. Chua, Leon O.; Desoer, Charles A.; Kuh, Ernest S. (1987). *Linear and Nonlinear Circuits.* McGraw-Hill.
+
+21. OpenStax. *University Physics, Volume 2.*
+   - [OpenStax](https://openstax.org/details/books/university-physics-volume-2)
+
+22. NIST. *CODATA Recommended Values of the Fundamental Physical Constants.*
+   - [NIST Physical Constants](https://physics.nist.gov/cuu/Constants/)
 
 ### Reference Classification
 
@@ -919,3 +956,698 @@ v = transpose(B)*phi
 qC = C*vC
 iC = dqC/dt
 ```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## Appendix: Electrostatic Switching and Electromechanical Ratchet Mechanism
+Tesla's Figure 2 provides a historical example of an intended electrically accumulated, threshold-triggered, electromechanical system. Its essential mathematical relationships are:
+
+$$
+q_C=CV_C
+$$
+
+$$
+U_C=\frac12CV_C^2
+$$
+
+$$
+F_e=\frac{\epsilon A_sV_s^2}{2d_s^2}
+$$
+
+$$
+V_C=R_MI_M+\frac{d}{dt}[L_M(x)I_M]
+$$
+
+$$
+F_m=\frac12I_M^2\frac{dL_M}{dx}
+$$
+
+$$
+m\ddot x+c\dot x+k_sx=F_m-F_{\mathrm{load}}
+$$
+
+$$
+\theta_{n+1}=\theta_n+\frac{2\pi}{N}
+$$
+
+The central recovered mechanism is the conversion of accumulated electrical energy into intermittent mechanical action, with a ratchet preserving incremental rotation between cycles. **The conceptual machine is reconstructed from the historical artifact. Its physical performance remains a separate question requiring experimental investigation.**
+
+### Historical Description
+
+Tesla describes an apparatus in which radiation incident upon an insulated conducting plate produces electrical accumulation in a condenser. When the condenser voltage becomes sufficient, two closely spaced, mobile conducting plates attract one another and make electrical contact. This closes a working circuit containing an electromagnet. The energized electromagnet attracts a movable armature, advancing a ratchet wheel through a spring-loaded pawl.
+
+As the current diminishes, the armature returns under spring force. The ratchet wheel retains its advancement while the conducting plates separate, reopening the circuit. The apparatus is therefore intended to convert intermittent electrical accumulation into incremental mechanical motion.
+
+### Component Inventory
+
+| Symbol | Component | Function |
+|---|---|---|
+| P | Exposed conducting plate | Receives incident radiation |
+| P' | Grounded conducting plate | Provides independent electrical connection |
+| C | Condenser | Accumulates electrical energy |
+| T, T' | Condenser terminals | Electrical connection points |
+| t, t' | Mobile conducting contacts | Electrostatic switching |
+| M | Electromagnet | Converts current into magnetic force |
+| a | Movable armature | Converts magnetic attraction into displacement |
+| b | Retractile spring | Returns the armature |
+| w | Ratchet wheel | Receives incremental rotation |
+| p | Spring pawl | Couples armature motion to ratchet advancement |
+
+Historical component labels are preserved separately from contemporary mathematical variables.
+
+## Types and Variables
+
+### Mathematical Types
+
+| Type | Symbol | Definition |
+|---|---|---|
+| Electrical state | E | Charge, voltage, and current |
+| Mechanical state | X | Position, velocity, and rotation |
+| Switch state | S | Open or closed |
+| Transformation | T | State transition |
+| Invariant | I | Preserved structural or operational relation |
+| Threshold | Θ | Condition initiating a transition |
+| Cycle | Γ | Repeated accumulation, actuation, and reset |
+
+### Physical Variables
+
+| Symbol | Definition | SI Unit |
+|---|---|---|
+| t | Time | s |
+| q_C | Condenser charge | C |
+| C | Condenser capacitance | F |
+| V_C | Condenser voltage | V |
+| I_in | Effective charging current | A |
+| I_M | Electromagnet current | A |
+| R_M | Electromagnet circuit resistance | Ω |
+| L_M | Electromagnet inductance | H |
+| U_C | Stored capacitor energy | J |
+| A_s | Effective switch electrode area | m² |
+| d_s | Switch electrode separation | m |
+| ε | Permittivity | F/m |
+| F_e | Electrostatic attraction | N |
+| F_m | Electromagnetic attraction | N |
+| F_s | Spring restoring force | N |
+| k_s | Spring stiffness | N/m |
+| x | Armature displacement | m |
+| m | Effective moving mass | kg |
+| c | Mechanical damping coefficient | N·s/m |
+| θ | Ratchet-wheel angle | rad |
+| Δθ | Angular advancement per successful stroke | rad |
+| N | Number of ratchet teeth | Dimensionless |
+| τ_m | Mechanical torque | N·m |
+| J_w | Wheel moment of inertia | kg·m² |
+| V_H | Switch-closing voltage | V |
+| V_L | Switch-release voltage | V |
+
+## Electrostatic Charge Accumulation
+
+For constant capacitance:
+
+$$
+q_C=CV_C
+$$
+
+The charging balance is:
+
+$$
+C\frac{dV_C}{dt}=I_{\mathrm{in}}-I_{\mathrm{leak}}-I_M
+$$
+
+While the switch is open:
+
+$$
+I_M=0
+$$
+
+Therefore:
+
+$$
+C\frac{dV_C}{dt}=I_{\mathrm{in}}-I_{\mathrm{leak}}
+$$
+
+For constant charging current and negligible leakage:
+
+$$
+V_C(t)=V_0+\frac{I_{\mathrm{in}}}{C}t
+$$
+
+The accumulated energy is:
+
+$$
+U_C=\frac12 CV_C^2
+$$
+
+The charging process continues until electrostatic attraction becomes sufficient to close the contacts.
+
+## F.6. Electrostatic Contact Attraction
+
+Approximate the mobile contacts as parallel conducting plates.
+
+Assume:
+
+- Effective overlapping area $A_s$.
+- Instantaneous separation $d_s$.
+- Approximately uniform electric field.
+- Negligible fringing.
+- A voltage $V_s$ across the open contacts.
+
+The electric field magnitude is:
+
+$$
+E_s\approx\frac{|V_s|}{d_s}
+$$
+
+The attractive pressure is:
+
+$$
+p_e=\frac12\epsilon E_s^2
+$$
+
+Therefore:
+
+$$
+F_e=p_eA_s
+$$
+
+Substituting:
+
+$$
+F_e=\frac{\epsilon A_sV_s^2}{2d_s^2}
+$$
+
+This is the ideal parallel-plate electrostatic force magnitude.
+
+### Contact-Closure Condition
+
+Let $F_{\mathrm{res}}$ represent the total mechanical resistance to contact closure.
+
+The approximate closure condition is:
+
+$$
+F_e\geq F_{\mathrm{res}}
+$$
+
+Thus:
+
+$$
+\frac{\epsilon A_sV_s^2}{2d_s^2}\geq F_{\mathrm{res}}
+$$
+
+Solving for voltage:
+
+$$
+V_s^2\geq\frac{2F_{\mathrm{res}}d_s^2}{\epsilon A_s}
+$$
+
+Therefore:
+
+$$
+V_H\approx d_s\sqrt{\frac{2F_{\mathrm{res}}}{\epsilon A_s}}
+$$
+
+This is a simplified force-balance threshold. Actual switching depends on contact geometry, mechanical stiffness, displacement, surface forces, and electrical conditions.
+
+## Electromechanical Switch Dynamics
+
+Let $y$ denote switch-contact displacement toward closure.
+
+The remaining gap is:
+
+$$
+d_s(y)=d_0-y
+$$
+
+where $d_0$ is the initial separation.
+
+For an idealized moving electrode:
+
+$$
+F_e(y,V_s)=\frac{\epsilon A_sV_s^2}{2(d_0-y)^2}
+$$
+
+Let:
+
+- $m_s$: Effective moving contact mass.
+- $c_s$: Contact damping.
+- $k_c$: Contact restoring stiffness.
+- $F_0$: Initial restoring force.
+
+The contact dynamics can be approximated by:
+
+$$
+m_s\ddot y+c_s\dot y+k_cy+F_0=F_e(y,V_s)
+$$
+
+The open-contact equilibrium satisfies:
+
+$$
+k_cy+F_0=\frac{\epsilon A_sV_s^2}{2(d_0-y)^2}
+$$
+
+A stable equilibrium additionally requires the net restoring stiffness to remain positive. For a simplified unbiased spring-supported parallel-plate actuator with $F_0=0$:
+
+$$
+k_c=\frac{\epsilon A_sV_s^2}{(d_0-y)^3}
+$$
+
+Combining equilibrium and stability-limit conditions gives:
+
+$$
+y_{\mathrm{PI}}=\frac{d_0}{3}
+$$
+
+and:
+
+$$
+V_{\mathrm{PI}}=\sqrt{\frac{8k_cd_0^3}{27\epsilon A_s}}
+$$
+
+where PI denotes electrostatic pull-in.
+
+This result applies only to the specified idealized actuator geometry.
+
+## F.8. Switch-State Model
+
+Define the switching state:
+
+$$
+S(t)\in\{0,1\}
+$$
+
+where:
+
+- $S=0$: Contacts open.
+- $S=1$: Contacts closed.
+
+A simplified threshold model is:
+
+$$
+S:0\rightarrow1\quad\text{when }V_C\geq V_H
+$$
+
+$$
+S:1\rightarrow0\quad\text{when }V_C\leq V_L
+$$
+
+with:
+
+$$
+V_H>V_L
+$$
+
+This introduces hysteresis as a contemporary modeling approximation. Tesla describes contact closure and separation, but the patent passage does not establish numerical switching thresholds or a particular hysteresis law.
+
+## F.9. Electromagnet Circuit
+
+When the contacts close, the condenser supplies current to the electromagnet. Approximate the coil using series resistance $R_M$ and inductance $L_M$. Kirchhoff's voltage law gives:
+
+$$
+V_C=L_M\frac{dI_M}{dt}+R_MI_M
+$$
+
+For constant inductance and approximately constant applied voltage $V_0$:
+
+$$
+I_M(t)=\frac{V_0}{R_M}\left(1-e^{-R_Mt/L_M}\right)
+$$
+
+The electrical time constant is:
+
+$$
+\tau_M=\frac{L_M}{R_M}
+$$
+
+For a discharging condenser, however, the applied voltage is not constant. The coupled circuit equations are:
+
+$$
+C\frac{dV_C}{dt}=I_{\mathrm{in}}-I_{\mathrm{leak}}-I_M
+$$
+
+$$
+L_M\frac{dI_M}{dt}=V_C-R_MI_M
+$$
+
+These equations apply while the contacts are closed, assuming constant inductance and a consistent current orientation.
+
+## Magnetic Force and Armature Motion
+
+For a magnetic actuator whose inductance depends on armature displacement:
+
+$$
+L_M=L_M(x)
+$$
+
+Under a linear magnetic approximation, magnetic co-energy is:
+
+$$
+W_m'=\frac12L_M(x)I_M^2
+$$
+
+The electromagnetic force at fixed current is:
+
+$$
+F_m=\frac12I_M^2\frac{dL_M}{dx}
+$$
+
+The sign depends on the chosen displacement direction.
+
+A more complete coil-voltage equation is:
+
+$$
+V_C=R_MI_M+\frac{d}{dt}[L_M(x)I_M]
+$$
+
+Expanding:
+
+$$
+V_C=R_MI_M+L_M(x)\frac{dI_M}{dt}+I_M\frac{dL_M}{dx}\dot x
+$$
+
+The final term represents electromechanical coupling associated with armature movement.
+
+## F.11. Armature Dynamics
+
+Model the armature as a damped spring-mass system. 
+
+Newton's second law gives:
+
+$$
+m\ddot x=F_m-F_s-F_d-F_{\mathrm{load}}
+$$
+
+Assume linear spring restoration:
+
+$$
+F_s=k_sx
+$$
+
+And viscous damping:
+
+$$
+F_d=c\dot x
+$$
+
+Therefore:
+
+$$
+m\ddot x+c\dot x+k_sx=F_m-F_{\mathrm{load}}
+$$
+
+Substituting magnetic force:
+
+$$
+m\ddot x+c\dot x+k_sx=\frac12I_M^2\frac{dL_M}{dx}-F_{\mathrm{load}}
+$$
+
+The armature advances when electromagnetic attraction overcomes the opposing mechanical forces.
+
+## Ratchet-Wheel Advancement
+
+Let the ratchet contain $N$ equally spaced teeth.
+
+The angular pitch is:
+
+$$
+\Delta\theta=\frac{2\pi}{N}
+$$
+
+For one successful tooth advancement per actuation:
+
+$$
+\theta_n=\theta_0+n\Delta\theta
+$$
+
+Therefore:
+
+$$
+\theta_n=\theta_0+\frac{2\pi n}{N}
+$$
+
+where $n$ is the number of successful advancement events.
+
+If the mean successful actuation frequency is $f_a$:
+
+$$
+\overline{\omega}=f_a\Delta\theta
+$$
+
+Thus:
+
+$$
+\overline{\omega}=\frac{2\pi f_a}{N}
+$$
+
+This assumes one tooth of net advancement per successful actuation.
+
+### Wheel Dynamics
+
+Between pawl engagement events:
+
+$$
+J_w\ddot\theta=\tau_m-\tau_{\mathrm{load}}-\tau_f
+$$
+
+where:
+
+- $\tau_m$: Applied pawl torque.
+- $\tau_{\mathrm{load}}$: External load torque.
+- $\tau_f$: Frictional torque.
+
+The ratchet constrains reverse motion through its pawl-and-tooth geometry.
+
+Idealized directional constraint:
+
+$$
+\Delta\theta_{\mathrm{net}}\geq0
+$$
+
+Actual backlash, slipping, and mechanical losses require additional modeling.
+
+## F.13. Mechanical Reset
+
+When the condenser voltage decreases sufficiently, the contacts separate and interrupt the working circuit. The electromagnet current subsequently decays through an available electrical path. The armature returns under spring force. For a simplified unforced return:
+
+$$
+m\ddot x+c\dot x+k_sx=0
+$$
+
+Define natural angular frequency:
+
+$$
+\omega_n=\sqrt{\frac{k_s}{m}}
+$$
+
+Define damping ratio:
+
+$$
+\zeta=\frac{c}{2\sqrt{mk_s}}
+$$
+
+For underdamped motion:
+
+$$
+0\leq\zeta<1
+$$
+
+The damped frequency is:
+
+$$
+\omega_d=\omega_n\sqrt{1-\zeta^2}
+$$
+
+The return displacement is:
+
+$$
+x(t)=e^{-\zeta\omega_nt}[A\cos(\omega_dt)+B\sin(\omega_dt)]
+$$
+
+Constants $A$ and $B$ depend on initial displacement and velocity.
+
+The ratchet mechanism permits armature reset without requiring an equivalent reverse rotation of the wheel.
+
+## Energy Conversion
+
+The intended conversion sequence is:
+
+`Incident Radiation → Electrical Charging → Capacitor Storage → Coil Excitation → Armature Motion → Ratchet Rotation`
+
+### Capacitor Energy
+
+$$
+U_C=\frac12CV_C^2
+$$
+
+### Magnetic Energy
+
+For a linear inductor:
+
+$$
+U_M=\frac12L_M(x)I_M^2
+$$
+
+### Spring Energy
+
+$$
+U_s=\frac12k_sx^2
+$$
+
+### Translational Kinetic Energy
+
+$$
+K_a=\frac12m\dot x^2
+$$
+
+### Rotational Kinetic Energy
+
+$$
+K_w=\frac12J_w\dot\theta^2
+$$
+
+### Mechanical Work
+
+$$
+W_{\mathrm{mech}}=\int F\,dx
+$$
+
+For rotational motion:
+
+$$
+W_{\mathrm{rot}}=\int\tau_m\,d\theta
+$$
+
+A complete cycle must satisfy energy conservation:
+
+$$
+E_{\mathrm{input}}=\Delta U_C+\Delta U_M+\Delta U_s+\Delta K_a+\Delta K_w+W_{\mathrm{useful}}+E_{\mathrm{loss}}
+$$
+
+This expression assumes all terms use the same system boundary and interval.
+
+## Coupled Dynamic Reconstruction
+
+A compact hybrid model combines electrical accumulation, switch state, electromagnetic actuation, and mechanical motion.
+
+### Open State
+
+$$
+S=0
+$$
+
+$$
+C\dot V_C=I_{\mathrm{in}}-I_{\mathrm{leak}}
+$$
+
+$$
+I_M=0
+$$
+
+The condenser accumulates charge while the utilization circuit is open.
+
+### Closed State
+
+$$
+S=1
+$$
+
+$$
+C\dot V_C=I_{\mathrm{in}}-I_{\mathrm{leak}}-I_M
+$$
+
+$$
+V_C=R_MI_M+\frac{d}{dt}[L_M(x)I_M]
+$$
+
+$$
+m\ddot x+c\dot x+k_sx=\frac12I_M^2\frac{dL_M}{dx}-F_{\mathrm{load}}
+$$
+
+### Switching Conditions
+
+$$
+S:0\rightarrow1\quad\text{when }V_C\geq V_H
+$$
+
+$$
+S:1\rightarrow0\quad\text{when }V_C\leq V_L
+$$
+
+### Ratchet Update
+
+For one successful tooth advancement:
+
+$$
+\theta_{n+1}=\theta_n+\frac{2\pi}{N}
+$$
+
+These equations define a simplified hybrid electromechanical system. A complete implementation must also specify contact dynamics, coil-current interruption, pawl engagement, mechanical stops, and losses.
+
+## F Operational Invariants
+
+| Invariant | Description |
+|---|---|
+| I1 | Electrical accumulation precedes threshold-triggered contact closure |
+| I2 | Contact closure connects the condenser to the working circuit |
+| I3 | Coil current produces electromagnetic attraction |
+| I4 | Armature movement drives the pawl mechanism |
+| I5 | Successful pawl engagement produces incremental wheel rotation |
+| I6 | Spring restoration returns the armature |
+| I7 | Ratchet geometry inhibits reverse wheel rotation during reset |
+| I8 | Contact separation restores the open-circuit configuration |
+
+These are operational relationships described by Tesla and represented in the contemporary model. They do not establish numerical efficiency, operating frequency, or mechanical output.
+
+## FRelational Interpretation
+
+The mechanism contains three coupled functional subsystems.
+
+### Electrical Accumulation
+
+$$
+q_C=CV_C
+$$
+
+### Electromechanical Transformation
+
+$$
+F_m=\frac12I_M^2\frac{dL_M}{dx}
+$$
+
+### Mechanical Persistence
+
+$$
+\theta_{n+1}=\theta_n+\Delta\theta
+$$
+
+The ratchet introduces an important distinction between reversible armature motion and persistent mechanical displacement. The armature returns toward its initial position after each successful cycle, while the wheel retains its incremental advancement.
+
+Thus:
+
+$$
+x_{\mathrm{final}}\approx x_{\mathrm{initial}}
+$$
+
+while:
+
+$$
+\theta_{\mathrm{final}}>\theta_{\mathrm{initial}}
+$$
+
+for at least one successful advancement.
+
+This represents mechanical accumulation across repeated electrical events.
