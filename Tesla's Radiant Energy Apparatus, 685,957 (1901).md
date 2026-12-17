@@ -1105,7 +1105,7 @@ $$
 
 The charging process continues until electrostatic attraction becomes sufficient to close the contacts.
 
-## F.6. Electrostatic Contact Attraction
+## Electrostatic Contact Attraction
 
 Approximate the mobile contacts as parallel conducting plates.
 
@@ -1232,7 +1232,7 @@ where PI denotes electrostatic pull-in.
 
 This result applies only to the specified idealized actuator geometry.
 
-## F.8. Switch-State Model
+## Switch-State Model
 
 Define the switching state:
 
@@ -1263,7 +1263,7 @@ $$
 
 This introduces hysteresis as a contemporary modeling approximation. Tesla describes contact closure and separation, but the patent passage does not establish numerical switching thresholds or a particular hysteresis law.
 
-## F.9. Electromagnet Circuit
+## Electromagnet Circuit
 
 When the contacts close, the condenser supplies current to the electromagnet. Approximate the coil using series resistance $R_M$ and inductance $L_M$. Kirchhoff's voltage law gives:
 
@@ -1331,7 +1331,7 @@ $$
 
 The final term represents electromechanical coupling associated with armature movement.
 
-## F.11. Armature Dynamics
+## Armature Dynamics
 
 Model the armature as a damped spring-mass system. 
 
@@ -1429,7 +1429,7 @@ $$
 
 Actual backlash, slipping, and mechanical losses require additional modeling.
 
-## F.13. Mechanical Reset
+## Mechanical Reset
 
 When the condenser voltage decreases sufficiently, the contacts separate and interrupt the working circuit. The electromagnet current subsequently decays through an available electrical path. The armature returns under spring force. For a simplified unforced return:
 
