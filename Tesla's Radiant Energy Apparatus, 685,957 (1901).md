@@ -800,6 +800,18 @@ The recovered operational structure is a candidate electrostatically triggered e
 
 ## 20. External Links and References
 
+### Reference Classification
+
+| Class | References | Purpose |
+|---|---|---|
+| S1: Artifact Evidence | Original diagrams, apparatus, and patent claims |
+| S2: Historical Context | Historical mathematical and physical formulations |
+| S3: Physical Reconstruction | Contemporary electrodynamics and radiation models |
+| S3: Circuit Reconstruction | Electrical networks and dynamic circuit equations |
+| S3: Structural Reconstruction  | Graph theory, topology, and invariant analysis |
+
+Historical sources establish what was documented or proposed. Contemporary sources provide mathematical tools for reconstruction. 
+
 ### Primary Historical Sources
 
 1. **Tesla, Nikola (1901).** *Apparatus for the Utilization of Radiant Energy.* U.S. Patent No. 685,957. Filed March 21, 1901; patented November 5, 1901.
@@ -861,36 +873,14 @@ The recovered operational structure is a candidate electrostatically triggered e
 
 ### Switching and Electromechanical Ratchet Mechanism
 
-16. Tesla, Nikola (1901). *Apparatus for the Utilization of Radiant Energy.* U.S. Patent 685,957.
-   - [Original Patent](https://patents.google.com/patent/US685957A/en)
+16. Jackson, John David (1999). *Classical Electrodynamics.* 3rd edition. Wiley.
 
-17 Maxwell, James Clerk (1873). *A Treatise on Electricity and Magnetism.*
-   - https://archive.org/search?query=Maxwell+Treatise+Electricity+Magnetism
+17. Griffiths, David J. (2017). *Introduction to Electrodynamics.* 4th edition. Cambridge University Press.
 
-18. Jackson, John David (1999). *Classical Electrodynamics.* 3rd edition. Wiley.
+19. Chua, Leon O.; Desoer, Charles A.; Kuh, Ernest S. (1987). *Linear and Nonlinear Circuits.* McGraw-Hill.
 
-19.. Griffiths, David J. (2017). *Introduction to Electrodynamics.* 4th edition. Cambridge University Press.
-
-20. Chua, Leon O.; Desoer, Charles A.; Kuh, Ernest S. (1987). *Linear and Nonlinear Circuits.* McGraw-Hill.
-
-21. OpenStax. *University Physics, Volume 2.*
+20. OpenStax. *University Physics, Volume 2.*
    - [OpenStax](https://openstax.org/details/books/university-physics-volume-2)
-
-22. NIST. *CODATA Recommended Values of the Fundamental Physical Constants.*
-   - [NIST Physical Constants](https://physics.nist.gov/cuu/Constants/)
-
-### Reference Classification
-
-| Class | References | Purpose |
-|---|---|---|
-| S1: Artifact Evidence | 1–2 | Original diagrams, apparatus, and patent claims |
-| S2: Historical Context | 3–4, 8–10, 13 | Historical mathematical and physical formulations |
-| S3: Physical Reconstruction | 5–9, 16–18 | Contemporary electrodynamics and radiation models |
-| S3: Circuit Reconstruction | 10–12 | Electrical networks and dynamic circuit equations |
-| S3: Structural Reconstruction | 13–15 | Graph theory, topology, and invariant analysis |
-
-Historical sources establish what was documented or proposed. Contemporary sources provide mathematical tools for reconstruction. 
-
 
 ## Appendix: Consolidated Equation Set
 ```text
