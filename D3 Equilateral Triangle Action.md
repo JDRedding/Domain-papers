@@ -44,7 +44,11 @@ $$
 Each vertex has degree 2. The graph adjacency matrix in the basis `(1,2,3)` is
 
 $$
-A=\begin{pmatrix}0&1&1\\1&0&1\\1&1&0\end{pmatrix}=J_3-I_3.
+A=\begin{pmatrix}
+0&1&1\\
+1&0&1\\
+1&1&0
+\end{pmatrix}=J_3-I_3.
 $$
 
 ## 4. Relation: the D3 action
@@ -78,7 +82,7 @@ $$
 The orbits are
 
 $$
-\operatorname{Orb}_G(v)=V,\qquad \operatorname{Orb}_G(e)=E,\qquad \operatorname{Orb}_G(T)=\{T\}.
+{Orb}_G(v)=V,\qquad {Orb}_G(e)=E,\qquad {Orb}_G(T)=\{T\}.
 $$
 
 Thus
@@ -90,19 +94,19 @@ $$
 For every vertex and edge, and for the whole triangle respectively,
 
 $$
-|\operatorname{Stab}_G(v)|=2,\qquad |\operatorname{Stab}_G(e)|=2,\qquad |\operatorname{Stab}_G(T)|=6.
+|{Stab}_G(v)|=2,\qquad |{Stab}_G(e)|=2,\qquad |{Stab}_G(T)|=6.
 $$
 
 Orbit-stabilizer verifies these counts:
 
 $$
-|\operatorname{Orb}_G(x)|=\frac{|G|}{|\operatorname{Stab}_G(x)|}.
+|{Orb}_G(x)|=\frac{|G|}{|{Stab}_G(x)|}.
 $$
 
 The pointwise stabilizer of the full triangle is trivial, whereas its setwise stabilizer is all of `D3`:
 
 $$
-\operatorname{Stab}_{\mathrm{pt},G}(T)=\{1\},\qquad \operatorname{Stab}_G(T)=G.
+{Stab}_{\mathrm{pt},G}(T)=\{1\},\qquad {Stab}_G(T)=G.
 $$
 
 **One orbit does not mean one underlying distinction.** The action is vertex- and edge-transitive but not free; the triangle is setwise fixed.
@@ -137,7 +141,7 @@ $$
 where `1` is the trivial representation and `2` the standard two-dimensional irreducible representation. The adjacency eigenvalues are
 
 $$
-\operatorname{spec}(A)=\{2,-1,-1\}.
+{spec}(A)=\{2,-1,-1\}.
 $$
 
 The all-ones vector spans the trivial sector; the sum-zero subspace is the two-dimensional sector.
@@ -147,8 +151,8 @@ The all-ones vector spans the trivial sector; the sum-zero subspace is the two-d
 Let `R_exec` be the incidence and group-action relations, and let `Cl_Q` be a finite admissible closure operator on a fixed finite relation universe. It must be extensive, monotone and idempotent:
 
 $$
-R\subseteq\operatorname{Cl}_Q(R),\quad R\subseteq R'\Rightarrow\operatorname{Cl}_Q(R)\subseteq\operatorname{Cl}_Q(R'),\quad
-\operatorname{Cl}_Q^2(R)=\operatorname{Cl}_Q(R).
+R\subseteq{Cl}_Q(R),\quad R\subseteq R'\Rightarrow{Cl}_Q(R)\subseteq{Cl}_Q(R'),\quad
+{Cl}_Q^2(R)={Cl}_Q(R).
 $$
 
 Define the exact symmetry residual
@@ -161,7 +165,7 @@ $$
 For this triangle graph, `r_sym=0`. This proves equivariance of adjacency, not the vanishing of every possible geometric or dynamical residual. The closed relational skeleton is the typed object
 
 $$
-\Omega_\triangle=(V,E,\{T\},\iota,\rho,\operatorname{Cl}_Q).
+\Omega_\triangle=(V,E,\{T\},\iota,\rho,{Cl}_Q).
 $$
 
 ## 8. Emergent metric geometry
