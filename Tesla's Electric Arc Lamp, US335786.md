@@ -277,7 +277,10 @@ $$
 Inductance matrix:
 
 $$
-\mathbf L(x)=\begin{bmatrix}L_M&M_c\\M_c&L_N\end{bmatrix}
+\mathbf L(x)=
+\begin{bmatrix}L_M&M_c
+\\M_c&L_N
+\end{bmatrix}
 $$
 
 Flux linkage:
