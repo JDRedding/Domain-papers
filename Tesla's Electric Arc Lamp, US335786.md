@@ -267,8 +267,7 @@ $$
 
 Opposing mechanical forces can arise when the inductance gradients have opposite signs relative to the chosen displacement coordinate.
 
-### 8. 
-Current vector:
+### 8. Current vector:
 
 $$
 \mathbf i=\begin{bmatrix}
