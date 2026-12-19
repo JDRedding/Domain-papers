@@ -1,0 +1,119 @@
+LAMBDA CALCULUS - RELATIONAL COMPUTATION AND RDG-MFE-Q
+
+Research objective:
+Extract lambda-calculus relations into RDGA, preserve
+alpha-equivalence, beta-reduction and typing, then test
+whether SID/PED projections permit exact reconstruction.
+
+Lambda calculus: formal computation by substitution.
+RDG: proposed relational structural interpretation.
+RDGA: algebraic intermediate representation.
+SID/PED: distinct structural and dynamic projections.
+Q: proposed admissibility controller.
+MFE: proposed derived dynamics.
+
+Relational compatibility is a hypothesis.
+Semantic preservation is the required mathematical test.
+
+1. FUNDAMENTALS
+Lambda calculus: computation by abstraction, application and substitution.
+Untyped syntax: M,N ::= x | (lambda x.M) | (M N)
+x: variable; M,N: lambda terms.
+lambda x.M: abstraction binding x in M.
+(M N): application of function M to argument N.
+FV(M): set of free variables in M.
+M[x := N\]: capture-avoiding substitution of N for free x in M.
+
+2. REDUCTION RULES
+Alpha: lambda x.M =alpha lambda y.M[x := y], with fresh y.
+Beta: (lambda x.M) N ->beta M[x := N]
+Eta: lambda x.(M x) ->eta M, provided x not in FV(M).
+Identity: I = lambda x.x
+Example: I y ->beta y
+Arithmetic extension:
+(lambda x.x^2) 5 ->beta 5^2 -> 25
+Arithmetic operators and numerals are supplied primitives or encodings.
+Untyped lambda calculus is Turing complete.
+
+3. TYPES AND TYPING
+Types: A,B ::= a | (A -> B)
+a: atomic type; A -> B: function type.
+Gamma: typing context assigning types to variables.
+Gamma |- M:A: term M has type A under Gamma.
+
+Variable:     x:A in Gamma => Gamma |- x:A
+Abstraction:  Gamma,x:A |- M:B => Gamma |- lambda x.M:A->B
+Application:  Gamma |- M:A->B, Gamma |- N:A
+              => Gamma |- (M N):B
+Identity:     lambda x:A.x : A->A
+Composition:  lambda f:B->C.lambda g:A->B.lambda x:A.f(g x)
+              : (B->C)->(A->B)->A->C
+
+4. COMPUTATIONAL STRUCTURE
+Variable -> reference
+Abstraction -> binding
+Application -> interaction
+Substitution -> structural transformation
+Reduction -> computational transition
+Typing -> admissibility constraint
+Composition -> chained transformation
+
+5. RELATIONAL EXTRACTION
+Let L=(V,T,B,A,R).
+V: variable identifiers.
+T: lambda terms.
+B: binding relations.
+A: application relations.
+R: reduction relation.
+
+Binding: B(x,M) identifies the scope of bound x.
+Application: A(M,N) constructs (M N).
+Reduction: R((lambda x.M) N,M[x := N]).
+
+The calculus is defined syntactically without spatial coordinates.
+Its reduction rules do not themselves imply physical dynamics
+or emergent geometry.
+
+6. PROPOSED RDG-MFE-Q TRANSLATION
+Lambda term -> relational extraction -> RDGA -> SID/PED -> Q
+RDGA: canonical relational intermediate representation.
+SID: structural invariants, interactions and reconstruction.
+PED: influence, evaluation and dynamic representation.
+Q: admissibility and projection control.
+MFE: optional derived dynamic/phase representation.
+
+SID=(S,I,D)
+S: extracted structural invariants and binding constraints.
+I: application, substitution and reduction relations.
+D: executable reconstruction kernel.
+
+PED=(P,E,D)
+P: proposed influence parameters.
+E: evaluated relational invariants.
+D: shared reconstruction kernel.
+SID.D = PED.D is a proposed interface invariant.
+
+Q(T): admissibility of a relational projection of term T.
+Q must preserve binding, substitution and reduction semantics.
+
+7. RECONSTRUCTION CONDITIONS
+Encode: T -> RDGA(T)
+Decode: RDGA(T) -> T', where T' =alpha T.
+Reduction preservation:
+T ->beta U => Encode(T) ->* Encode(U)
+Reflection, if claimed:
+Encode(T) ->* Encode(U) => T ->beta* U
+Typing preservation, if claimed:
+Gamma |- T:A => Encode(Gamma) |- Encode(T):Encode(A)
+
+Exact round-tripping and semantic preservation require proof.
+RDGA encoding is not established merely by assigning labels.
+
+8. CURRY-HOWARD AND AI
+Proposition <-> Type
+Proof       <-> Program
+Proof normalization <-> Program evaluation
+Typed lambda calculi support formal logic and proof systems.
+Function composition supports functional ML architectures.
+Automatic differentiation requires additional differentiation rules.
+
