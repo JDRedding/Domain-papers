@@ -1,0 +1,350 @@
+# RFC-RDGMFEQ-FRC-001: Finite Relational Closure and PRIMEGAME Reconstruction
+Author: JD Redding
+Status: Draft Revision A
+Category: Mathematical / Computational Specification
+Modules: RDGA, SID, PED, Q, Gamma, MFE, RDG-GM, FRACTRAN, Bounded p-adic Depth
+
+## 1. Purpose
+Define finite relational symmetry, exact FRACTRAN computation, bounded valuation projections, quotient congruence, admissible closure, grading, and reconstruction. Distinguish established theorems, verified finite computations, reported graph data, and proposed RDGMFEQ extensions.
+
+## 2. Types and Notation
+N={1,2,...}; N0={0,1,...}; Z=integers; Q=rationals; C=complex numbers.
+F11=field of order 11; Zp=p-adic integers; Qp=p-adic field.
+X=(V,E): finite graph; G: finite group; K<=G: subgroup.
+A: adjacency matrix; B: non-backtracking matrix.
+rho:G->GL(C^V): representation; P_g=rho(g).
+T: triangle set; Orb_G(x): orbit; Stab_G(x): setwise stabilizer.
+H: orbit-incidence matrix; A_Q: quotient adjacency matrix.
+N_k: cyclic non-backtracking walk count; P_k: primitive oriented cycle classes.
+s_t in Z_{>0}: exact FRACTRAN state; F: partial successor.
+i(s): selected fraction index; P: finite register-prime set.
+e_p(s)=v_p(s): prime exponent; e(s): exponent vector.
+Delta_i: instruction exponent update; Emax: valuation ceiling.
+pi_E: bounded projection; Fbar: quotient successor; O: output predicate.
+SID=(S,I,D): Structure, Interaction, Dynamics.
+PED=(P,Eeval,D): Power, Evaluation, Dynamic Slice.
+Qadm: admissibility controller; Gamma: coarse-graining.
+M_t: discrete momentum proxy; Phi_t: flux-change proxy.
+RDG-GM: n=level, z=signed grade, w=unsigned winding.
+c_n(w): coefficient law; q: formal series variable.
+
+## 3. Architecture
+External artifact -> relational extraction -> RDGA -> SID -> PED -> Q -> Gamma -> MFE -> reconstruction.
+RDGA is the canonical relational algebraic IR. SID.D=PED.D is a required shared reconstruction interface, not an automatically proved theorem.
+Exact FRACTRAN -> exponent dynamics -> bounded decoder -> RDGA graph -> RDG-GM grading -> SID/PED/Q/MFE.
+
+## 4. Paley Tournament P11
+V0=F11; quadratic residues R11={1,3,4,5,9}.
+a->b iff (b-a) mod 11 in R11.
+|V0|=11; |E0|=55; indegree=outdegree=5.
+Affine action: x->ax+b, a in R11, b in F11.
+H55=C11 semidirect C5; |H55|=55.
+Translation tau(x)=x+1 mod 11; tau^11=id.
+Reported tour-reversal/nonsquare extension: H110=C11 semidirect C10, |H110|=110.
+
+## 5. Derived Graph G5505
+X=(V,E), undirected, with reported |V|=5505, |E|=68475.
+A_uv=1 iff {u,v} in E; A=A^T; A_uu=0.
+|E|=(1/2)sum_(u,v) A_uv.
+Mean degree=2|E|/|V|=136950/5505 ~24.88.
+Cycle rank beta1=|E|-|V|+c; if connected, beta1=62971.
+Reported H110 orbit structure: 1 orbit of 5, 16 of 55, 42 of 110.
+5+16*55+42*110=5505; total 59 orbits.
+Reported WL classes=59; equality of partitions and full Aut(X)=H110 remain unverified.
+Exact tour decoder and adjacency predicate are required for independent reproduction.
+
+## 6. Triangles and Closed Walks
+T(X)=tr(A^3)/6.
+Reported N3=522720; T(X)=522720/6=87120.
+For oriented edges e=(u,v), f=(v,w):
+B_ef=1 iff w!=u and f follows e; otherwise 0.
+B has dimension 136950 x 136950.
+N_k=tr(B^k).
+P_k=(1/k)sum_(d|k)mu(d)N_(k/d), mu=Mobius function.
+P3=174240 oriented primitive classes; unoriented triangles=P3/2=87120.
+Reported (k,N_k,P_k):
+1,0,0
+2,0,0
+3,522720,174240
+4,5208720,1302180
+5,68492270,13698454
+6,1234990020,205744550
+7,23113468840,3301924120
+8,468587724000,58572814410
+Ihara zeta: zeta_X(u)=product_1-u^length(C)^(-1).
+zeta_X(u)^(-1)=det(I-uB).
+det(I-uB)=(1-u^2)^(|E|-|V|)det(I-uA+u^2(Ddeg-I)).
+Graph-theoretic primitive cycles are not arithmetic primes.
+
+## 7. Group Actions and Stabilizers
+g.t={g(v):v in t}; id.t=t; g.(h.t)=(gh).t.
+Orb_G(t)={g.t:g in G}.
+Stab_G(t)={g:g.t=t}.
+Stab_pt,G(t)={g:g(v)=v for every vertex v of t}.
+|Orb_G(t)|=|G|/|Stab_G(t)|.
+For K=C11, triangle orbit sizes are 1 or 11.
+|T|=Ftri+11*m, Ftri=number of K-fixed triangles.
+V^K={v:g(v)=v for all g in K}.
+T^K=triangles in induced subgraph X[V^K].
+Since 5505=11*500+5, the K-action on vertices has at least five fixed vertices.
+Reported fixed-tour count=5 and fixed-tour induced graph has no edges.
+If verified, Ftri=0, every triangle stabilizer in K is trivial, and:
+|T/K|=87120/11=7920.
+Burnside: |Y/G|=(1/|G|)sum_(g in G)|Fix_Y(g)|.
+For a free action, |Y/G|=|Y|/|G|.
+
+## 8. Mathieu Comparison
+|M11|=7920=2^4*3^2*5*11.
+|T/C11|=|M11| is cardinality equality only.
+A structural connection requires an explicit homomorphism
+phi:M11->Sym(T/C11) preserving specified relations.
+No such Mathieu action or equivariant correspondence is established.
+
+## 9. D3 Reference Geometry
+Vtri={1,2,3}; Etri={{1,2},{2,3},{3,1}}; T={1,2,3}.
+D3 ~= S3; |D3|=6.
+D3=<r,s | r^3=s^2=1, srs=r^(-1)>.
+|Vtri/D3|=|Etri/D3|=|{T}/D3|=1.
+|Stab(v)|=2; |Stab(e)|=2; |Stab(T)|=6.
+Transitivity does not imply freeness.
+Invariant metric d(gx,gy)=d(x,y) yields
+d(1,2)=d(2,3)=d(3,1)=a>0, with scale a undetermined.
+
+## 10. Finite-Group Representations
+V_X=C^X.
+(rho(g)f)(x)=f(g^(-1).x).
+rho(gh)=rho(g)rho(h); rho(id)=I.
+L:V->W is equivariant iff L rho(g)=sigma(g)L.
+Adjacency equivariance: A rho(g)=rho(g) A.
+Equivalently P_g A P_g^(-1)=A.
+For C11 on basis e_0,...,e_10:
+rho(tau)e_j=e_((j+1) mod 11).
+omega=exp(2*pi*i/11).
+u_k=sum_(j=0)^10 omega^(-kj)e_j.
+rho(tau)u_k=omega^k u_k.
+If C11 acts freely on 87120 triangles:
+C^T ~= direct_sum_(j=1)^7920 C[C11]
+    ~= direct_sum_(k=0)^10 chi_k^(7920).
+dim((C^T)^C11)=7920.
+
+## 11. Quotient Adjacency and Spectrum
+Let C_1,...,C_r be vertex orbits.
+H_(x,j)=1 iff x in C_j, else 0.
+Orbit partition is equitable: A H=H A_Q.
+A_Q records neighbor counts, not necessarily simple adjacency.
+For each adjacency eigenvalue lambda:
+V_lambda=ker(A-lambda I).
+If A commutes with rho(G), each V_lambda is G-invariant.
+Over C, V_lambda ~= direct_sum_alpha m_(lambda,alpha) W_alpha.
+A_Q alone need not recover the full spectrum; nontrivial sectors remain necessary.
+
+## 12. FRACTRAN Revision E
+State s in Z_{>0}; program ordered fractions f_i=a_i/b_i.
+Normalize g_i=gcd(a_i,b_i), a_i'=a_i/g_i, b_i'=b_i/g_i.
+Guard g_i(s)=1 iff b_i' divides s.
+i(s)=min{i:g_i(s)=1}.
+F(s)=s*a_(i(s))'/b_(i(s))'.
+Restart scanning from the first fraction after each transition.
+No applicable fraction means HALTED.
+Arithmetic is exact and arbitrary precision; resource limits must not silently truncate.
+Canonical PRIMEGAME Variant A, seed 2:
+[17/91,78/85,19/51,23/38,29/33,77/29,95/23,77/19,1/17,11/13,13/11,15/2,1/7,55/1].
+Alternate Variant B substitutes [15/14,15/2] for [15/2,1/7] and must not be mixed with A.
+
+## 13. Prime-Exponent Dynamics
+P={2,3,5,7,11,13,17,19,23,29}.
+e_p(s)=v_p(s); e(s)=(e_p(s))_(p in P).
+Delta_(i,p)=v_p(a_i')-v_p(b_i').
+g_i(e)=1 iff e_p>=v_p(b_i') for all p in P.
+e_(t+1)=e_t+Delta_(i_t).
+Output O(s)=1 iff s=2^r for integer r>=2.
+Output exponent r=v_2(s).
+Canonical PRIMEGAME produces successive prime exponents.
+
+## 14. Verified Finite Trace
+Step, state, exponent:
+19,4,2
+69,8,3
+281,32,5
+710,128,7
+2375,2048,11
+Transitions=2375; state occurrences=2376.
+Maximum observed exponent=11.
+Exact transition violations=0.
+This is a finite observation, not program termination.
+
+## 15. Bounded p-adic Decoder
+Classical v_p(s)=max{k>=0:p^k divides s}, for s>0.
+v_p^(Emax)(s)=min(v_p(s),Emax).
+pi_E(s)=(v_p^(Emax)(s))_(p in P).
+Q_E={0,...,Emax}^|P|.
+|Q_E|=(Emax+1)^|P|=(Emax+1)^10 for PRIMEGAME.
+sat_p(s)=1 iff v_p(s)>=Emax.
+r_(E,p)(s)=v_p(s)-min(v_p(s),Emax).
+e(s)=pi_E(s)+r_E(s).
+At Emax=12 on the verified trace, r_E(s_t)=0.
+Finite divisibility profile:
+D_(p,E)(s)=(s mod p,...,s mod p^Emax).
+Finite ring: Z/(p^Emax)Z, not a field for Emax>1.
+Finite ultrametric on residue classes:
+d([x],[y])=0 if x=y mod p^Emax;
+otherwise d([x],[y])=p^(-v_p(x-y)).
+Physical ceiling proposal:
+Emax=f(Imax,Opsmax,l_P,t_P), not yet derived or validated.
+Finite precision does not mathematically abolish classical Qp.
+
+## 16. Computational Quotient Congruence
+s~E t iff pi_E(s)=pi_E(t).
+Required on the chosen F-closed domain:
+s~E t => F(s)~E F(t), when successors exist.
+s~E t => [F(s) defined iff F(t) defined].
+Instruction preservation: s~E t => i(s)=i(t).
+Output preservation: s~E t => O(s)=O(t).
+If the exponent is observed, output exponents must also agree.
+Fbar([s])=[F(s)] is then well-defined.
+pi_E o F=Fbar o pi_E.
+A bounded profile alone need not be a global transition congruence.
+A finite prefix is not F-closed unless an explicit horizon-exit state is introduced.
+For a prefix s_0,...,s_H, define F_H(s_H)=bottom_H, distinct from HALTED.
+
+## 17. Finite Relational Closure
+Base relational geometry G_R=(Obj,R), R subset Obj x Obj.
+Qadm:R->{0,1}; R_Q={r in R:Qadm(r)=1}.
+Closure operators C_S,C_I,C_D on a common finite relation universe satisfy:
+Extensive: R subset C(R).
+Monotone: R subset R' => C(R) subset C(R').
+Idempotent: C(C(R))=C(R).
+Nested: R_Q subset C_S(R_Q) subset C_I(R_Q) subset C_D(R_Q).
+Composition: R o R={(a,c):exists b, (a,b) in R and (b,c) in R}.
+R_(k+1)=R_k union (R_k o R_k).
+Finite monotone iteration stabilizes at R_(k*)=R_(k*+1).
+R_exec=legal FRACTRAN transitions.
+R_analysis=Cl_Q(R_exec), with R_exec subset R_analysis.
+Inferred reachability and inverse edges are not executable instructions.
+Triadic witness:
+A->B->C->A with relations R_AB,R_BC,R_CA.
+Omega_triangle={R_AB,R_BC,R_CA}.
+pi_A(Omega_triangle)={R_AB,R_CA} != Omega_triangle.
+Global relational closure requires aggregation of the full triad.
+
+## 18. RDG-GM v.2
+n in N: level/modulus; w in N0: unsigned winding; z in Z: signed grade.
+q: formal series variable; c_n(w) in C: coefficient law.
+Chart z=w-1.
+c_n(z)=0 for z<-1.
+T_n(q)=sum_(w>=0)c_n(w)q^(w-1)
+      =sum_(z>=-1)c_n(z)q^z.
+Twist tau_0=id; n and chart remain unchanged.
+Twist A: c_n^(k)(w)=c_n(w+k).
+Twist B: c_n^(k)(w)=chi_k(w)c_n(w).
+For finite PRIMEGAME horizon H:
+c_(n,H)(w)=sum_(t=0)^H 1{s_t=2^w and w>=2}.
+Observed w={2,3,5,7,11}, z={1,2,4,6,10}.
+T_(n,H)(q)=q+q^2+q^4+q^6+q^10.
+This is the observed-output series, not the complete infinite series.
+
+## 19. RDGA Finite Trace Artifact
+V_H={(t,pi_E(s_t)):0<=t<=H}.
+E_H={(v_t,v_(t+1)):0<=t<H}.
+L_t=(i_t,Delta_(i_t),saturation status).
+Time-indexed vertices preserve distinct occurrences of identical profiles.
+A time-indexed execution trace is a directed path, not automatically a cyclic state-space graph.
+
+## 20. SID / PED / Q / MFE
+SID:
+S=(carrier, relations, orbits, stabilizers, invariants).
+I=(guards, couplings, group actions, incidence).
+D=(composition, reconstruction kernel).
+PED:
+P=(instruction update vectors, group influence operators).
+Eeval=(selected instruction, outputs, symmetry and saturation tests).
+D_PED=D_SID.
+Symmetry defect E_g=A P_g-P_g A.
+r_sym=sum_(g in G)||E_g||_F^2.
+Q_sym=1 iff r_sym=0.
+Zero symmetry defect proves equivariance, not freeness.
+Transition residual:
+r_trans(t)=e_(t+1)-e_t-Delta_(i_t).
+Quotient violation:
+r_cong(s,t)=1 if pi_E(s)=pi_E(t) but projected successors differ; otherwise 0.
+Q computation also checks instruction, output, halting and saturation consistency.
+Discrete MFE proxy:
+M_t=e_(t+1)-e_t=Delta_(i_t).
+Phi_t=M_(t+1)-M_t=Delta_(i_(t+1))-Delta_(i_t).
+For a group-action vector model:
+x_(t+1)=P_(g_t)x_t.
+M_t=x_(t+1)-x_t; Phi_t=M_(t+1)-M_t.
+Differences belong to the ambient vector space, not necessarily to the group orbit.
+A physical MFE force/flux law remains to be independently derived.
+
+## 21. Reconstruction and Quotient Compatibility
+Group representation: rho(gh)=rho(g)rho(h).
+Graph symmetry: A rho(g)=rho(g)A.
+Graph quotient: A H=H A_Q.
+Computational quotient: pi_E F=Fbar pi_E.
+Exact exponent reconstruction: e=pi_E(e)+r_E.
+SID/PED kernel interface: D_SID=D_PED.
+These identities are distinct typed requirements; one does not imply the others.
+A symmetry quotient need not preserve FRACTRAN transitions unless F respects its equivalence classes.
+
+## 22. FRACTRAN Interchange and Runtime Conformance
+Text grammar: ASCII; state positive decimal integer; ordered [numerator/denominator,...].
+Zero state, numerator, or denominator is invalid.
+Canonical binary BigInt: UINT64 little-endian byte length followed by positive little-endian magnitude, no redundant most-significant zero byte.
+Fraction binary: BigInt numerator, BigInt denominator.
+Program binary: UINT64 count followed by count fractions.
+Full object: State BigInt followed by Program binary.
+Decoder rejects truncation, noncanonical magnitudes, invalid counts, and trailing bytes.
+Decoder normalizes fractions before execution.
+ExecutionPolicy limits: transitions, scans, memory, trace entries; optional state/search traces.
+Limit exhaustion is not HALTED.
+Errors: InvalidInput, DecoderError, ExecutionLimitReached, ResourceLimitReached, InternalArithmeticError.
+Trace fields: step, state_before, selected_fraction_index, normalized fraction, state_after.
+Exact transition counters and individual fraction-scan counters remain distinct.
+
+## 23. Conformance Tests
+Simple program: state 2, [3/2,1/3] -> 3 -> 1, HALTED after 2 transitions.
+Identity program: state 1, [1/1] -> nontermination, not HALTED at finite limit.
+Empty program: state 42, [] -> HALTED at 42, zero transitions.
+PRIMEGAME Variant A: first five outputs at steps 19,69,281,710,2375.
+D3: orbit counts 1,1,1; stabilizer orders 2,2,6.
+G5505: reported 5505 vertices, 68475 edges, N3=522720, triangles=87120.
+Free C11 triangle action, if verified, gives 7920 orbits.
+All test artifacts should record provenance, exact inputs, outputs, and residuals.
+
+## 24. Outstanding Proof Obligations
+PO01: Reconstruct G5505 tour decoder and adjacency.
+PO02: Verify order-11 translation automorphism.
+PO03: Verify five fixed tours and triangle-free fixed subgraph.
+PO04: Reproduce 7920 triangle orbits.
+PO05: Determine full automorphism group.
+PO06: Compare 59 WL classes with actual orbits.
+PO07: Decompose spectral eigenspaces into irreducibles.
+PO08: Test a genuine M11 action or structural correspondence.
+PO09: Prove bounded quotient congruence on specified domain.
+PO10: Establish finite-depth sufficiency and saturation policy.
+PO11: Implement SID/PED/Q finite closure operators.
+PO12: Extend RDG-GM coefficients to internal transitions.
+PO13: Verify exact SID/PED round-trip reconstruction.
+PO14: Derive substantive MFE dynamics.
+PO15: Compare PRIMEGAME graph spectra/cycles with controls.
+PO16: Derive justified physical Emax.
+PO17: Define nontrivial finite state-space graph beyond the trace path.
+PO18: Preserve distinction between executable and analytical closure.
+
+## 25. Final Reconstruction Principle
+Distinction -> Relation -> Dynamics -> Structure -> Geometry -> Frames -> Projections -> Triangulation -> Territory -> New Distinctions.
+Symmetry reduction: T -> T/C11, with freeness and stabilizers verified separately.
+Computational reduction: S -> Q_E, with successor, label, output, and halting congruence verified separately.
+Finite relational closure is conditional on a fixed finite admissible relation universe.
+The finite artifact closes locally; the larger relational and computational horizon remains open.
+
+## References
+- J. H. Conway, FRACTRAN: A Simple Universal Programming Language for Arithmetic (1987).
+- ATLAS of Finite Group Representations, Mathieu group M11.
+- Mike Dupont, Paley-tour graph symmetry and triangle-count https://x.com/introsp3ctor/status/2134322244062986643
+- JD Redding, RFC-FRACTRAN-Revision-E.
+- JD Redding, RDG-GM v.2.
+- JD Redding, Bounded p-adic Depth.
+- JD Redding, Finite Relational Closure.
+- JD Redding, D3 Equilateral Triangle Action.
