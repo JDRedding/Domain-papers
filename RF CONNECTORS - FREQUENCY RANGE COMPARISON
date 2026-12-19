@@ -1,0 +1,66 @@
+RF CONNECTORS - FREQUENCY RANGE COMPARISON
+
+Frequency values are not universal manufacturer 
+specifications. Actual ratings depend on connector 
+design, impedance, construction, manufacturer, and 
+operating conditions.
+
+PRINCIPLES
+1. Connector frequency limits depend on design and grade.
+2. Impedance matching reduces signal reflections.
+3. Common RF impedances are 50 and 75 ohms.
+4. Higher frequencies demand tighter dimensional control.
+5. Insertion loss generally increases with frequency.
+6. Connector transitions can introduce impedance discontinuities.
+7. Cable, connector, and termination determine system performance.
+8. Connector size alone does not determine frequency capability.
+
+Type       Maximum Frequency (Image)
+FME        200 MHz
+UHF        300 MHz
+F-Type     1 GHz
+Mini-SMB   2 GHz
+SMB        4 GHz
+SMC        10 GHz
+TNC        15 GHz
+SMA        25 GHz
+SMP        40 GHz
+
+FUNDAMENTALS
+RF  = Radio Frequency
+Hz  = Hertz, cycles per second
+MHz = Megahertz = 10^6 Hz
+GHz = Gigahertz = 10^9 Hz
+f   = Frequency (Hz)
+c   = Speed of light in vacuum (~3 x 10^8 m/s)
+v   = Wave propagation velocity (m/s)
+lambda = Wavelength (m)
+Z0  = Characteristic impedance (ohms)
+Gamma = Voltage reflection coefficient
+VSWR = Voltage standing wave ratio
+
+EQUATIONS
+lambda = v/f
+lambda_0 = c/f
+Gamma = (ZL - Z0)/(ZL + Z0)
+VSWR = (1 + |Gamma|)/(1 - |Gamma|)
+RL = -20 log10(|Gamma|) dB
+
+VARIABLES
+ZL = Load impedance (ohms)
+Z0 = Transmission-line impedance (ohms)
+Gamma = Complex voltage reflection coefficient
+RL = Return loss (dB)
+
+CONNECTOR CHARACTERISTICS
+FME      = Compact mobile RF connector
+UHF      = Traditional RF connector (PL-259/SO-239)
+F-Type   = Coaxial TV and cable connector
+Mini-SMB = Miniature snap-on RF connector
+SMB      = Subminiature snap-on RF connector
+SMC      = Subminiature threaded RF connector
+TNC      = Threaded Neill-Concelman connector
+SMA      = SubMiniature version A connector
+SMP      = Subminiature push-on RF connector
+
+
