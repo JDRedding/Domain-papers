@@ -267,19 +267,23 @@ $$
 
 Opposing mechanical forces can arise when the inductance gradients have opposite signs relative to the chosen displacement coordinate.
 
-### 8. Matrix Representation
+### 8. 
 Current vector:
 
 $$
-\mathbf i=\begin{bmatrix}I_M\\I_N\end{bmatrix}
+\mathbf i=\begin{bmatrix}
+I_M\\
+I_N
+\end{bmatrix}
 $$
 
 Inductance matrix:
 
 $$
 \mathbf L(x)=
-\begin{bmatrix}L_M&M_c
-\\M_c&L_N
+\begin{bmatrix}
+L_M&M_c\\
+M_c&L_N
 \end{bmatrix}
 $$
 
