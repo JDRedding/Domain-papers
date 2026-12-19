@@ -329,7 +329,7 @@ $$
 ### Admissible Selection
 
 $$
-u^*=\underset{u\in\mathcal A_Q}{\operatorname{argmax}}\ q(u)
+u^*=\underset{u\in\mathcal A_Q}{{argmax}}\ q(u)
 $$
 
 Q selects, filters, holds, or rejects candidate operating projections according to admissibility and quality.
