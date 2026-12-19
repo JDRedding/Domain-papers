@@ -1,4 +1,6 @@
 # Shield of the Trinity 
+Signed K4 graph with automorphism group S3
+
 ## Scutum Fidei
 
 The diagram distinguishes affirmative predication, personal distinction, and common essence. Its graph structure survives changes in geometric embedding. The mathematical reconstruction establishes signed relations, invariants, symmetry, and logical consistency under explicit typing, without claiming to establish theological truth.
