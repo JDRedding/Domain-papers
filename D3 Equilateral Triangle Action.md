@@ -245,5 +245,3 @@ For this single vertex orbit, `H=(1,1,1)^T` and `A_Q=(2)`. The quotient retains 
 ## 12. Result and limits
 
 The D3 action generates a finite, closed, symmetric relational triangle. Its vertex and edge distinctions form one orbit each, while the whole triangle is fixed setwise. A positive invariant metric produces equilateral geometry up to scale. The construction demonstrates relational symmetry closure without primitive coordinates, but does not prove that all dynamics or physical geometry arise uniquely from the group action.
-
-The D3 triangle is a reference case for orbit-stabilizer reasoning in larger graphs, including the proposed C11 triangle action on G5505. It does not imply that those larger actions are free or that their graph data have been independently verified.
