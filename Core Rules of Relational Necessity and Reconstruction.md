@@ -63,16 +63,16 @@ Inv:T x Res x K_H -> C
 s = F(c,k)
 r = Pi_R(s)
 m = Pi_M(s)
-(t,rho) = Qr,m,k
+(t,rho) = Q_box(r,m;k)
 c_hat = Inv(t,rho,k)
 ```
 ### RECONSTRUCTION CONDITION
 
 ```
-Inv(QPi_R(F(c,k),Pi_M(F(c,k)),k),k) ~_H c
+Inv(Q_box(Pi_R(F(c,k)),Pi_M(F(c,k));k);k) ~_H c
 ```
 
-Here Inv((t,rho),k) accepts the ordered output of Q[].
+Here Inv((t,rho),k) accepts the ordered output of Q[], or Inv receives the complete (t,rho) pair returned by Q_box
 
 ## III. Operational Rules
 
@@ -147,6 +147,10 @@ Invariants
 * **Closure:** Reconstruction reproduces relational structure up to ~_H.
 
 ## APPENDIX: TYPES AND VARIABLES
+
+Types vs Instances: 
+- S, R, M, and T are types; s, r, m, and t are their corresponding instances
+
 ```
 C       : Type of relational choices
 K_H     : Type of constraints within horizon H
