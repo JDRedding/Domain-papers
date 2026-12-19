@@ -101,8 +101,9 @@ R7. MFE: Extract momentum-flux coupling and four-field phase dynamics.
 R8. Q[]: Choose, filter, hold, or seal admissible translations.
 R9. RESIDUAL: Retain information needed for inverse reconstruction.
 R10. INVERSE: Reconstruct the originating choice from translation and residual.
-R11. CLOSURE: Verify reconstructed relational equivalence.
-R12. HORIZON: Reevaluate admissibility when relational constraints change.
+
+CLOSURE: Verify reconstructed relational equivalence.
+HORIZON: Reevaluate admissibility when relational constraints change.
 ```
 
 ## VARIABLES AND FORMALISM
