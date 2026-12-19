@@ -5,6 +5,18 @@
 - **Proposed:** Tensor-sharing correspondence, electromagnetic embedding, cross-domain reconstruction.
 - **Unresolved:** Explicit structure-preserving maps, physical interpretation, independent validation.
 
+## Fundamentals
+1. Quaternion multiplication is associative but noncommutative.
+2. $SU(2)$ is isomorphic to the group of unit quaternions.
+3. Tensor products encode multilinear structure.
+4. Restrictions select substructures or representations.
+5. Prime valuations encode arithmetic multiplicities.
+6. Euler products connect prime structure to analytic functions.
+7. Hamiltonians represent operator-defined dynamics.
+8. Entropy and probability bounds require specified measures.
+9. Algebraic correspondence does not establish physical equivalence.
+10. Coordinate frames need not imply fundamental physical locations.
+
 ## Types & Variables
 - **Types:** $\mathbb H\cong\mathbb R^4$, $SU(2)\cong S^3$, $\mathbb C^2$, $u_i\in\mathbb R^2$; tensor spaces $W,D,T$; number field $K$; primes $p$; places $v$.
 - **Variables:** $q\in\mathbb H$; $e_a\in\{i,j,k\}$; $R_a:\mathbb H\to\mathbb H$; $X_a$ Lie generators; $T_e$ tensor; $L_A,L_B,L_C$ restriction operators; $D_{AB},D_{BC},D_{CA}$ pairwise factors.
@@ -191,14 +203,3 @@ $$
 RH\implies\psi(x)=x+O(x^{1/2}\log^2x)
 $$
 
-## Relevant Fundamentals
-1. Quaternion multiplication is associative but noncommutative.
-2. $SU(2)$ is isomorphic to the group of unit quaternions.
-3. Tensor products encode multilinear structure.
-4. Restrictions select substructures or representations.
-5. Prime valuations encode arithmetic multiplicities.
-6. Euler products connect prime structure to analytic functions.
-7. Hamiltonians represent operator-defined dynamics.
-8. Entropy and probability bounds require specified measures.
-9. Algebraic correspondence does not establish physical equivalence.
-10. Coordinate frames need not imply fundamental physical locations.
