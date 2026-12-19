@@ -116,8 +116,16 @@ $$
 On `C^V`, let `rho(g)e_v=e_(gv)`. With the chosen generators,
 
 $$
-P_r=\begin{pmatrix}0&0&1\\1&0&0\\0&1&0\end{pmatrix},\qquad
-P_s=\begin{pmatrix}1&0&0\\0&0&1\\0&1&0\end{pmatrix}.
+P_r=\begin{pmatrix}
+0&0&1\\
+1&0&0\\
+0&1&0
+\end{pmatrix},\qquad
+P_s=\begin{pmatrix}
+1&0&0\\
+0&0&1\\
+0&1&0
+\end{pmatrix}.
 $$
 
 They obey
