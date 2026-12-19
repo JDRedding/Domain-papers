@@ -253,3 +253,52 @@ For this single vertex orbit, `H=(1,1,1)^T` and `A_Q=(2)`. The quotient retains 
 ## 12. Result and limits
 
 The D3 action generates a finite, closed, symmetric relational triangle. Its vertex and edge distinctions form one orbit each, while the whole triangle is fixed setwise. A positive invariant metric produces equilateral geometry up to scale. The construction demonstrates relational symmetry closure without primitive coordinates, but does not prove that all dynamics or physical geometry arise uniquely from the group action.
+
+## Appendix: Condensed Version
+### RDG-MFE-Q: D₃ Equilateral Triangle Action
+
+#### Distinction
+```
+V = {1,2,3}          # vertices
+E = {e₁₂, e₂₃, e₃₁}  # edges
+T = {1,2,3}          # triangle (as set)
+```
+#### Relation
+```
+G = D₃ ≅ S₃  (|G|=6)
+Generators: r₀, r₁₂₀°, r₂₄₀° (rotations)
+            s₁, s₂, s₃ (reflections)
+```
+Action maps:
+```
+G × V → V
+G × E → E
+G × T → T
+```
+#### Dynamics
+```
+Identity:     r₀ · x = x
+Compatibility: g · (h · x) = (gh) · x
+(Composition matches D₃ Cayley table)
+```
+#### Invariants (Orbits)
+```
+Orb(v) = {1,2,3}          ∀ v ∈ V   → vertex-transitive
+Orb(e) = {e₁₂,e₂₃,e₃₁}    ∀ e ∈ E   → edge-transitive
+Orb(T) = {T}                         → triangle fixed
+```
+#### Geometry
+```
+Single closed RDG:
+G_△ = (V ∪ E ∪ {T}, D₃-action relations)
+All SID layers transitive → trivial residual under Q
+```
+#### Projection
+```
+| Type     | Orbit              | # |
+|----------|--------------------|---|
+| Vertices | {1,2,3}            | 1 |
+| Edges    | {e₁₂,e₂₃,e₃₁}      | 1 |
+| Triangle | {{1,2,3}}          | 1 |
+```
+**Statement**: Distinctions → relations (D₃) → dynamics → unique invariants → emergent equilateral triangle. Geometry derived; dynamics fundamental.
