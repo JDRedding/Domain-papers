@@ -1,0 +1,253 @@
+YGGDRASIL - Norse Cosmology 
+Artifact: Oluf Bagge, Yggdrasil (1847)
+Sources: Voluspa, Grimnismal, Gylfaginning
+
+Yggdrasil can be modeled as a connected,
+bounded, communicating, dynamically
+maintained relational system.
+
+Connectivity != enclosure
+Enclosure != communication
+Communication != physical damage
+Hierarchy != physical distance
+Static structure != absence of dynamics
+Mathematical reconstruction != historical proof
+
+G = (V,E,tau)
+E = E_T union E_B union E_C union E_D
+
+gamma:S^1 -> R^2
+m_N(t+d) = T_RN(T_AR(m_A(t)))
+dH/dt = U(t)-D(t)
+
+A_RDGA = (V,R,C)
+SID = (S,I,D_K)
+PED = (P,E,D_K)
+SID.D_K = PED.D_K
+
+Q(Candidate) -> {admit,hold,reject}
+
+Its mathematical significance lies in
+the coexistence of:
+- Branching connectivity
+- Cyclic enclosure
+- Directed mediation
+- Competing dynamic influences
+- Persistence through change
+
+These are modern mathematical extractions
+from mythological artifacts, not evidence
+of historical Norse mathematical formalism.
+
+The next test is typed incidence-matrix
+construction, source-by-source comparison,
+and verification of reconstruction residuals.
+
+METHOD
+Observe -> Catalog -> Compare -> Cross-reference
+-> Extract -> Formalize -> Interpret -> Test
+
+Separate:
+T = medieval textual tradition
+B = Bagge's visual reconstruction
+M = modern mathematical interpretation
+T != B != M
+
+ARTIFACT STRUCTURE
+Yggdrasil   = central connective structure
+Asgard      = divine domain
+Midgard     = human domain
+Jotunheim   = giant domain
+Niflheim    = lower ice/mist domain
+Hvergelmir  = root-associated spring
+Bifrost     = interdomain bridge
+Jormungandr = enclosing world serpent
+Nidhoggr    = root-gnawing dragon
+Ratatoskr   = message intermediary
+Eagle       = upper communication endpoint
+Norns       = restorative agents
+
+Types:
+Domain      = distinguished world region
+Node        = entity or relational endpoint
+Edge        = typed relation between nodes
+Boundary    = enclosure constraint
+Channel     = directed information relation
+State       = time-dependent system condition
+Operator    = mapping or transformation
+Invariant   = property preserved under a mapping
+
+RELATIONAL GRAPH
+G = (V,E,tau)
+
+V = set of nodes/domains
+E = set of directed or undirected edges
+tau:E -> Types = edge-type assignment
+
+E = E_T union E_B union E_C union E_D
+
+E_T = structural connectivity
+E_B = boundary/enclosure
+E_C = communication
+E_D = damage/maintenance
+
+Connected(G_T) = true, for the modeled
+Yggdrasil support structure.
+
+A tree subgraph is acyclic.
+The serpent introduces a distinct cycle.
+The complete relational system need not
+be a tree.
+
+VERTICAL ORDER
+L = {L_lower,L_middle,L_upper}
+
+L_lower < L_middle < L_upper
+
+This is an ordering in the representation,
+not a measured physical coordinate system.
+
+CYCLIC ENCLOSURE
+gamma:S^1 -> R^2
+
+S^1   = unit circle
+gamma = simple closed boundary mapping
+R^2   = modeled plane
+
+R^2 \ gamma(S^1) = U_in union U_out
+
+U_in intersect U_out = empty
+
+U_in  = enclosed region
+U_out = exterior region
+
+Fundamental: Jordan curve theorem.
+Assumption: simple planar closed boundary.
+Interpretation: Jormungandr encloses Midgard.
+
+6. COMMUNICATION TOPOLOGY
+A = Eagle
+R = Ratatoskr
+N = Nidhoggr
+
+A -> R -> N
+A <- R <- N
+
+G_C = ({A,R,N},
+       {A->R,R->N,N->R,R->A})
+
+m_N(t+d) = T_RN(T_AR(m_A(t)))
+
+m_A = message originating at A
+m_N = message received at N
+T_AR = A-to-R transmission operator
+T_RN = R-to-N transmission operator
+d = total transmission delay
+t = time
+
+T = identity: faithful transmission
+T != identity: possible transformation
+
+Whether Ratatoskr changes the messages
+remains an open textual question.
+
+DYNAMIC PERSISTENCE
+H(t) = structural health
+U(t) = restorative rate
+D(t) = degradation rate
+t    = time
+
+dH/dt = U(t) - D(t)
+
+H(t) = H(0) + integral_0^t [U(s)-D(s)] ds
+
+For constant U,D:
+H(t) = H(0) + (U-D)t
+
+U > D: net restoration
+U = D: dynamic balance
+U < D: net degradation
+
+Persistence can coexist with ongoing
+destructive and restorative processes.
+
+REPRESENTATION
+A_RDGA = (V,R,C)
+
+V = distinguished entities
+R = typed relational operators
+C = incidence, boundary, and closure constraints
+
+R = {connect,enclose,bridge,transmit,
+     damage,restore}
+
+Incidence:
+B_ve = -1 if v is the source of edge e
+B_ve = +1 if v is the target of edge e
+B_ve =  0 otherwise
+
+B = oriented incidence matrix
+v = node index
+e = edge index
+
+For undirected edges, orientation is an
+arbitrary computational convention.
+
+SID STRUCTURAL SLICE
+SID = (S,I,D_K)
+
+S = {connectivity,incidence,enclosure}
+I = {typed relational couplings}
+D_K = shared composition/closure kernel
+
+SID describes the relational structure
+without requiring fixed coordinates.
+
+10. PED DYNAMIC SLICE
+PED = (P,E,D_K)
+
+P = {restoration,degradation,transmission}
+E = evaluated dynamic state
+D_K = same reconstruction kernel as SID
+
+SID.D_K = PED.D_K
+
+A lossless translation requires preserving
+all relevant relations and constraints.
+
+MFE CANDIDATE
+x(t) = system state vector
+u(t) = restorative input
+d(t) = degrading input
+
+dx/dt = F(x,u,d)
+
+For scalar health:
+x = H
+F = U-D
+
+This is a candidate dynamic projection,
+not a complete native MFE derivation.
+
+ADMISSIBILITY
+Q: Candidate -> {admit,hold,reject}
+
+Admit only when:
+- Source distinctions are preserved.
+- Node and edge types remain consistent.
+- Boundary and connectivity are not conflated.
+- Mathematical assumptions are explicit.
+- Reconstruction residuals are tracked.
+- Historical claims are separated from models.
+
+FUTURE WORK
+R1: Why three distinct roots?
+R2: Is enclosure also a dynamic constraint?
+R3: Does mediation transform information?
+R4: Can local degradation propagate globally?
+R5: What regulates restoration/degradation?
+R6: What conditions govern bridge traversal?
+R7: Can the nine worlds be reconstructed
+    without imposing a later diagram?
+R8: Which relations are textual, visual,
+    or introduced by mathematical modeling?
