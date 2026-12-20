@@ -141,7 +141,7 @@ I6. Reconstruction: c_hat ~_H c.
 I7. Closure: Reconstruction preserves the originating relational structure.
 ```
 
-Invariants
+*Notes:*
 * **Consistency:** No derived relation contradicts K_H.
 * **Shared origin:** R and M trace back to the same S.
 * **Admissibility:** Q_box rejects or holds unresolved maps rather than silently passing them.
