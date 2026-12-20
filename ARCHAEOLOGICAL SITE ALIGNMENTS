@@ -1,0 +1,132 @@
+ARCHAEOLOGICAL SITE ALIGNMENTS
+Mathematical Archaeology: Measurement, Classification, and Hypothesis Testing
+
+An unexplained alignment is an unresolved classification, not evidence of a particular alternative explanation. The central research problem is determining which hypotheses predict archaeological orientations most accurately, independently, and consistently across regions and construction periods. Ancient structures exhibit astronomical, geographic, cultural, and environmental orientations. 
+
+FUNDAMENTAL ALIGNMENT TYPES
+C = Cardinal: north, south, east, west
+S = Solar: solstices, equinoxes, zenith passages
+L = Lunar: major and minor lunar standstills
+T = Stellar: stars, constellations, planets
+M = Magnetic: historical magnetic directions
+R = Ritual: sacred directions, religious landmarks
+G = Geographic: terrain, rivers, landscape
+U = Unclassified: no satisfactory tested explanation
+
+VARIABLES AND TYPES
+i       : Integer, site index
+X_i     : Site observation record
+phi_i   : Real, geographic latitude
+lambda_i: Real, geographic longitude
+theta_i : Angle, measured structural azimuth
+t_i     : Time interval, estimated construction date
+H_k     : Hypothesis, candidate alignment explanation
+a_ik    : Angle, predicted azimuth under H_k
+r_ik    : Angle, circular alignment residual
+sigma_i : Nonnegative real, measurement uncertainty
+tau_k   : Nonnegative angle, matching tolerance
+N       : Integer, total surveyed sites
+n_k     : Integer, sites matching hypothesis H_k
+p_k     : Real [0,1], observed matching proportion
+
+All angular calculations use radians unless specified.
+Azimuth is measured clockwise from true north.
+
+OBSERVATION MODEL
+X_i = (phi_i, lambda_i, theta_i, t_i)
+a_ik = f(H_k, phi_i, lambda_i, t_i)
+r_ik = atan2(sin(theta_i-a_ik),cos(theta_i-a_ik))
+d_ik = |r_ik|
+Match(i,k) = 1 if d_ik <= tau_k, otherwise 0
+p_k = (1/N) * sum_i Match(i,k)
+
+ASTRONOMICAL FUNDAMENTALS
+phi   = Observer latitude
+delta = Celestial declination
+h     = Celestial altitude
+A     = Celestial azimuth
+epsilon = Earth's axial obliquity
+i_m   = Lunar orbital inclination (~5.1 degrees)
+
+cos(A) = [sin(delta)-sin(phi)sin(h)]/[cos(phi)cos(h)]
+
+For an ideal flat horizon, h = 0:
+cos(A) = sin(delta)/cos(phi)
+
+Solar solstices:
+delta = +/-epsilon
+
+Lunar standstill declination limits:
+Major: delta = +/-(epsilon+i_m)
+Minor: delta = +/-(epsilon-i_m)
+
+Historical calculations require epoch-specific parameters, horizon elevation, and observational corrections.
+
+GEOGRAPHIC TARGET ALIGNMENT
+Site: (phi_i,lambda_i)
+Target: (phi_p,lambda_p)
+Delta_lambda = lambda_p-lambda_i
+
+y = sin(Delta_lambda)cos(phi_p)
+x = cos(phi_i)sin(phi_p)
+    -sin(phi_i)cos(phi_p)cos(Delta_lambda)
+
+A_target = atan2(y,x) mod 2*pi
+
+This gives the initial great-circle bearing from the site to a proposed geographic target.
+
+HYPOTHESIS TESTING
+H0 = Observed orientations follow a specified null model
+H1 = Orientations preferentially match a candidate target
+
+Compare:
+- Angular residual distributions
+- Measurement and dating uncertainty
+- Regional and chronological clustering
+- Alternative astronomical and cultural models
+- Site-selection bias
+- Multiple-comparison effects
+- Out-of-sample predictive performance
+
+A small residual establishes geometric correspondence, not historical intention or causation.
+
+ANCIENT POLES
+Carlotto's second 2020 paper proposed four former pole locations based on a model related to Charles Hapgood's crust-displacement hypothesis.
+
+Reported result:
+Over 80% of previously unexplained sites matched at least one proposed former-pole alignment under the model.
+
+Status:
+Proposed interpretation, not independent confirmation of ancient geographic pole displacement.
+
+Critical tests:
+- Independent geological evidence
+- Archaeological construction chronology
+- Independent pole-location estimates
+- Comparison against alternative orientation models
+- Reproduction without fitting and testing on the same sites
+
+RELATIONAL INTERPRETATION
+Artifact     = Measured archaeological structure
+Relation     = Orientation relative to a reference
+Projection   = Calculated astronomical/geographic bearing
+Residual     = Difference between observation and prediction
+Hypothesis   = Proposed explanation of the relationship
+Evaluation   = Statistical and historical comparison
+Interpretation = Inference about construction or intention
+
+Workflow:
+Observe -> Catalog -> Classify -> Compare
+-> Cross-reference -> Calculate -> Test
+-> Interpret -> Preserve unresolved residuals
+
+EXTERNAL ARTICLES AND REFERENCES
+Mark J. Carlotto (2020)
+An Analysis of the Alignment of Archaeological Sites
+Journal of Scientific Exploration 34(1), 13-35
+DOI: 10.31275/20201617
+
+Mark J. Carlotto (2020)
+A New Model to Explain the Alignment of Certain Ancient Sites
+Journal of Scientific Exploration 34(2), 209-232
+DOI: 10.31275/2020/1619
