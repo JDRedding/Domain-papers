@@ -27,6 +27,8 @@ Choice -> Distinction -> Relation -> Constraint -> Structure
 - **Emergent structure:** Geometry comes from invariants and dynamics rather than priors.
 - **Reconstruction:** Representations must recover the source or log residual loss.
 
+Note: A relational square is not necessarily a geometric square.
+
 ### Core Construction
 
 ```
