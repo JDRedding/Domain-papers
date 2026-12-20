@@ -1,6 +1,5 @@
 # RELATIONAL NECESSITY AND RECONSTRUCTION
-- Core Rules of Relational Necessity and Reconstruction
-- RDG-MFE-Q  specification | One-page summary 
+*Core Rules of Relational Necessity and Reconstruction* | RDG-MFE-Q  specification | One-page summary 
 
 ## FOUNDATIONS
 - F1. Relations precede objects, locations, coordinates, and geometry.
