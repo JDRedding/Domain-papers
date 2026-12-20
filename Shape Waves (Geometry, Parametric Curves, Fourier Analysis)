@@ -1,0 +1,244 @@
+Shape Waves (Geometry, Parametric Curves, Fourier Analysis)
+Mathematical reconstruction; original projection rule unspecified.
+
+Geometry and dynamics may admit related projections.
+The shared relational structure, admissibility conditions,
+and reconstruction residuals must be established rather
+than assumed.
+
+Central relational distinction:
+Shape != Wave
+Shape -> Projection -> Wave
+Shape <-> Wave requires sufficient reconstruction data.
+
+A closed parameterized curve admits periodic coordinate
+representations. These may be projected into scalar
+signals and decomposed into Fourier harmonics.
+
+Geometry and waveform can therefore be different
+representations of the same parameterized structure.
+
+However, projection is generally information-reducing.
+The resulting waveform depends on the parameterization,
+reference frame, measurement, and projection operator.
+
+The artifact demonstrates a plausible correspondence,
+not a unique or universally invertible transformation.
+
+EQUATIONS
+
+gamma(t) = (x(t),y(t))
+gamma(t+T) = gamma(t)
+f_u(t) = u . gamma(t)
+f_u(t+T) = f_u(t)
+
+f_u(t) ~ a_0/2
+       + SUMa_n*cos(n*omega*t+b_n*sin(n*omega*t))
+
+gamma(t) -> P_u -> f_u(t) -> Fourier(f_u)
+
+(x(t),y(t)) -> gamma(t) -> C
+
+Single projection:
+f_u(t) -/-> unique gamma(t)
+
+Two independent synchronized projections:
+f_u(t),f_v(t) -> gamma(t), if u and v are linearly independent.
+
+FUNDAMENTAL TYPES AND VARIABLES
+
+R       : Real numbers
+R^2     : Euclidean plane
+S^1     : Periodic parameter domain
+T       : Period, T > 0
+t       : Curve parameter, t in R
+theta   : Angular parameter, theta in R
+gamma   : S^1 -> R^2, closed parameterized curve
+C       : image(gamma), geometric trace
+x,y     : R -> R, coordinate functions
+r       : R -> R_>=0, radial function
+u       : R^2, unit projection vector, ||u|| = 1
+P_u     : R^2 -> R, scalar projection operator
+f_u     : R -> R, projected periodic signal
+a_n,b_n : Real Fourier coefficients
+n       : Harmonic index, n in N
+R,a,b   : Positive geometric scale parameters
+epsilon : Radial deformation parameter, 0 < epsilon < 1
+
+2. GEOMETRIC FOUNDATION
+
+gamma(t) = (x(t),y(t))
+gamma(t+T) = gamma(t)
+C = {gamma(t) | 0 <= t < T}
+
+Polar representation, when applicable:
+x(theta) = r(theta)cos(theta)
+y(theta) = r(theta)sin(theta)
+
+Projection:
+P_u(gamma(t)) = u . gamma(t)
+f_u(t) = u_x*x(t)+u_y*y(t)
+
+Vertical projection:
+u = (0,1)
+f_u(t) = y(t)
+
+Periodicity:
+f_u(t+T) = f_u(t)
+
+A closed curve generates periodic coordinate signals under
+periodic parameterization. A single scalar projection does
+not generally preserve enough information to recover C.
+
+GEOMETRIC FAMILIES
+
+A. CIRCLE
+Type: Smooth closed curve, rotational symmetry.
+
+x(t) = R*cos(t)
+y(t) = R*sin(t)
+f(t) = R*sin(t)
+
+Fundamental harmonic only.
+
+B. ASTROID
+Type: Four-cusped hypocycloid.
+
+x(t) = a*cos(t)^3
+y(t) = a*sin(t)^3
+f(t) = (a/4)*(3*sin(t)-sin(3*t))
+
+Harmonics: n = 1,3.
+Fourfold geometry does not imply a fourth-harmonic projection.
+
+C. HEART
+Type: Smooth heart-shaped parametric curve.
+
+x(t) = 16*sin(t)^3
+y(t) = 13*cos(t)-5*cos(2*t)-2*cos(3*t)-cos(4*t)
+f(t) = y(t)
+
+Harmonics: n = 1,2,3,4.
+This is one conventional heart model, not a unique equation.
+
+D. FIVE-POINT STAR
+Type: Smooth fivefold radial deformation.
+
+r(theta) = R*(1+epsilon*cos(5*theta))
+x(theta) = r(theta)*cos(theta)
+y(theta) = r(theta)*sin(theta)
+
+f(theta) = R*sin(theta)
+         + (R*epsilon/2)*(sin(6*theta)-sin(4*theta))
+
+Harmonics: n = 1,4,6.
+This models a smooth star-like contour, not a polygonal star.
+
+E. LEMNISCATE
+Type: Self-intersecting two-lobed planar curve.
+
+Gerono parameterization:
+x(t) = a*cos(t)
+y(t) = b*sin(t)*cos(t)
+f(t) = (b/2)*sin(2*t)
+
+Harmonic: n = 2.
+
+Bernoulli lemniscate, alternative family:
+r(theta)^2 = a^2*cos(2*theta)
+Real radial domain: cos(2*theta) >= 0
+
+These are distinct lemniscate constructions.
+
+FOURIER EXTRACTION
+
+For a real, square-integrable, 2*pi-periodic signal:
+
+f(t) ~ a_0/2
+     + SUMa_n*cos(n*t+b_n*sin(n*t)
+       )
+
+a_n = (1/pi)*INT[-pi,pi] f(t)*cos(n*t) dt
+b_n = (1/pi)*INT[-pi,pi] f(t)*sin(n*t) dt
+
+a_0 = (1/pi)*INT[-pi,pi] f(t) dt
+
+For general period T:
+omega = 2*pi/T
+Replace n*t with n*omega*t and 1/pi with 2/T.
+
+Fourier coefficients encode the selected signal.
+They do not uniquely encode the original planar curve.
+
+5INFORMATION 
+
+Full coordinate representation:
+gamma(t) = (x(t),y(t))
+
+Given both synchronized coordinate functions, the
+parameterized curve can be reconstructed.
+
+Single projection:
+f_u(t) = u . gamma(t)
+
+Non-uniqueness:
+gamma_1(t) != gamma_2(t)
+P_u(gamma_1(t)) = P_u(gamma_2(t)) is possible.
+
+Potentially preserved:
+- Periodicity
+- Projected extrema
+- Harmonic content
+- Some symmetry information
+
+Potentially discarded:
+- Orthogonal coordinate information
+- Orientation and spatial placement
+- Self-intersection structure
+- Complete geometric reconstruction
+
+RDGA -> SID -> PED -> MFE
+
+Proposed relational translation, not a verified
+native compiler implementation.
+
+RDGA:
+gamma : S^1 -> R^2
+P_u   : R^2 -> R
+f_u   = P_u o gamma
+
+SID:
+S = {gamma(t), gamma(t+T)=gamma(t), C=image(gamma)}
+I = {P_u(gamma)=u.gamma, f_u=P_u o gamma}
+D = {gamma -> P_u -> f_u, reconstruction constraints}
+
+PED:
+P = {u,t,T,parameterization}
+E = {f_u(t), df_u/dt, Fourier(f_u)}
+D = {projection -> evaluation -> spectral representation}
+
+Shared kernel:
+SID.D = PED.D requires an explicitly defined common
+composition/reconstruction kernel; not established here.
+
+MFE candidate:
+f_u(t) = SUM[n] A_n*sin(n*omega*t+phi_n)
+A_n = sqrt(a_n^2+b_n^2)
+phi_n = atan2(a_n,b_n)
+
+The harmonic representation supplies periodic amplitudes
+and phases. Physical momentum, flux, and coupling laws
+require additional definitions.
+
+FUTURE WORK
+Q1: What geometric quantity is actually measured?
+Q2: Is traversal angular, temporal, or arc-length based?
+Q3: Where is the reference origin?
+Q4: Is one projection operator used for every shape?
+Q5: Which geometric invariants survive projection?
+Q6: Which distinct curves generate identical signals?
+Q7: What additional observations permit inversion?
+Q8: Can the image's exact waveforms be reproduced?
+Q9: What is the admissibility criterion for reconstruction?
+Q10: Which residuals remain after projection and recomposition?
+
