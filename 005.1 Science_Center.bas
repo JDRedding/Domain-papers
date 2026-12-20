@@ -1,5 +1,6 @@
 '========================================
 ' Games, Math & Science Center - FreeBASIC
+' 005.1 Computer programming, educational application
 '========================================
 
 Option Explicit
