@@ -1,4 +1,6 @@
 # **Theory of Nothing**
+Classification: 111
+Subject: Ontology, Becoming, and Possibility
 
 The Theory of Nothing is the study of the
 Phase of Becoming.
