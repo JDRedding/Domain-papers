@@ -1,0 +1,258 @@
+QUATERNIONS - Mathematical Inventory and Fundamentals
+Quaternion algebra, linear transformations, Lagrangian mechanics, symplectic geometry.
+
+TYPES AND NOTATION
+R       = Real numbers
+C       = Complex numbers
+H       = Hamilton's quaternion division algebra
+N       = Natural numbers
+n       = Positive integer dimension
+a,b,c,d = Real quaternion coefficients
+i,j,k   = Quaternion imaginary basis elements
+p,q     = Quaternions, or generalized coordinates
+q*      = Quaternion conjugate
+|q|     = Quaternion norm
+e       = Multiplicative identity
+alpha,beta = Real coefficients
+x,y     = Vectors or algebra elements
+sigma   = Linear transformation or bilinear form
+sigma_ij = Matrix entry
+delta_jk = Kronecker delta
+I_n     = n x n identity matrix
+J       = Canonical symplectic matrix
+E       = Real vector space
+omega   = Antisymmetric bilinear 2-form
+Sp(2n,R)= Real symplectic group
+O(n)    = Real orthogonal group
+U(n)    = Complex unitary group
+Sp(n)   = Compact quaternionic-unitary group
+t       = Time
+r       = Position vector
+v       = Velocity vector
+m       = Positive mass
+F       = Force vector
+w       = Potential energy
+L       = Lagrangian
+A       = Action functional
+p_i     = Canonical momentum coordinate
+q_i     = Generalized position coordinate
+dot(q)  = Time derivative of q
+<,>     = Inner product
+T       = Matrix transpose
+dagger  = Conjugate transpose
+grad    = Gradient
+wedge   = Exterior product
+
+QUADRATIC ALGEBRA
+x^2 = alpha*e + beta*x
+alpha,beta in R
+e*x = x*e = x
+
+QUATERNION ALGEBRA
+q = a + b*i + c*j + d*k
+a,b,c,d in R
+
+i^2 = j^2 = k^2 = -1
+i*j = k
+j*k = i
+k*i = j
+j*i = -k
+k*j = -i
+i*k = -j
+i*j*k = -1
+
+q* = a - b*i - c*j - d*k
+q*q* = q* q = a^2+b^2+c^2+d^2
+|q|^2 = q*q*
+|q| = sqrt(a^2+b^2+c^2+d^2)
+q^(-1) = q*/|q|^2, q != 0
+
+(p*q)* = q* * p*
+|p*q| = |p|*|q|
+p*q != q*p in general
+
+SCALAR-VECTOR DECOMPOSITION
+p = (p0,P)
+q = (q0,Q)
+p0,q0 in R
+P,Q in R^3
+
+p*q = (p0*q0 - P.Q,
+       p0*Q + q0*P + P x Q)
+
+P.Q = sum(P_i*Q_i)
+P x Q = Three-dimensional cross product
+
+For pure imaginary quaternions:
+P*Q = -P.Q + P x Q
+P*Q + Q*P = -2(P.Q)
+P*Q - Q*P = 2(P x Q)
+
+INNER-PRODUCT TRANSFORMATIONS
+y_i = sum_j(sigma_ij*x_j)
+i,j = 1,...,n
+
+<sigma*x,sigma*y> = <x,y>
+sigma^dagger*sigma = I_n
+
+sum_i(conj(sigma_ij)*sigma_ik) = delta_jk
+
+Over R: G_n = O(n)
+Over C: G_n = U(n)
+Over H: G_n = Sp(n)
+
+QUATERNION ROTATIONS 
+u in R^3, |u| = 1
+theta in R
+h = cos(theta/2) + u*sin(theta/2)
+|h| = 1
+
+v' = h*v*h^(-1)
+v is a pure imaginary quaternion
+
+v' = v*cos(theta)
+   + (u x v)*sin(theta)
+   + u*(u.v)*(1-cos(theta))
+
+Unit quaternions form S^3.
+Their conjugation action gives rotations in SO(3).
+h and -h represent the same spatial rotation.
+
+CLASSICAL MECHANICS
+dr/dt = v
+dv/dt = F/m
+m*d^2r/dt^2 = F
+
+F = -grad(w)
+L = (1/2)*m*|v|^2 - w(r)
+
+A = integralL dt
+
+Euler-Lagrange equation:
+d/dt(partial L/partial dot(q_i))
+  - partial L/partial q_i = 0
+
+For Cartesian coordinates:
+partial L/partial v_i = m*v_i
+d/dt(m*v_i) = F_i
+
+HAMILTONIAN MECHANICS 
+p_i = partial L/partial dot(q_i)
+H = sum_i(p_i*dot(q_i)) - L
+
+For Cartesian kinetic energy:
+p = m*v
+H = |p|^2/(2*m) + w(r)
+
+Hamilton equations:
+dot(q_i) = partial H/partial p_i
+dot(p_i) = -partial H/partial q_i
+
+SYMPLECTIC GEOMETRY
+E = R^(2n)
+X,Y in E
+omega: E x E -> R
+
+omega(X,Y) = -omega(Y,X)
+omega(a*X+b*Y,Z)
+  = a*omega(X,Z)+b*omega(Y,Z)
+
+Nondegeneracy:
+omega(X,Y)=0 for all Y implies X=0
+
+Canonical form:
+omega = sum_i(dq_i wedge dp_i)
+
+J = [[0,I_n],[-I_n,0]]
+
+omega(X,Y) = X^T*J*Y
+
+M in Sp(2n,R) iff:
+M^T*J*M = J
+
+SYMPLECTIC ORTHOGONALITY
+omega(X,Y) = 0
+
+For subspace W of E:
+W^omega = {X in E : omega(X,Y)=0
+                     for all Y in W}
+
+dim(W)+dim(W^omega) = dim(E)
+
+For nondegenerate omega:
+(E^omega) = {0}
+
+PRESYMPLECTIC GEOMETRY
+omega is closed and antisymmetric,
+but may be degenerate.
+
+d(omega) = 0
+ker(omega) = {X : omega(X,Y)=0 for all Y}
+
+Symplectic:
+ker(omega) = {0}
+
+Presymplectic:
+ker(omega) may be nontrivial.
+
+CLIFFORD ALGEBRA (DERIVED)
+V = Vector space
+g = Symmetric bilinear form
+Cl(V,g) = Clifford algebra
+
+For u,v in V:
+u*v + v*u = 2*g(u,v)*1
+
+Therefore:
+u^2 = g(u,u)*1
+
+With an orthonormal negative-signature basis:
+e_i^2 = -1
+e_i*e_j = -e_j*e_i, i != j
+
+The quaternion algebra H is isomorphic
+to the even subalgebra Cl(0,3)^0.
+
+STRUCTURAL DISTINCTIONS
+
+Quaternion multiplication:
+Associative, generally noncommutative.
+
+Symplectic form:
+Antisymmetric, bilinear, nondegenerate.
+
+Presymplectic form:
+Closed, antisymmetric, possibly degenerate.
+
+Quaternionic-unitary group Sp(n):
+Preserves quaternionic Hermitian products.
+
+Real symplectic group Sp(2n,R):
+Preserves a nondegenerate alternating form.
+
+These two uses of "symplectic" are related
+historically and mathematically but are
+not interchangeable definitions.
+
+FUTURE WORK
+The complete specific applications remains to be extracted.
+
+- Standard quaternion fundamentals
+- Supplemental derivations
+- mechanics and geometric forms
+
+Mathematical family	Principal objects 
+
+Clifford algebra	Quadratic forms, generators, anticommutation, algebra representations
+Frobenius theorem	Real division algebras and dimensional restrictions
+Quaternionic rotations	Orthogonal, unitary, and quaternionic-unitary groups
+Grassmann manifolds	Subspaces, quotient constructions, quaternionic coordinates
+Holonomy		Connections, parallel transport, curvature
+Presymplectic geometry	Degenerate two-forms, kernels, constrained dynamics
+Nonholonomic mechanics	Velocity constraints and nonintegrable distributions
+Hopf geometry		S^3, S^1\times S^3, projective spaces
+Quantum applications	Dirac operators, spinors, Yang-Mills fields
+Hopf algebra		Products, coproducts, antipodes, counits
+
+EXTERNAL ARTICLES
+- Sadataka Furui, arXiv:2106.01891v1
