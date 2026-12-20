@@ -1,6 +1,7 @@
 '===============================================================
 '  Statistics Program
 '  Compatible with QB64 / FreeBASIC
+'  519.5 Statistical calculations
 '===============================================================
 
 DECLARE SUB SortData (Data() AS DOUBLE, N AS INTEGER)
