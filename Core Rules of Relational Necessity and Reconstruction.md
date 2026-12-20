@@ -176,3 +176,65 @@ Q[]     : Admissibility and translation operator (Q-square)
 Inv     : Inverse reconstruction operator
 ~_H     : Relational equivalence within horizon H
 ```
+
+## APPENDIX: MATHEMATICAL CORE
+
+TYPES
+```
+C: Choice
+K_H: ConstraintSet(H)
+S: RelationalSquare
+R: RDGProjection
+M: MFEProjection
+T: Translation
+Res: Residual
+```
+
+OPERATORS
+```
+F:C x K_H -> S
+Pi_R:S -> R
+Pi_M:S -> M
+Q_box:R x M x K_H -> T x Res
+Inv:T x Res x K_H -> C
+```
+
+CONSTRUCTION
+```
+c:C
+k:K_H
+s = F(c,k)
+r = Pi_R(s)
+m = Pi_M(s)
+(t,rho) = Q_box(r,m,k)
+c_hat = Inv(t,rho,k)
+```
+
+RECONSTRUCTION
+```
+c_hat ~_H c
+```
+
+EQUIVALENT COMPOSITION
+```
+s = F(c,k)
+(t,rho) = Q_box(Pi_R(s),Pi_M(s),k)
+Inv(t,rho,k) ~_H c
+```
+
+ADMISSIBILITY
+```
+Q_box may select, filter, hold, or seal.
+Only admitted, reconstruction-complete outputs
+satisfy the reconstruction condition.
+```
+
+CLOSURE
+```
+Inv(Q_box(Pi_R(F(c,k)),Pi_M(F(c,k)),k),k) ~_H c
+```
+
+The final expression uses paired-output composition:
+```
+Inv((t,rho),k), where (t,rho) = Q_box(...).
+```
