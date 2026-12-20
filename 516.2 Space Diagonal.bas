@@ -1,5 +1,6 @@
 ' ============================================
 ' 3D Pythagorean Theorem / Space Diagonal
+' 516.2	Euclidean solid geometry
 ' ============================================
 
 Dim As Double A, B, C
