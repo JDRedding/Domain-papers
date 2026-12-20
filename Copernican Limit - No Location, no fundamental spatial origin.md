@@ -79,7 +79,31 @@ $$\mathbf{s}_i = \frac{1}{M}\sum_j m_j \mathbf{q}_{ij}, \qquad \sum_i m_i \mathb
 
 ## Construction
 
-Relational state $\mathcal{R}(t) = (V,E,\{m_i\},\{\mathbf{q}_{ij}(t)\},\{\dot{\mathbf{q}}_{ij}(t)\})$ with evolution $\dot{\mathcal{R}} = \mathcal{F}(\mathcal{R})$ and derived chart $\mathbf{x}_i^{(\chi)} = \Pi_\chi(\mathcal{R})_i$ (e.g., $\Pi_B(\mathcal{R})_i = \frac{1}{M}\sum_j m_j \mathbf{q}_{ij}$). Vectors $\mathbf{q}_{ij}$ still carry Euclidean structure.
+The relational state is defined as
+
+$$
+\mathcal{R}(t) = \left(V,E,\{m_i\},\{\mathbf{q}_{ij}(t)\},\{\dot{\mathbf{q}}_{ij}(t)\}\right)
+$$
+
+with evolution
+
+$$
+\dot{\mathcal{R}} = \mathcal{F}(\mathcal{R})
+$$
+
+and a derived coordinate chart
+
+$$
+\mathbf{x}_i^{(\chi)} = \Pi_\chi(\mathcal{R})_i
+$$
+
+For example, the barycentric projection is
+
+$$
+\Pi_B(\mathcal{R})_i = \frac{1}{M}\sum_j m_j\mathbf{q}_{ij}
+$$
+
+The relative displacement vectors $\mathbf{q}_{ij}$ still presuppose Euclidean structure. Therefore, this construction eliminates absolute position as a required input but does not independently derive spatial geometry.
 
 Metric-free embedding from squared distances $D_{ij}^{(2)} = d_{ij}^2$ and centering $H = I - \frac{1}{N}\mathbf{1}\mathbf{1}^T$:
 
