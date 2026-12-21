@@ -1,4 +1,5 @@
 # Emergent Geometry Selection Under Q-Dynamics
+- 516	Relational geometry, dynamic selection
 
 These equations define the Q-substrate dynamics underlying the “*Emergent Geometry Selection Under Q-Dynamics*” simulations (with pairwise weights such as $w_{AB}$, $w_{BC}$, $w_{CA}$ evolving under different bias conditions that modulate $k$, $M$, or $g$). 
 
