@@ -1,4 +1,5 @@
 # The Duhem–Quine Thesis
+- 121	Epistemology, philosophy of scientific knowledge
 
 The Duhem–Quine thesis states that no scientific hypothesis can be tested in isolation. Every empirical test relies on auxiliary assumptions, so a failed prediction is ambiguous: it shows only that something in the overall theoretical bundle is wrong, not which specific part is at fault. Also known as the Duhem–Quine problem, the thesis holds that an empirical test confronts a network rather than a single hypothesis. That network includes the hypothesis under scrutiny plus background assumptions about instruments, initial conditions, idealizations, and supporting theories. When observation conflicts with prediction, logic establishes only that at least one element of the bundle is false. It does not identify which element.
 
