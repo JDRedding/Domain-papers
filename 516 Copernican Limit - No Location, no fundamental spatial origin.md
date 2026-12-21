@@ -1,5 +1,6 @@
 # Copernican Limit - No Location
 - No fundamental spatial origin
+- 516	Relational geometry, emergent spatial structure
   
 Neither the Sun nor the barycenter is a fundamental spatial origin. Drop absolute position from input, keep relational dynamics, reconstruct location as a projection. 
 
