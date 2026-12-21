@@ -1,4 +1,5 @@
 # Algebraic Identities 
+- 512	Algebraic identities
 ## Formulas, Derivations, and Fundamentals
 The formulas are algebraically related identities rather than 14 independent constructions. Their relationships arise through expansion, factorization, substitution, rearrangement, and composition. The binomial identities provide a common generating basis. Higher-power identities follow through substitution, while rational identities follow through common-denominator operations. Different expressions can preserve the same algebraic value, provided their variable assignments satisfy the relevant domain restrictions.
 
