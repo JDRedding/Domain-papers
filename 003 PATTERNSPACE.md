@@ -1,7 +1,8 @@
 # PATTERNSPACE
 **Pronunciation:** pat-tern-space (PAT-ern-spays)  
 **Type:** Noun  
-**Classification:** Dynamic Relational Environment
+**Classification:** Dynamic Relational Environment; 003	General systems theory, relational dynamics
+
 
 ## 1. UNIVERSAL
 A dynamic relational domain in which patterns generate, constrain, and transform spaces, while those spaces reciprocally influence the formation, behavior, and evolution of patterns.
