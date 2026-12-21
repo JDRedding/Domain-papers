@@ -21,4 +21,23 @@ Image Prompts Art Styles
     Steampunk Machinery.md
     Art Deco Architecture.md
     Retro Science Fiction.md
-    
+
+---
+
+# (Prompt Title)
+
+**Classification:** 741.6
+**Category:** Image Generation Prompt
+**Style:** (Style)
+
+## Prompt
+
+[Complete image-generation prompt]
+
+## Negative Prompt
+
+[Elements to exclude]
+
+## Notes
+
+[Optional observations and refinements]
