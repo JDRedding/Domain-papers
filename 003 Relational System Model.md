@@ -1,12 +1,7 @@
 # Relational System Model
+- 003	Systems theory
 
-Identifiability is not fundamentally about recovering the true parameter.
-
-It is about determining whether the observation relation preserves a distinction.
-
-If a distinction lies in the kernel of observation, no amount of additional precision can recover it.
-
-What is required is not better measurement of the same quantity, but a richer observation relation:
+Identifiability is not fundamentally about recovering the true parameter. It is about determining whether the observation relation preserves a distinction. If a distinction lies in the kernel of observation, no amount of additional precision can recover it. What is required is not better measurement of the same quantity, but a richer observation relation:
 
 $$ P \to P' $$
 
