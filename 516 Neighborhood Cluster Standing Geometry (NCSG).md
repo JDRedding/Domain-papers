@@ -1,4 +1,5 @@
 # Neighborhood Cluster Standing Geometry (NCSG)
+- 516	Relational geometry, neighborhoods
 
 NCSG describes relationally emergent, dynamically driven, invariant-constrained neighborhood geometry. Neighborhoods arise through relational dynamics, clusters through coherence, and standing through persistent relational organization. Geometry is derived rather than assumed. NCSG is a proposed relational-geometric construction. Its formal realization requires explicit definitions of the coherence function `κ`, standing functional `F`, geometry functional `G`, and admissible invariant class `I_Γ`. The pseudodistance `d_Γ` must also be constructed from the closure dynamics. Additional conditions are needed to establish metric properties, cluster stability, and persistence.
 
