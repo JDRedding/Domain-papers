@@ -1,6 +1,12 @@
 /* PLATE XIX - Monstrous Moonshine & The Triadic Converse Reconstruction.js	
 512.7	Number theory, modular structures; provisional
 Originally submitted by Mike DuPont @jmikedupont2
+
+Field	Classification
+Primary	512.7: Number theory, Monstrous Moonshine
+Secondary	511.3: Mathematical logic and relational reconstruction
+Additional subject	Semiotics, sign-object-interpretant relations
+Artifact type	JavaScript-based mathematical visualization
 */
 scene 960x540 fps 30 duration 40
 background #060912
