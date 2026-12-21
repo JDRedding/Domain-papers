@@ -1,5 +1,7 @@
 '====================================================
 ' BINOMIAL.BAS
+' 512	Algebra, binomial expansion
+'
 ' Robust binomial expansion of (A + B)^N
 ' Works correctly even when A = 0 or B = 0
 '====================================================
