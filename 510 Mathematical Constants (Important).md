@@ -21,9 +21,9 @@ The most important mathematical constants include π, e, the golden ratio φ, an
 
 - **φ (golden ratio)** — Approximately 1.6180339887…; defined by  
 
-\[
+$$
 \phi = \frac{1 + \sqrt{5}}{2}.
-\]
+$$
 
   It appears in the Fibonacci sequence, geometry, and dynamical systems.
 - **Feigenbaum constants** — δ ≈ 4.669201609… and α ≈ 2.502907875…; universal constants that describe the period-doubling route to chaos.
