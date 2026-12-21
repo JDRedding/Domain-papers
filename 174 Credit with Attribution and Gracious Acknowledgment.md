@@ -1,3 +1,6 @@
+# Credit with Attribution 
+- 174	Professional ethics, attribution and credit
+
 Subject: Clarifying Attribution and Contributions
 
 Hi [Name],
