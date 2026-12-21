@@ -319,8 +319,7 @@ $$
 Relational identity:
 
 $$
-\frac{L}{W}
-=
+\frac{L}{W} =
 \frac{L}{H}\frac{H}{W}
 $$
 
