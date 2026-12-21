@@ -1,4 +1,5 @@
 ## Relational Origins and Equilibrium Loci
+- 516	Geometry, equilibrium loci
 
 ### General Principle
 
