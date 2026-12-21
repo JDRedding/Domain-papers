@@ -1,4 +1,5 @@
 # Types of Energy
+- 530	Physics, forms of energy
 ## Equations and Notation
 
 Energy is represented mathematically through system states, motion, configurations, fields, interactions, and transfer processes. The ten conventional categories describe overlapping physical manifestations rather than ten independent conserved quantities.
