@@ -1,5 +1,5 @@
 # Relational Constraint Dynamics on Geometry Invariant Neighborhoods (RCD-GIN)
-
+516	Geometry, invariants and constraints
 ## 1. Fundamentals
 Relational Constraint Dynamics (RCD) describes the evolution of relational states subject to constraints, geometric invariants, and admissibility conditions. Geometry may be prescribed, dynamically generated, or jointly determined through reciprocal evolution.
 
