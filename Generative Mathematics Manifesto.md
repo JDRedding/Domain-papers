@@ -1,4 +1,5 @@
 # The Generative Mathematics Manifesto
+- 510.1	Philosophy and foundations of mathematics
 
 ## A Research Philosophy for Foundational, Constructive, and Democratized Mathematics
 
