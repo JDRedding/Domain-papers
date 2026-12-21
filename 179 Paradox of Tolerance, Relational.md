@@ -1,5 +1,5 @@
 # **Paradox of Tolerance**
-
+- 179	Applied ethics, tolerance and harm
 ## Thesis
 
 Tolerance permits competition among dynamics. A dynamic becomes destructively intolerant when it ceases competing for influence within the structural cycle and begins reducing the future capacity of agents to participate in that cycle at all. Destructive intolerance therefore begins when a dynamic reduces the future possibility of reciprocal participation itself.
