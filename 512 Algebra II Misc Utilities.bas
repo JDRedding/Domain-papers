@@ -1,5 +1,7 @@
 REM ===================================================================
 REM Algebra II Misc Utilities
+REM 512	Algebra, computational utilities
+REM 
 REM Menu-driven BASIC program (classic line-numbered style, similar to
 REM GW-BASIC or QBASIC) providing simple calculators for powers of the
 REM imaginary unit i and for basic linear geometry from two points.
