@@ -723,3 +723,239 @@ These should be settled in a technical implementation profile, not left to indiv
 > Additional transports, storage systems, encoding mechanisms, and applications may extend the network without becoming mandatory dependencies.
 >
 > FMM does not require a permanent global routing table, centralized membership authority, compulsory relay, or universal governance institution.
+
+# Appendix A: Federated Discovery, Public Directories, and Presence Relocation
+
+**Project:** Federated Mesh Microsite (FMM)  
+**Specification:** v0.1  
+**Author:** JD Redding  
+**Status:** Exploratory, Non-Normative  
+**Implementation:** Deferred
+
+## A.1. Purpose
+
+This appendix records potential extensions to FMM involving:
+
+1. Multiple independent federated networks.
+2. Cross-federation communication.
+3. Optional public flag-page repositories.
+4. Web-crawler-based discovery.
+5. Relocatable presence pages.
+6. Identity independence from hosting location.
+7. Decentralized discovery without mandatory registration.
+
+These concepts are reserved for future investigation and do not modify FMM v0.1.
+
+## A.2. Multiple Federated Networks
+
+FMM may eventually support multiple independently operated federated networks.
+
+Each federation may maintain its own:
+
+- Participants.
+- Trusted-contact relationships.
+- Discovery mechanisms.
+- Forwarding policies.
+- Local governance.
+- Public directories.
+
+A participant may belong to multiple federations simultaneously.
+
+Such participants may provide communication paths between otherwise separate networks.
+
+**Principle:** Interoperability between federations shall not require unified governance.
+
+### Open Questions
+
+- How are federation boundaries represented?
+- Can a node advertise membership in multiple federations?
+- How are forwarding policies reconciled across boundaries?
+- Can participants restrict cross-federation routing?
+- How can federations communicate without exposing private contact lists?
+
+## A.3. Optional Public Flag-Page Directories
+
+Independent participants or organizations may publish directories containing references to publicly advertised FMM presence pages.
+
+These repositories may provide:
+
+- Node discovery.
+- Public-key lookup.
+- Presence-page locations.
+- Supported protocol versions.
+- Publicly advertised capabilities.
+
+Directory participation remains voluntary.
+
+A participant may:
+
+- Appear in multiple directories.
+- Remain unlisted.
+- Remove a listing.
+- Change directory providers.
+- Continue operating without any directory.
+
+**Principle:** A directory provides discoverability, not identity authority.
+
+### Open Questions
+
+- Should directories accept voluntary submissions?
+- Should listings require cryptographic verification?
+- How should outdated entries expire?
+- How should directory operators handle removal requests?
+- How can malicious or misleading listings be identified?
+
+## A.4. Web-Crawler-Based Discovery
+
+Publicly accessible FMM presence pages may be discoverable through web crawlers.
+
+A future crawler extension could identify compatible presence records and construct a searchable index.
+
+Potential indexed information includes:
+
+- Public node identifier.
+- Public identity key.
+- Presence-page URL.
+- Protocol version.
+- Supported extensions.
+
+Crawler discovery does not establish current connectivity.
+
+**Discoverability and reachability remain separate properties.**
+
+### Privacy Considerations
+
+Public crawling must not automatically expose:
+
+- Private trusted-contact lists.
+- Nonpublic relationships.
+- Private cryptographic material.
+- Unpublished federation memberships.
+
+Crawler indexing should respect explicit publication and exclusion policies.
+
+## A.5. Presence-Page Relocation
+
+FMM identities should remain independent of presence-page hosting locations.
+
+A participant may relocate a flag page without changing their cryptographic identity.
+
+For example:
+
+    Previous:
+    https://example-a.org/alice/flag.json
+
+    Current:
+    https://example-b.net/alice/flag.json
+
+The relocation may be announced through a digitally signed record.
+
+### Proposed Extension Identifier
+
+`fmm.presence.relocation/1`
+
+### Illustrative Relocation Record
+
+    {
+      "protocol": "fmm",
+      "extension": "fmm.presence.relocation/1",
+      "node_id": "<public-key-derived-id>",
+      "previous": "<previous-presence-url>",
+      "current": "<current-presence-url>",
+      "timestamp": "<timestamp>",
+      "signature": "<identity-key-signature>"
+    }
+
+The signature should authenticate the relocation information.
+
+The exact canonical encoding and verification rules remain to be specified.
+
+### Open Questions
+
+- How do trusted contacts discover a relocation?
+- What happens when the previous hosting provider disappears?
+- Can multiple presence locations remain active?
+- How are conflicting relocation records resolved?
+- How are stale or malicious relocation announcements rejected?
+
+## A.6. Identity, Location, and Connectivity
+
+Future FMM revisions should preserve three independent concepts.
+
+| Concept | Definition |
+|---|---|
+| Identity | Persistent cryptographic identification of a participant |
+| Location | Current published presence-page reference |
+| Connectivity | Currently verified ability to communicate |
+
+A change in location does not necessarily change identity.
+
+A loss of connectivity does not necessarily invalidate identity.
+
+A participant may publish multiple locations without requiring multiple identities.
+
+This distinction supports portable participation across changing infrastructure.
+
+## A.7. Reserved Extension Identifiers
+
+The following identifiers are proposed reservations, not finalized protocol registrations.
+
+| Extension | Purpose |
+|---|---|
+| `fmm.discovery.directory/1` | Optional public presence directories |
+| `fmm.discovery.crawler/1` | Public web-based discovery |
+| `fmm.presence.relocation/1` | Authenticated presence relocation |
+| `fmm.federation.bridge/1` | Cross-federation connectivity |
+| `fmm.federation.membership/1` | Optional federation membership declarations |
+
+Extensions remain optional and must not become prerequisites for foundational FMM communication.
+
+## A.8. Architectural Principles
+
+Future development should preserve:
+
+1. No mandatory global directory.
+2. No exclusive identity authority.
+3. No permanent hosting-provider dependency.
+4. No compulsory federation membership.
+5. Independent local forwarding policies.
+6. Cryptographically verifiable identity.
+7. Relocatable presence information.
+8. Optional and replaceable discovery mechanisms.
+9. Separation between discovery and connectivity.
+10. Interoperability without institutional assimilation.
+
+## A.9. Future Investigation
+
+The following subjects are deferred:
+
+- Signed relocation chains.
+- Multiple simultaneous presence publishers.
+- Distributed directory replication.
+- Crawler indexing protocols.
+- Federation bridging.
+- Cross-federation routing policies.
+- Public discovery privacy.
+- Directory poisoning and impersonation resistance.
+- Identity recovery after hosting loss.
+- Interoperability between independent directory implementations.
+
+## A.10. Status
+
+**This appendix is exploratory and non-normative.**
+
+It records possible extensions without establishing implementation obligations.
+
+FMM v0.1 remains focused on:
+
+- Browser-operated nodes.
+- Persistent trusted-contact lists.
+- Renewable presence records.
+- Dynamic relational discovery.
+- Bounded multi-hop routing.
+- Encrypted text communication.
+- Acknowledgments and bounce-back errors.
+- Independent local forwarding policies.
+
+The proposals in this appendix may be incorporated into later specifications following separate technical evaluation.
+
