@@ -1,5 +1,6 @@
 ' ============================================================
 ' RAM Calculus Function Analyzer
+' 515 Calculus, mathematical analysis
 ' LRAM, MRAM, and RRAM (Left/Mid/Right Rectangular Approximation Methods)
 ' Graphical + Numerical analysis of Riemann sums
 ' ============================================================
