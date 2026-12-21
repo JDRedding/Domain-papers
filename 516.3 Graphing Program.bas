@@ -1,6 +1,7 @@
 ' FreeBASIC 3D Graphing Program
 ' Modes: Cartesian, Polar, Cylindrical, Spherical
 ' Compile: fbc graph3d.bas
+' 516.3	Mathematical graphing and coordinates
 
 #include "fbgfx.bi"
 Using FB
