@@ -1,0 +1,436 @@
+SOLOMONIC HEXAGRAM MATHEMATICS
+MASTER NOTATION AND MATHEMATICAL REFERENCE
+Version 1.0
+Proposed Modern Formalism
+
+==================================================
+I. FOUNDATIONAL NOTATION
+==================================================
+
+GENERAL FORM
+
+✡[Artifact]_<Relationship>^<Field>
+
+READING ORDER
+
+1. ✡               Solomonic mathematical family
+2. [Artifact]      Artifact or mathematical construct
+3. ^Field          Mathematical field or domain
+4. _Relationship   Specific mathematical relationship
+
+The superscript is read before the subscript.
+
+Example:
+
+✡[Temple]_Ratio^Geometry
+
+Read as:
+
+Solomonic Temple Geometry Ratio
+
+NOTATIONAL PRINCIPLE
+
+The artifact is identified before its mathematical
+classification.
+
+The mathematical field is identified before the
+specific relationship.
+
+The source citation remains independent of the
+mathematical notation.
+
+==================================================
+II. SOURCE ARTIFACT
+==================================================
+
+ARTIFACT
+
+Temple.Dimensions
+
+PRIMARY TEXTUAL SOURCE
+
+1 Kings 6:2
+
+RECORDED DIMENSIONS
+
+L = 60 cubits
+W = 20 cubits
+H = 30 cubits
+
+L = Length
+W = Width
+H = Height
+
+NORMALIZED DIMENSIONS
+
+L:W:H = 60:20:30 = 6:2:3
+
+SCALE PARAMETER
+
+k = 10 cubits
+
+(L,W,H) = k(6,2,3)
+
+==================================================
+III. GEOMETRY
+==================================================
+
+1. ARCHITECTURAL PROPORTION
+
+✡[Temple.Dimensions]_Ratio^Geometry = 6:2:3
+
+2. LENGTH-TO-WIDTH
+
+✡[Temple.Dimensions]_LW^Geometry
+    = L/W
+    = 60/20
+    = 3
+
+3. HEIGHT-TO-WIDTH
+
+✡[Temple.Dimensions]_HW^Geometry
+    = H/W
+    = 30/20
+    = 3/2
+
+4. LENGTH-TO-HEIGHT
+
+✡[Temple.Dimensions]_LH^Geometry
+    = L/H
+    = 60/30
+    = 2
+
+5. RELATIONAL IDENTITY
+
+L/W = (L/H)(H/W)
+
+3 = 2(3/2)
+
+6. DIMENSIONAL RECONSTRUCTION
+
+L = 6k
+W = 2k
+H = 3k
+
+7. NORMALIZED RECTANGULAR VOLUME
+
+V_0 = 6(2)(3) = 36
+
+8. NORMALIZED RECTANGULAR SURFACE AREA
+
+A_0 = 2(6*2 + 6*3 + 2*3)
+
+A_0 = 72
+
+For the normalized cuboid:
+
+A_0 = 2V_0
+
+This equality applies numerically to the
+unit-scale cuboid, not as a dimensionally
+valid equality between physical area and volume.
+
+==================================================
+IV. HARMONIC MATHEMATICS
+==================================================
+
+1. HARMONIC MEAN
+
+HM(a,b) = 2ab/(a+b)
+
+✡[Temple.Dimensions]_Mean^Harmonics
+    = HM(L,W)
+    = 2LW/(L+W)
+    = 30
+
+Therefore:
+
+H = HM(L,W)
+
+2. NORMALIZED HARMONIC MEAN
+
+HM(2,6) = 2(2)(6)/(2+6) = 3
+
+3. HARMONIC PROGRESSION
+
+✡[Temple.Dimensions]_HP^Harmonics
+    = (W,H,L)
+    = (20,30,60)
+
+Normalized:
+
+(2,3,6)
+
+4. RECIPROCAL PROGRESSION
+
+1/W - 1/H = 1/H - 1/L
+
+1/20 - 1/30 = 1/30 - 1/60
+
+1/60 = 1/60
+
+5. HARMONIC CLOSURE
+
+2/H = 1/W + 1/L
+
+==================================================
+V. NUMBER THEORY
+==================================================
+
+1. PRIME FACTORIZATION
+
+✡[Temple.Dimensions]_PF^NumberTheory
+    = 6
+    = 2 * 3
+
+2. MULTIPLICATIVE RELATIONSHIP
+
+✡[Temple.Dimensions]_Product^NumberTheory(2,3)
+    = 6
+
+3. PERFECT NUMBER
+
+✡[Temple.Dimensions]_Perfect^NumberTheory
+    = 6
+
+Proper divisors:
+
+1 + 2 + 3 = 6
+
+4. FACTORIAL RELATIONSHIP
+
+✡[Temple.Dimensions]_Factorial^NumberTheory
+    = 3!
+    = 6
+
+5. TRIANGULAR NUMBER
+
+✡[Temple.Dimensions]_Triangular^NumberTheory
+    = 1 + 2 + 3
+    = 6
+
+6. RECIPROCAL UNITY
+
+✡[Temple.Dimensions]_Reciprocal^NumberTheory
+    = 1/6 + 1/3 + 1/2
+    = 1
+
+7. EGYPTIAN FRACTION IDENTITY
+
+✡[Temple.Dimensions]_EgyptianFraction^NumberTheory
+    = 1/2
+    = 1/3 + 1/6
+
+==================================================
+VI. MODULAR ARITHMETIC
+==================================================
+
+1. MODULAR RESIDUES
+
+✡[Temple.Dimensions]_Residue^ModularArithmetic(n)
+    = n mod 6
+
+Residue classes:
+
+{0,1,2,3,4,5}
+
+2. PRIME RESIDUE CONDITION
+
+For prime p > 3:
+
+✡[Temple.Dimensions]_Prime^ModularArithmetic(p)
+    = p mod 6 in {1,5}
+
+Equivalent condition:
+
+p = 6n +/- 1
+
+where n is an integer.
+
+This is necessary but not sufficient for primality.
+
+==================================================
+VII. HEXAGRAM GEOMETRY
+==================================================
+
+1. REGULAR HEXAGRAM
+
+Two overlapping equilateral triangles.
+
+2. GEOMETRIC COUNTS
+
+Constituent triangles = 2
+Sides per triangle = 3
+Outer points = 6
+
+3. STRUCTURAL CORRESPONDENCE
+
+6 = 2 * 3
+
+4. ANGULAR RELATIONSHIP
+
+theta = 60 degrees = pi/3 radians
+
+6theta = 360 degrees = 2pi
+
+5. STAR POLYGON NOTATION
+
+{6/2}
+
+This identifies the regular hexagram as a
+star polygon construction.
+
+It is distinct from the architectural
+dimension ratio 6:2:3.
+
+==================================================
+VIII. UNIFIED CLASSIFICATION INDEX
+==================================================
+
+GEOMETRY
+
+✡[Temple.Dimensions]_Ratio^Geometry
+✡[Temple.Dimensions]_LW^Geometry
+✡[Temple.Dimensions]_HW^Geometry
+✡[Temple.Dimensions]_LH^Geometry
+
+HARMONICS
+
+✡[Temple.Dimensions]_Mean^Harmonics
+✡[Temple.Dimensions]_HP^Harmonics
+
+NUMBER THEORY
+
+✡[Temple.Dimensions]_PF^NumberTheory
+✡[Temple.Dimensions]_Product^NumberTheory
+✡[Temple.Dimensions]_Perfect^NumberTheory
+✡[Temple.Dimensions]_Factorial^NumberTheory
+✡[Temple.Dimensions]_Triangular^NumberTheory
+✡[Temple.Dimensions]_Reciprocal^NumberTheory
+✡[Temple.Dimensions]_EgyptianFraction^NumberTheory
+
+MODULAR ARITHMETIC
+
+✡[Temple.Dimensions]_Residue^ModularArithmetic
+✡[Temple.Dimensions]_Prime^ModularArithmetic
+
+==================================================
+IX. SOURCE AND ATTRIBUTION
+==================================================
+
+SOURCE ARTIFACT
+
+Temple.Dimensions
+
+PRIMARY TEXTUAL REFERENCE
+
+1 Kings 6:2
+
+TEXTUAL MEASUREMENTS
+
+60 x 20 x 30 cubits
+
+MATHEMATICAL EXTRACTION
+
+6:2:3
+
+SYMBOLIC IDENTIFIER
+
+✡ = Hexagram
+
+HISTORICAL STATUS
+
+The hexagram is associated with Solomon
+through later symbolic traditions.
+
+Its use as the identifying mathematical
+glyph is a proposed modern convention.
+
+No claim is made that the notation was
+used by Solomon or the temple builders.
+
+==================================================
+X. MATHEMATICAL STATUS
+==================================================
+
+1. The biblical dimensions constitute the
+   source data.
+
+2. The architectural ratios follow directly
+   from the source measurements.
+
+3. The harmonic relationships are exact
+   mathematical consequences.
+
+4. The number-theoretic properties are
+   properties of the normalized integers.
+
+5. The modular relationships are general
+   mathematical properties of modulus 6.
+
+6. The hexagram geometry is a separate
+   geometric artifact used for comparison.
+
+7. Numerical correspondence does not
+   independently establish historical
+   transmission or design intention.
+
+8. The notation is intended to accommodate
+   additional Solomonic mathematical artifacts.
+
+==================================================
+XI. EXTENSIBILITY
+==================================================
+
+GENERAL FORM
+
+✡[Artifact.Construct]_<Relationship>^<Field>
+
+EXISTING ARTIFACT
+
+✡[Temple.Dimensions]_Ratio^Geometry
+
+FUTURE ARTIFACTS
+
+✡[Artifact2.Construct]_Relation^Field
+
+✡[Artifact3.Construct]_Relation^Field
+
+Each artifact receives an independent
+source record and mathematical analysis.
+
+The classification system remains unchanged.
+
+==================================================
+XII. CORE MATHEMATICAL IDENTITIES
+==================================================
+
+L:W:H = 6:2:3
+
+L/W = 3
+
+H/W = 3/2
+
+L/H = 2
+
+L/W = (L/H)(H/W)
+
+H = 2LW/(L+W)
+
+6 = 2 * 3
+
+6 = 1 + 2 + 3
+
+6 = 3!
+
+1/6 + 1/3 + 1/2 = 1
+
+1/2 = 1/3 + 1/6
+
+p > 3 prime => p mod 6 in {1,5}
+
+Hexagram star polygon = {6/2}
+
+==================================================
+END OF MASTER REFERENCE
+==================================================
