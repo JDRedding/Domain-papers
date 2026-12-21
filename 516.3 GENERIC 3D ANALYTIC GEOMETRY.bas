@@ -1,5 +1,6 @@
 '=========================================================
 ' GENERIC 3D ANALYTIC GEOMETRY
+' 516.3	Three-dimensional analytic geometry
 ' Distance, Plane & Angle Operations in R^3
 ' Robust FreeBASIC version
 '=========================================================
