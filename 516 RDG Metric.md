@@ -1,5 +1,6 @@
 # RDG Metric $d_\Gamma$
-**The Metric (or Distance Function / Metric Geometry)**
+- **The Metric (or Distance Function / Metric Geometry)**
+- 516	Relational metric geometry
 
 In mathematics (and in frameworks of relational or dynamic geometry), a metric is the rule or function that assigns a non-negative real number measuring how far apart any two points (or elements) are. A set equipped with such a function is called a metric space.
 
