@@ -1,5 +1,6 @@
 /* PLATE XIX - Monstrous Moonshine & The Triadic Converse Reconstruction.js	
 512.7	Number theory, modular structures; provisional
+Originally submitted by Mike DuPont @jmikedupont2
 */
 scene 960x540 fps 30 duration 40
 background #060912
