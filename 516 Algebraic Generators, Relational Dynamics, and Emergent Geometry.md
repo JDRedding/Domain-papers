@@ -1,4 +1,5 @@
 # Algebraic Generators, Relational Dynamics, and Emergent Geometry
+- 516	Relational geometry, algebraic generation
 ## From Hamilton's Quaternions and Steinmetz's Symbolic Method to Relational Dynamic Geometry
 
 **Author:** JD Redding  
