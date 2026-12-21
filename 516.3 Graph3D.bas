@@ -1,6 +1,7 @@
 ' Graph3D.bas - 3D Function Grapher for FreeBASIC
 ' Compile: fbc Graph3D.bas
 ' Requires OpenGL support
+- 516.3	Three-dimensional mathematical graphing
 
 ' Controls
 ' Arrow keys: Rotate view
