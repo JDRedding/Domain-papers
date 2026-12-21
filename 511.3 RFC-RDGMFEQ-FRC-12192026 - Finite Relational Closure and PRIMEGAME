@@ -1,7 +1,7 @@
 # RFC-RDGMFEQ-FRC-001: Finite Relational Closure and PRIMEGAME Reconstruction
 Author: JD Redding
 Status: Draft Revision A
-Category: Mathematical / Computational Specification
+Category: 511.3 Mathematical logic, computational closure; Mathematical / Computational Specification
 Modules: RDGA, SID, PED, Q, Gamma, MFE, RDG-GM, FRACTRAN, Bounded p-adic Depth
 
 ## 1. Purpose
