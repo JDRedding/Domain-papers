@@ -1,7 +1,7 @@
 # Copernican Limit - No Location
 - No fundamental spatial origin
   
-Neither the Sun nor the barycenter is a fundamental spatial origin. Drop absolute position from input, keep relational dynamics, reconstruct location as a projection (proposed realization of the Copernican Limit, not a proof that space is nonfundamental). 
+Neither the Sun nor the barycenter is a fundamental spatial origin. Drop absolute position from input, keep relational dynamics, reconstruct location as a projection. 
 
 Types:
 ```
