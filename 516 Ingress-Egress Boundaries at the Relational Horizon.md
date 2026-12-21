@@ -1,4 +1,5 @@
 # Ingress-Egress Boundaries at the Relational Horizon
+- 516	Relational geometry, boundaries
 
 Two distinguishable boundary branches converge while their inverse derivatives diverge oppositely. The limiting point is regular in the original geometric representation but singular in the inverse-coordinate description. This demonstrates a distinction between the behavior of a representation and the continuity of the structure it describes.
 
