@@ -1,4 +1,5 @@
 # Mathematical Constants (Important)
+- 510	General mathematical reference
 
 The most important mathematical constants include π, e, the golden ratio φ, and the Euler–Mascheroni constant γ, along with many others used across geometry, calculus, number theory, and physics.
 
