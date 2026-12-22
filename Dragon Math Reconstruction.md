@@ -3,6 +3,8 @@
 - **Status:** Provisional reconstruction from Lucien V. Lavictoire (`@Master4lVl`) attributed Lean source posts and theorem statements
 - *Methodology:* Source definitions, derived mathematical results, authorial interpretations, and independent relational projections are treated as distinct evidentiary categories.
 
+## Abstract
+
 Dragon Math's surviving mathematical core is a composite scalar evaluation system built from a 45-field state, six multiplicative gates, nonlinear component functions, and weighted factors. Its reported theorems concern gate behavior and selected factor bounds. The source supports an algebraic reconstruction of $G'$ but does not independently establish recursive convergence or physical interpretation. 
 
 The appropriate historical treatment is to preserve the terminology, reconstruct the available mathematics, distinguish formal results from interpretive claims, and document unresolved evidence without prematurely dismissing or validating the broader system.
