@@ -195,8 +195,8 @@ $$
 a_{\mathrm{ref}} = 10^{-6}
 $$
 
-$$\
-hat{Z}'(s) = \vert{}\cos(480.3\pi t)\vert{}\left(\frac{10^{-6}}{a}\right)^3
+$$
+\hat{Z}'(s) = \vert{}\cos(480.3\pi t)\vert{}\left(\frac{10^{-6}}{a}\right)^3
 $$
 
 For $a \neq 0$:
