@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+  <meta name="description"
+        content="Browser Cartridge Console">
+
+  <title>Browser Cartridge Console v0.1</title>
+
+  <link rel="stylesheet" href="console.css">
+  <script src="console.js" defer></script>
+</head>
+
+<body>
+
+  <main id="bcc-console" class="console">
+
+    <header class="console-header">
+      <h1>Browser Cartridge Console</h1>
+      <p class="version">BCC v0.1</p>
+    </header>
+
+    <section id="cartridge-slot"
+             class="cartridge-slot"
+             aria-labelledby="cartridge-heading">
+
+      <h2 id="cartridge-heading">Cartridge Slot</h2>
+
+      <div class="cartridge-info">
+        <p>
+          Cartridge:
+          <strong id="cartridge-name">None</strong>
+        </p>
+
+        <p>
+          Runtime:
+          <span id="cartridge-runtime">None</span>
+        </p>
+      </div>
+
+      <div class="cartridge-controls">
+
+        <button id="insert-button" type="button">
+          Insert Cartridge
+        </button>
+
+        <button id="run-button"
+                type="button"
+                disabled>
+          Run
+        </button>
+
+        <button id="stop-button"
+                type="button"
+                disabled>
+          Stop
+        </button>
+
+        <button id="eject-button"
+                type="button"
+                disabled>
+          Eject
+        </button>
+
+      </div>
+
+    </section>
+
+    <section id="display"
+             class="console-display"
+             aria-labelledby="display-heading">
+
+      <h2 id="display-heading">Display</h2>
+
+      <div id="display-container">
+
+        <div id="console-home">
+          <p>Browser Cartridge Console Ready</p>
+          <p>Insert a cartridge to begin.</p>
+        </div>
+
+        <iframe
+          id="cartridge-frame"
+          title="Cartridge Application"
+          sandbox="allow-scripts"
+          referrerpolicy="no-referrer"
+          hidden>
+        </iframe>
+
+      </div>
+
+    </section>
+
+    <section id="console-status"
+             class="status-panel"
+             aria-labelledby="status-heading">
+
+      <h2 id="status-heading">System Status</h2>
+
+      <p>
+        State:
+        <output id="system-state">READY</output>
+      </p>
+
+      <p>
+        Message:
+        <output id="system-message"
+                role="status"
+                aria-live="polite">
+          Console initialized.
+        </output>
+      </p>
+
+    </section>
+
+    <footer class="console-footer">
+      <p>
+        Browser Cartridge Console |
+        Modular Application Platform
+      </p>
+    </footer>
+
+  </main>
+
+</body>
+</html>
