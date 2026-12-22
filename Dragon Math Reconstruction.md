@@ -196,14 +196,14 @@ a_{\mathrm{ref}} = 10^{-6}
 $$
 
 $$
-\hat{Z}'(s) = \vert{}\cos(480.3\pi t)\vert{}\left(\frac{10^{-6}}{a}\right)^3
+\hat{Z}'(s) = \left|\cos(480.3\pi t)\right|
+\left(\frac{10^{-6}}{a}\right)^3
 $$
 
 For $a \neq 0$:
 
 $$
-\hat{Z}'(s) = \left|\cos(480.3\pi t)\right|
-\left(\frac{10^{-6}}{a}\right)^3
+\vert{}\hat{Z}'(s)\vert{} \leq \left\vert{}\frac{10^{-6}}{a}\right\vert{}^3
 $$
 
 ### 4.7 Psi-S Factor
