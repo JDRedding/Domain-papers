@@ -686,7 +686,7 @@ $$
 
 $$
 S_D=
-\left\{
+\{
 \begin{aligned}
 &s\in\mathbb{R}^{39}\times\mathbb{N}^{6},\\
 &g(s)=\prod_{i=1}^{6}\chi_i(s),\\
@@ -694,7 +694,7 @@ S_D=
 &0\leq\Gamma(s),\sigma(s),\hat B(s),\tilde\Phi(s)\leq1,\\
 &\hat S(s)>0
 \end{aligned}
-\right\}
+\}
 $$
 
 These are type and invariant constraints extracted from the original definitions.
@@ -703,13 +703,13 @@ These are type and invariant constraints extracted from the original definitions
 
 $$
 I_D=
-\left\{
+\{
 \begin{aligned}
 &F(s)=\prod_{j=1}^{9}f_j(s),\\
 &W(s)=\prod_{k=1}^{3}w_k(s)^{\kappa_k},\\
 &G'(s)=g(s)\hat S(s)F(s)W(s)
 \end{aligned}
-\right\}
+\}
 $$
 
 Here $f_j$ and $w_k$ are indexed aliases for the original named factors, not replacements for their complete definitions.
@@ -889,7 +889,7 @@ $$
 $$
 
 $$
-\hat Z'(t)=|\cos(480.3\pi t)|\left(\frac{10^{-6}}{a}\right)^3
+\hat Z'(t)=|\cos(480.3\pi t)|(\frac{10^{-6}}{a})^3
 $$
 
 These permit analysis of temporal variation when the other state fields are fixed or assigned specified time-dependent trajectories.
@@ -983,7 +983,7 @@ This expression applies when subtraction is defined for the chosen representatio
 For structured mathematical artifacts, a more general residual is:
 
 $$
-R_D(x)={Diff}\left(x,{Reconstruct}({Project}(x))\right)
+R_D(x)={Diff}(x,{Reconstruct}({Project}(x)))
 $$
 
 The residual may include:
