@@ -785,6 +785,29 @@ A(s)\\
 \end{pmatrix}
 $$
 
+The PED evaluation vector $E_D(s)\in\mathbb{R}^{14}$ collects the fourteen scalar quantities evaluated from the Dragon Math state $s\in\mathcal{S}$. It preserves the individual components before their multiplicative composition into $G'(s)$.
+
+| Symbol | Definition or role |
+| --- | --- |
+| $E_D(s)$ | Fourteen-component PED evaluation vector |
+| $s$ | Dragon Math state, $s\in\mathbb{R}^{39}\times\mathbb{N}^{6}$ |
+| $g(s)$ | Product of the six natural-number gates |
+| $\hat S(s)$ | Exponential scaling factor |
+| $\Gamma(s)$ | Clipped smoothstep transition |
+| $\sigma(s)$ | Clipped sigma normalization factor |
+| $\rho(s)$ | Time-dependent exponential saturation |
+| $\hat P(s)$ | Normalized complex phasor magnitude |
+| $\hat B(s)$ | Clipped oscillatory factor |
+| $\hat Z'(s)$ | Oscillatory reference-amplitude factor |
+| $\Psi_S(s)$ | Gamma-coefficient ratio |
+| $A(s)$ | Average-amplitude parameter |
+| $\hat A(s)$ | Hyperbolic-tangent scaling factor |
+| $\tilde\Phi(s)$ | Clipped Gamma-derived normalization |
+| $\widetilde{\mathrm{DM}}(s)$ | Product of two Fix parameters divided by a state-dependent denominator |
+| $\tilde H'(s)$ | Product of balance and quality parameters |
+
+The vector is an analytical PED representation, not an additional object defined in the original Dragon Math source. Its entries remain separate until the shared composition kernel applies the original multiplication and weighted exponentiation rules.
+
 The scalar evaluation is obtained through the shared composition kernel:
 
 $$
