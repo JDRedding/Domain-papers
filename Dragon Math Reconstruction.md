@@ -373,7 +373,7 @@ $$
 \frac{\partial G'}{\partial \chi_i} = \left(\prod_{j \neq i} \chi_j\right) \hat{S}(s) F(s) W(s)
 $$
 
-This is a derived sensitivity relation, not an operation defined on the original discrete natural-number gate domain.
+This is a derived sensitivity relation, not an operation defined on the original discrete natural-number gate domain. This derivative is valid for a continuous extension holding all other state variables fixed. The original gates have natural-number types, so ordinary differentiation does not apply directly to them.
 
 ### 9.2 Logarithmic Decomposition
 
@@ -390,7 +390,7 @@ $$
 \end{aligned}
 $$
 
-This transforms multiplicative dependencies into additive contributions.
+This transforms multiplicative dependencies into additive contributions. The real powers with arbitrary exponents follow Lean's formal conventions, which should be distinguished from ordinary partially defined real exponentiation.
 
 ### 9.3 Zero-Output Conditions
 
@@ -436,6 +436,19 @@ Consequently, no universal finite upper bound for $G'$ follows from the eight re
 
 ## 10. Lower Criticism
 
+### Associated Structures 
+Label reported but did not establish parts of the supplied specification:
+
+- 93/39 duality and the reported logarithmic ratio.
+- Hourglass 93 Lattice.
+- Klein four-group V_4.
+- Seitz axis and helical phases.
+- Living Zero and residual R=0.
+- OM-I and Z=172.
+- Omega Point.
+
+### Unresolved Formalizations
+
 The principal source-integrity issues are:
 
 - The original Lean text contains transcription and hyperlink corruption.
@@ -473,7 +486,7 @@ $$
 
 Nor does the supplied artifact contain a convergence theorem for the full state. Thus, recursive coherence remains an authorial interpretation or an additional, presently undocumented mathematical construction.
 
-## 12. Historical and Mathematical Assessment
+## 12. Historical Assessment
 
 The surviving artifact supports reconstruction of:
 
