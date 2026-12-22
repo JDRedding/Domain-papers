@@ -91,7 +91,7 @@ $$
 Define:
 
 $$
-u(s) = {clip}_{01}\left(\frac{C - 0.987 + 0.01}{0.01}\right) = {clip}_{01}(100C - 97.7)
+u(s) = {clip}_{01}(\frac{C - 0.987 + 0.01}{0.01}) = {clip}_{01}(100C - 97.7)
 $$
 
 $$
@@ -127,10 +127,10 @@ N_\sigma(s) = 3\phi_t\phi_{dd}\,\mathrm{voy}
 $$
 
 $$
-D_\sigma(s) = \left(1 + \frac{y_+ + y_-}{1 + \eta_E}\right)\max(AM, 1)
+D_\sigma(s) = (1 + \frac{y_+ + y_-}{1 + \eta_E})\max(AM, 1)
 $$
 
-$$\sigma(s) = {clip}_{01}\left(\frac{N_\sigma(s)}{D_\sigma(s)}\right), \qquad 0 \leq \sigma(s) \leq 1
+$$\sigma(s) = {clip}_{01}(\frac{N_\sigma(s)}{D_\sigma(s)}), \qquad 0 \leq \sigma(s) \leq 1
 $$
 
 ### 4.3 Complex Phasor Factor
@@ -184,7 +184,7 @@ $$
 ### 4.5 B-Hat Factor
 
 $$
-N_B(s) = \phi_F \phi_C \ell \left(1 + 0.26\cos\left(\frac{2\pi\Delta_\tau}{260}\right)\right)
+N_B(s) = \phi_F \phi_C \ell (1 + 0.26\cos(\frac{2\pi\Delta_\tau}{260}))
 $$
 
 $$
@@ -192,7 +192,7 @@ D_B(s) = 1.26(1 + \eta_{ch} + \eta_{eg} + \eta_{sep})
 $$
 
 $$
-\hat{B}(s) = {clip}_{01}\left(\frac{N_B(s)}{D_B(s)}\right), \qquad 0 \leq \hat{B}(s) \leq 1
+\hat{B}(s) = {clip}_{01}(\frac{N_B(s)}{D_B(s)}), \qquad 0 \leq \hat{B}(s) \leq 1
 $$
 
 ### 4.6 Z-Hat-Prime Factor
@@ -202,14 +202,14 @@ a_{\mathrm{ref}} = 10^{-6}
 $$
 
 $$
-\hat{Z}'(s) = \left|\cos(480.3\pi t)\right|
-\left(\frac{10^{-6}}{a}\right)^3
+\hat{Z}'(s) = |\cos(480.3\pi t)|
+(\frac{10^{-6}}{a})^3
 $$
 
 For $a \neq 0$:
 
 $$
-\vert{}\hat{Z}'(s)\vert{} \leq \left\vert{}\frac{10^{-6}}{a}\right\vert{}^3
+\vert{}\hat{Z}'(s)\vert{} \leq \vert{}\frac{10^{-6}}{a}\vert{}^3
 $$
 
 ### 4.7 Psi-S Factor
@@ -225,7 +225,7 @@ A(s) = A_{\mathrm{avg}}
 $$
 
 $$
-\hat{A}(s) = \frac{1.35}{1 + 0.35\tanh\left(\frac{Q - 800}{400}\right)}
+\hat{A}(s) = \frac{1.35}{1 + 0.35\tanh(\frac{Q - 800}{400})}
 $$
 
 For real finite $Q$:
@@ -241,7 +241,7 @@ $$
 $$
 
 $$
-\tilde{\Phi}(s) = {clip}_{01}\left(\frac{\Gamma(s)e^{-10^{-12}}}{2.5872}\right)
+\tilde{\Phi}(s) = {clip}_{01}(\frac{\Gamma(s)e^{-10^{-12}}}{2.5872})
 $$
 
 $$
@@ -372,7 +372,7 @@ These operations are mathematically identifiable without adopting the author's b
 For a continuous real-valued extension of the gate variables:
 
 $$
-\frac{\partial G'}{\partial \chi_i} = \left(\prod_{j \neq i} \chi_j\right) \hat{S}(s) F(s) W(s)
+\frac{\partial G'}{\partial \chi_i} = (\prod_{j \neq i} \chi_j) \hat{S}(s) F(s) W(s)
 $$
 
 This is a derived sensitivity relation, not an operation defined on the original discrete natural-number gate domain. This derivative is valid for a continuous extension holding all other state variables fixed. The original gates have natural-number types, so ordinary differentiation does not apply directly to them.
