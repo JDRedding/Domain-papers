@@ -1,1 +1,10 @@
-
+{
+  "format": "bcc-cartridge",
+  "formatVersion": "0.1",
+  "id": "example.hello",
+  "name": "Hello World",
+  "runtime": "web",
+  "entry": "index.html",
+  "apiVersion": "0.1",
+  "capabilities": []
+}
