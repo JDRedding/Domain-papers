@@ -202,7 +202,8 @@ $$
 For $a \neq 0$:
 
 $$
-\vert{}\hat{Z}'(s)\vert{} \leq \left\vert{}\frac{10^{-6}}{a}\right\vert{}^3
+\hat{Z}'(s) = \left|\cos(480.3\pi t)\right|
+\left(\frac{10^{-6}}{a}\right)^3
 $$
 
 ### 4.7 Psi-S Factor
