@@ -214,7 +214,8 @@ $$
 ### 4.8 A and A-Hat Factors
 
 $$
-A(s) = A_{\mathrm{avg}}$$
+A(s) = A_{\mathrm{avg}}
+$$
 
 $$
 \hat{A}(s) = \frac{1.35}{1 + 0.35\tanh\left(\frac{Q - 800}{400}\right)}
