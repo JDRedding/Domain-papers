@@ -437,7 +437,7 @@ Consequently, no universal finite upper bound for $G'$ follows from the eight re
 ## 10. Lower Criticism
 
 ### Associated Structures 
-Label reported but did not establish parts of the supplied specification:
+The following structures are reported in associated material but are not established as components of the supplied Lean specification:"
 
 - 93/39 duality and the reported logarithmic ratio.
 - Hourglass 93 Lattice.
