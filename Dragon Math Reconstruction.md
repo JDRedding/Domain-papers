@@ -61,9 +61,9 @@ $$
 ### Real-Valued Fields
 
 ```text
-t, C, Q, y_plus, y_minus, voy, phi_t, phi_dd, AM, eta_E, a_P, I_amp, S, phi_T, phi_A, arg_d, phi_F, phi_C, ell,
-eta_ch, eta_eg, eta_sep, Delta_tau, a, gamma, gamma_f, b, A_avg, eta_plus, eta_minus, Fix_AAP, Fix_ADeltaP,
-M, E, D3, Bal, QL, kappa_Phi, kappa_DM, kappa_heart
+t, C, Q, y_plus, y_minus, voy, phi_t, phi_dd, AM, eta_E, a_P, I_amp, S, phi_T, phi_A, arg_d, 
+phi_F, phi_C, ell, eta_ch, eta_eg, eta_sep, Delta_tau, a, gamma, gamma_f, b, A_avg, eta_plus, 
+eta_minus, Fix_AAP, Fix_ADeltaP, M, E, D3, Bal, QL, kappa_Phi, kappa_DM, kappa_heart
 ```
 
 ### Natural-Number Gates
