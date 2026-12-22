@@ -493,11 +493,13 @@ The mathematical reconstruction does not establish the author's broader physical
 - Lavictoire, Lucien V. *Expanded Lean source and gate theorems*. [Expanded specification](https://x.com/Master4lVl/status/2133107241226063882)
 - Lavictoire, Lucien V. *Eight Dragon Math theorem summary*.  [Eight-theorem](https://x.com/Master4lVl/status/2133114613772214369)
 
-## Appendix A: RDG-MFE-Q Relational Reconstruction
+## Appendix: RDG-MFE-Q Relational Reconstruction
+[TBD]
 
 Independently translate the mathematical structure into RDGA, SID, PED, Q, and supported MFE representations. Distinguish derived relationships from the author's original definitions.
 
-### Appendix B: Mathematical Interoperability
+## Appendix: Mathematical Interoperability
+[TBD]
 
 Test import, semantic preservation, round-trip reconstruction, and export through RDGA. For a supported artifact $x$:
 
@@ -505,6 +507,292 @@ $$
 R(E(x)) \equiv x
 $$
 
-where $E$ is extraction, $R$ is reconstruction, and $\equiv$ is an explicitly defined preservation relation.
+where $E$ is extraction, $R$ is reconstruction, and $\equiv$ is an explicitly defined preservation relation. The interoperability experiment is independent of author participation or adoption and does not imply that all mathematical systems are automatically translatable.
 
-The interoperability experiment is independent of author participation or adoption and does not imply that all mathematical systems are automatically translatable.
+
+
+
+
+## Appendix: Condensed Formulas and Notation
+
+```text
+DRAGON MATH FORMULAS AND NOTATION
+
+1. MATHEMATICAL TYPES AND STATE
+
+R = real numbers
+Cplx = complex numbers
+N = natural numbers, including zero
+s : State
+State = R^39 x N^6
+G' : State -> R
+i^2 = -1
+pi = circle constant
+exp(x) = e^x
+|x| = absolute value or complex modulus
+max(a,b), min(a,b) = maximum and minimum
+tanh(x) = hyperbolic tangent
+
+Real state fields (39):
+t,C,Q,y_plus,y_minus,voy,phi_t,phi_dd,AM,eta_E,
+a_P,I_amp,S,phi_T,phi_A,arg_d,phi_F,phi_C,ell,
+eta_ch,eta_eg,eta_sep,Delta_tau,a,gamma,gamma_f,
+b,A_avg,eta_plus,eta_minus,Fix_AAP,Fix_ADeltaP,
+M,E,D3,Bal,QL,kappa_Phi,kappa_DM,kappa_heart
+
+Natural-number gates (6):
+chi_L,chi_Delta,chi_W,chi_TL_plus,chi_93_plus,chi_core
+
+All real fields are unrestricted in the posted State type.
+Names are preserved; physical meanings are not fully specified.
+
+2. CLIPPING AND SMOOTHSTEP
+
+clip01(x) = max(0,min(1,x))
+0 <= clip01(x) <= 1
+
+f(x) = x^2(3-2x) = 3x^2-2x^3
+f'(x) = 6x(1-x)
+1-f(x) = (1-x)^2(1+2x)
+
+u(s) = clip01((C-0.987+0.01)/0.01)
+     = clip01(100C-97.7)
+
+Gamma(s) = u(s)^2(3-2u(s))
+0 <= Gamma(s) <= 1
+
+Gamma(s) = 0 when C <= 0.977
+Gamma(s) = 1 when C >= 0.987
+
+3. SIGMA FACTOR
+
+N_sigma = 3*phi_t*phi_dd*voy
+
+D_sigma = (1+(y_plus+y_minus)/(1+eta_E))
+          *max(AM,1)
+
+sigma(s) = clip01(N_sigma/D_sigma)
+0 <= sigma(s) <= 1
+
+4. COMPLEX PHASOR FACTOR
+
+f_S = 783/100 = 7.83
+
+theta_1 = 2*pi*f_S*t+phi_T
+theta_2 = phi_A
+theta_3 = arg_d
+r = I_amp*exp(-S)
+
+Z_P = exp(i*theta_1)
+      +a_P*exp(i*theta_2)
+      +r*exp(i*theta_3)
+
+P_hat(s) = |Z_P|/27
+
+Derived:
+729*P_hat(s)^2 =
+  1+a_P^2+r^2
+  +2*a_P*cos(theta_1-theta_2)
+  +2*r*cos(theta_1-theta_3)
+  +2*a_P*r*cos(theta_2-theta_3)
+
+0 <= P_hat(s)
+P_hat(s) <= (1+|a_P|+|I_amp|*exp(-S))/27
+
+5. RHO FACTOR
+
+rho(s) = 1-exp(-0.05*t)
+
+d(rho)/dt = 0.05*exp(-0.05*t)
+
+For t >= 0:
+rho(0) = 0
+0 <= rho(t) < 1
+lim[t->infinity] rho(t) = 1
+
+6. B-HAT FACTOR
+
+a_Tz = 0.26
+
+N_B = phi_F*phi_C*ell
+      *(1+0.26*cos(2*pi*Delta_tau/260))
+
+D_B = (1+eta_ch+eta_eg+eta_sep)*1.26
+
+B_hat(s) = clip01(N_B/D_B)
+0 <= B_hat(s) <= 1
+
+7. Z-HAT-PRIME FACTOR
+
+a_ref = 10^(-6)
+
+Z_hat_prime(s) =
+  |cos(pi*(528-47.7)*t)|*(a_ref/a)^3
+
+Z_hat_prime(s) =
+  |cos(480.3*pi*t)|*(10^(-6)/a)^3
+
+For a != 0:
+|Z_hat_prime(s)| <= |10^(-6)/a|^3
+
+8. PSI-S FACTOR
+
+Psi_S(s) = gamma*gamma_f/(1+b)
+
+9. A AND A-HAT FACTORS
+
+A(s) = A_avg
+
+A_hat(s) =
+  1.35/(1+0.35*tanh((Q-800)/400))
+
+1 < A_hat(s) < 27/13
+
+10. PHI-TILDE FACTOR
+
+Phi_max = 1.12*2.31 = 2.5872
+
+Phi_tilde(s) =
+  clip01(Gamma(s)*exp(-10^(-12))/Phi_max)
+
+0 <= Phi_tilde(s)
+Phi_tilde(s) <= exp(-10^(-12))/2.5872 < 1
+
+11. DM-TILDE FACTOR
+
+DM_tilde(s) =
+  Fix_AAP*Fix_ADeltaP/(1+M+E+D3)
+
+12. H-TILDE-PRIME FACTOR
+
+H_tilde_prime(s) = Bal*QL
+
+13. S-HAT FACTOR
+
+S_hat(s) = exp(eta_plus+eta_minus-8)
+S_hat(s) > 0
+
+d(S_hat)/d(eta_plus) = S_hat
+d(S_hat)/d(eta_minus) = S_hat
+
+14. SIX-GATE SYSTEM
+
+chi_i : N
+
+g(s) =
+  chi_L*chi_Delta*chi_W
+  *chi_TL_plus*chi_93_plus*chi_core
+
+g(s) = 0 iff at least one chi_i = 0
+g(s) > 0 iff every chi_i > 0
+g(s) != 0 iff every chi_i != 0
+
+15. COMPLETE SUPER-EQUATION
+
+F(s) =
+  Gamma(s)*sigma(s)*rho(s)*P_hat(s)
+  *B_hat(s)*Z_hat_prime(s)*Psi_S(s)
+  *A(s)*A_hat(s)
+
+W(s) =
+  Phi_tilde(s)^kappa_Phi
+  *DM_tilde(s)^kappa_DM
+  *H_tilde_prime(s)^kappa_heart
+
+Original conditional definition:
+
+G'(s) = 0                          if g(s) = 0
+G'(s) = g(s)*S_hat(s)*F(s)*W(s)   otherwise
+
+Derived equivalent form under Lean's totalized
+real operations:
+
+G'(s) = g(s)*S_hat(s)*F(s)*W(s)
+
+16. EIGHT REPORTED THEOREMS
+
+Gate theorems (proof scripts supplied):
+
+1. gate_zero
+   g(s)=0 => G'(s)=0
+
+2. gate_one_zero
+   (exists i: chi_i=0) => g(s)=0
+
+3. gate_positive
+   (forall i: chi_i>0) => g(s)>0
+
+4. gate_nonzero
+   g(s)!=0 => (forall i: chi_i!=0)
+
+Bound theorems (reported; scripts not supplied):
+
+5. Gamma_bounds
+   0 <= Gamma(s) <= 1
+
+6. sigmaFactor_bounds
+   0 <= sigma(s) <= 1
+
+7. B_hat_bounds
+   0 <= B_hat(s) <= 1
+
+8. Phi_tilde_bounds
+   0 <= Phi_tilde(s) <= 1
+
+17. ADDITIONAL DERIVED RELATIONS
+
+For positive gates, extend chi_i to real variables
+for continuous sensitivity analysis:
+
+dG'/d(chi_i) =
+  (product of chi_j for j!=i)*S_hat(s)*F(s)*W(s)
+
+For strictly positive factors and G'(s)>0:
+
+ln(G') =
+  sum_i ln(chi_i)
+  +ln(S_hat)
+  +ln(Gamma)+ln(sigma)+ln(rho)+ln(P_hat)
+  +ln(B_hat)+ln(Z_hat_prime)+ln(Psi_S)
+  +ln(A)+ln(A_hat)
+  +kappa_Phi*ln(Phi_tilde)
+  +kappa_DM*ln(DM_tilde)
+  +kappa_heart*ln(H_tilde_prime)
+
+Zero-output implications:
+
+g(s)=0 => G'(s)=0
+rho(s)=0 => G'(s)=0
+t=0 => rho(s)=0 => G'(s)=0
+
+The converse G'(s)=0 => g(s)=0 is not valid
+without additional restrictions.
+
+18. MATHEMATICAL AND SOURCE LIMITATIONS
+
+The artifact defines:
+G' : State -> R
+
+It does not supply a state-transition operator:
+T : State -> State
+s_(n+1) = T(s_n)
+
+Therefore, recursive state convergence is not
+established by the supplied gate proofs.
+
+The State type imposes no positivity or physical
+unit constraints on its real-valued fields.
+
+Lean's real division and exponentiation use
+formal conventions that may differ from ordinary
+partial real-number formulas.
+
+Four gate proof scripts were supplied.
+Four factor-bound theorems were reported.
+Independent Lean compilation was not performed.
+
+The equations above preserve the source's
+mathematical construction. Simplifications,
+bounds, derivatives, and sensitivity relations
+are derived analyses, not authorial claims.
+```
