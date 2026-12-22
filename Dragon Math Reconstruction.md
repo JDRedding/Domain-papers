@@ -631,7 +631,7 @@ The principal operators include:
 
 $$
 \mathcal{O}=
-\{+,-,\times,\div,\exp,\cos,\tanh,\max,\min,|\cdot|,\operatorname{pow}\}
+\{+,-,\times,\div,\exp,\cos,\tanh,\max,\min,|\cdot|,{pow}\}
 $$
 
 The source's expression tree contains complex exponentials and a complex norm, so the intermediate representation must preserve complex-valued subexpressions even though $G'$ is real-valued.
@@ -649,7 +649,7 @@ $$
 A compact relational expression is:
 
 $$
-\mathcal{R}_D(s)=\operatorname{Compose}_{\times}(g(s),\hat S(s),F(s),W(s))
+\mathcal{R}_D(s)={Compose}_{\times}(g(s),\hat S(s),F(s),W(s))
 $$
 
 This expression is an RDGA projection of the source's multiplicative structure, not a replacement definition.
@@ -679,7 +679,7 @@ SID separates structural invariants, relational couplings, and composition while
 Define:
 
 $$
-\operatorname{SID}(G')=(S_D,I_D,D_D)
+{SID}(G')=(S_D,I_D,D_D)
 $$
 
 #### S: Structural Slice
@@ -719,7 +719,7 @@ Here $f_j$ and $w_k$ are indexed aliases for the original named factors, not rep
 The shared reconstruction kernel is:
 
 $$
-D_D(s)=\operatorname{Compose}_{\times}(g(s),\hat S(s),F(s),W(s))
+D_D(s)={Compose}_{\times}(g(s),\hat S(s),F(s),W(s))
 $$
 
 The term *dynamic* in the SID/PED architecture denotes the shared executable composition kernel. It does not establish that Dragon Math supplies an autonomous state-evolution law.
@@ -729,7 +729,7 @@ For a lossless decomposition, $D_D$ must retain the original expression tree, fi
 The reconstructed equation is:
 
 $$
-\operatorname{Recompose}(S_D,I_D,D_D)(s)=G'(s)
+{Recompose}(S_D,I_D,D_D)(s)=G'(s)
 $$
 
 This is a target preservation identity for the complete decomposition. The compact equations above expose the structural slices but are not, by themselves, a fully implemented lossless compiler.
@@ -741,13 +741,13 @@ PED provides a complementary view of the same mathematical construction.
 Define:
 
 $$
-\operatorname{PED}(G')=(P_D,E_D,D_D)
+{PED}(G')=(P_D,E_D,D_D)
 $$
 
 with the shared composition kernel:
 
 $$
-\operatorname{SID}.D_D=\operatorname{PED}.D_D
+{SID}.D_D={PED}.D_D
 $$
 
 #### P: Power/Influence Parameters
@@ -975,7 +975,7 @@ Not every source distinction is necessarily preserved by a simplified relational
 Define a reconstruction residual:
 
 $$
-R_D(x)=x-\operatorname{Reconstruct}(\operatorname{Project}(x))
+R_D(x)=x-{Reconstruct}({Project}(x))
 $$
 
 This expression applies when subtraction is defined for the chosen representation.
@@ -983,7 +983,7 @@ This expression applies when subtraction is defined for the chosen representatio
 For structured mathematical artifacts, a more general residual is:
 
 $$
-R_D(x)=\operatorname{Diff}\left(x,\operatorname{Reconstruct}(\operatorname{Project}(x))\right)
+R_D(x)={Diff}\left(x,{Reconstruct}({Project}(x))\right)
 $$
 
 The residual may include:
