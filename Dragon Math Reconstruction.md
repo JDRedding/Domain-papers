@@ -422,6 +422,10 @@ $$
 0 \leq \Gamma, \sigma, \hat{B}, \tilde{\Phi} \leq 1
 $$
 
+$$
+0 \leq \Gamma(s),\sigma(s),\hat{B}(s),\tilde{\Phi}(s) \leq 1
+$$
+
 Other factors, including $\hat{S}$, $\Psi_S$, $\widetilde{\mathrm{DM}}$ (truncated as $\widetilde{\cdot}$ in the source), and $\tilde{H}'$, are not universally bounded by the declared state type.
 
 Consequently, no universal finite upper bound for $G'$ follows from the eight reported theorems alone.
@@ -443,7 +447,7 @@ These are limits of source reconstruction, not automatic mathematical refutation
 
 ### Authorial Interpretation
 
-The author associates Dragon Math with recursive coherence, harmonic integration, fail-safe control, and broader speculative physical or philosophical concepts.
+The associated Dragon Math is linked with recursive coherence, harmonic integration, fail-safe control, and broader speculative physical or philosophical concepts.
 
 ### Mathematical Construction
 
@@ -477,7 +481,7 @@ The surviving artifact supports reconstruction of:
 - Four supplied gate proof scripts.
 - Four additional reported bound theorems.
 
-Its most significant structural distinction is between gate admissibility, numerical amplification, normalization, and scalar evaluation. The mathematical reconstruction does not establish the author's broader physical or metaphysical claims, but those claims should remain documented as part of the system's historical interpretation.
+Its most significant structural distinction is between gate admissibility, numerical amplification, normalization, and scalar evaluation. The mathematical reconstruction does not establish the broader physical or metaphysical claims, but those claims should remain documented as part of the system's historical interpretation.
 
 ## 13. Future Work 
 *Outstanding Questions*
