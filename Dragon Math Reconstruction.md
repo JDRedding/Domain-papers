@@ -929,8 +929,7 @@ This is a derived chain-rule relationship, not an author-supplied dynamical law.
 On intervals where all multiplicative factors are positive:
 
 $$
-\frac{1}{G'}\frac{dG'}{dt}
-=
+\frac{1}{G'}\frac{dG'}{dt} =
 \frac{d}{dt}\ln G'
 $$
 
