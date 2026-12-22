@@ -1064,17 +1064,100 @@ The relational reconstruction identifies five principal results.
 
 5. **A structural translation is feasible in principle.** The source contains typed mathematical expressions suitable for RDGA representation, but exact round-trip preservation remains an implementation and verification objective.
 
-
 ## Appendix: Mathematical Interoperability
-[TBD]
+**Status:** Proposed RDGA interoperability specification  
+**Source system:** Dragon Math, Lucien V. Lavictoire  
 
-Test import, semantic preservation, round-trip reconstruction, and export through RDGA. For a supported artifact $x$:
+RDGA interoperability does not require Lavictoire to adopt RDG-MFE-Q or participate in the translation. The same interface methodology is intended for established mathematical disciplines, specialized frameworks, and independently developed personal systems. **The objective is reversible mathematical representation, not mathematical unification by interpretation.** This appendix specifies a proposed interface and its verification criteria. It does not claim that a complete executable translator or verified round-trip implementation already exists.
+
+### B.1. Purpose
+
+Mathematical interoperability allows independently developed systems to exchange mathematical structures without requiring shared terminology, interpretation, governance, or author participation. Dragon Math serves as a test case for importing an external mathematical construction into RDGA, preserving its structure, and reconstructing it through a reversible interface.
+
+### B.2. Translation Architecture
+
+```text
+Dragon Math / Lean
+       |
+       v
+Source Extraction
+       |
+       v
+RDGA (Canonical IR)
+       |
+       v
+SID / PED
+       |
+       v
+Q Admissibility
+       |
+       v
+Reconstruction / Export
+       |
+       v
+Dragon Math / Lean
+```
+
+The interface preserves:
+
+- Mathematical types, variables, and constants.
+- Operators, equations, and expression dependencies.
+- Constraints, invariants, and theorem statements.
+- Original notation and source attribution.
+- Exceptional-value and evaluation semantics.
+
+### B.3. Formal Interface
+
+Let:
+
+- $\mathcal{A}_D$: supported Dragon Math artifacts.
+- $\mathcal{R}$: RDGA intermediate representations.
+- $E_D:\mathcal{A}_D\to\mathcal{R}$: extraction.
+- $R_D:\mathcal{R}\to\mathcal{A}_D$: reconstruction.
+- $\equiv_D$: declared source-equivalence relation.
+
+The required round-trip property is:
 
 $$
-R(E(x)) \equiv x
+R_D(E_D(x))\equiv_D x
 $$
 
-where $E$ is extraction, $R$ is reconstruction, and $\equiv$ is an explicitly defined preservation relation. The interoperability experiment is independent of author participation or adoption and does not imply that all mathematical systems are automatically translatable.
+For translation between supported systems $A$ and $B$:
+
+$$
+T_{A\to B}=R_B\circ E_A
+$$
+
+This translation is defined only where the target reconstruction supports the source structure.
+
+### B.4. Preservation and Verification
+
+Interoperability is evaluated through:
+
+1. **Structural fidelity:** Preservation of types, operators, and dependencies.
+2. **Semantic fidelity:** Preservation of mathematical meaning and evaluation behavior.
+3. **Round-trip fidelity:** Reconstruction equivalent to the source.
+4. **Proof fidelity:** Preservation or re-verification of formal theorem statements.
+5. **Residual accounting:** Explicit identification of unsupported or lost information.
+
+For a chosen projection $P$ and reconstruction $R$:
+
+$$
+{Residual}(x)=
+{Diff}(x,R(P(x)))
+$$
+
+A zero numerical residual alone does not establish structural or semantic equivalence.
+
+### B.5. Dragon Math Test Case
+
+The initial interoperability target is:
+
+$$
+G'(s)=g(s)\hat S(s)F(s)W(s)
+$$
+
+The test must preserve the 45-field state, six natural-number gates, nonlinear component definitions, weighted factors, conditional gate behavior, and eight reported theorem statements. The four supplied gate proof scripts and four reported bound claims must retain their distinct verification statuses.
 
 ## Appendix: Condensed Formulas and Notation
 
