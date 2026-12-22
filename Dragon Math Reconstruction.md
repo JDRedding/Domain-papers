@@ -275,7 +275,11 @@ $$
 Since every gate belongs to $\mathbb{N}$:
 
 $$
-\begin{aligned} g(s) = 0 &\iff \exists i : \chi_i = 0 \\ g(s) > 0 &\iff \forall i : \chi_i > 0 \\ g(s) \neq 0 &\iff \forall i : \chi_i \neq 0 \end{aligned}
+\begin{aligned}
+g(s)=0 &\iff \exists i:\chi_i=0\\
+g(s)>0 &\iff \forall i:\chi_i>0\\
+g(s)\neq0 &\iff \forall i:\chi_i\neq0
+\end{aligned}
 $$
 
 The gates provide both zero suppression and numerical scaling. For example:
