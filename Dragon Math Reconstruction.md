@@ -519,9 +519,552 @@ Its most significant structural distinction is between gate admissibility, numer
 - Lavictoire, Lucien V. *Eight Dragon Math theorem summary*.  [Eight-theorem](https://x.com/Master4lVl/status/2133114613772214369)
 
 ## Appendix: RDG-MFE-Q Relational Reconstruction
-[TBD]
+**Status:** Independent relational interpretation and mathematical reconstruction  
+**Analytical framework:** RDG-MFE-Q, JD Redding  
+**Scope:** RDGA, SID, PED, Q, and conditional MFE projections
 
-Independently translate the mathematical structure into RDGA, SID, PED, Q, and supported MFE representations. Distinguish derived relationships from the author's original definitions.
+Dragon Math's formal core can be interpreted relationally as a typed dependency structure whose evaluated output is controlled by multiplicative gates, nonlinear component functions, exponential scaling, and weighted factors.
+
+The RDG-MFE-Q projection distinguishes structural invariants, interaction dependencies, evaluation parameters, admissibility conditions, and possible dynamical extensions. Its most significant insight is the separation of gate admissibility from numerical scaling and from the broader conditions determining the composite output. This interpretation neither replaces Lavictoire's original construction nor validates its associated physical or philosophical claims. The original mathematics remains the reference artifact. RDG-MFE-Q supplies an additional analytical representation. A separate interoperability appendix can investigate whether these representations can be imported, reconstructed, and exported through RDGA with explicitly verified preservation properties.
+
+### A.1. Purpose and Method
+
+This appendix examines the mathematical relationships encoded in Dragon Math through RDG-MFE-Q. It does not replace the original system, attribute RDG terminology to Lavictoire, or presume agreement between the frameworks.
+
+The analysis proceeds through:
+
+1. Preservation of the original mathematical construction.
+2. Extraction of objects, relations, constraints, and dependencies.
+3. Representation in RDGA.
+4. Structural decomposition through SID.
+5. Parameter and evaluation decomposition through PED.
+6. Q admissibility analysis.
+7. Conditional MFE dynamical projection.
+8. Reconstruction, residual accounting, and comparative interpretation.
+
+The objective is to distinguish what the mathematical artifact constructs from what its author calls or interprets that construction to be.
+
+### A.2. Original Mathematical Artifact
+
+Let the Dragon Math state space be:
+
+$$
+\mathcal{S}=\mathbb{R}^{39}\times\mathbb{N}^{6}
+$$
+
+The six natural-number gates define:
+
+$$
+g(s)=\prod_{i=1}^{6}\chi_i(s)
+$$
+
+The nine-factor product is:
+
+$$
+F(s)=\Gamma(s)\sigma(s)\rho(s)\hat{P}(s)\hat{B}(s)\hat{Z}'(s)\Psi_S(s)A(s)\hat{A}(s)
+$$
+
+The weighted product is:
+
+$$
+W(s)=\tilde{\Phi}(s)^{\kappa_\Phi}\widetilde{\mathrm{DM}}(s)^{\kappa_{\mathrm{DM}}}\tilde{H}'(s)^{\kappa_{\mathrm{heart}}}
+$$
+
+The original super-equation is:
+
+$$
+G'(s)=
+\begin{cases}
+0,&g(s)=0\\
+g(s)\hat{S}(s)F(s)W(s),&g(s)\neq0
+\end{cases}
+$$
+
+Under the totalized real arithmetic of the supplied Lean construction, its algebraic recomposition is:
+
+$$
+G'(s)=g(s)\hat{S}(s)F(s)W(s)
+$$
+
+These equations constitute the source-preserving reference for all subsequent projections.
+
+### A.3. Types and Relational Notation
+
+| Symbol | Type | Meaning |
+| --- | --- | --- |
+| $\mathcal{S}$ | $\mathbb{R}^{39}\times\mathbb{N}^6$ | Original state space |
+| $s$ | $\mathcal{S}$ | State |
+| $\chi_i$ | $\mathcal{S}\to\mathbb{N}$ | Gate projection |
+| $g$ | $\mathcal{S}\to\mathbb{N}$ | Combined gate product |
+| $F,W,\hat S$ | $\mathcal{S}\to\mathbb{R}$ | Composite factors |
+| $G'$ | $\mathcal{S}\to\mathbb{R}$ | Original scalar evaluation |
+| $\mathcal{R}_D$ | Relational structure | RDGA representation of Dragon Math |
+| $S_D,I_D,D_D$ | Structural components | SID decomposition |
+| $P_D,E_D,D_D$ | Evaluation components | PED decomposition |
+| $Q_D$ | $\mathcal{S}\to\{0,1\}$ | Derived gate-admissibility predicate |
+| $\Xi$ | Signature transformation | Proposed representation interface |
+| $\Gamma_{\mathrm{cg}}$ | Coarse-graining map | Optional, not supplied by Dragon Math |
+| $T$ | $\mathcal{S}\to\mathcal{S}$ | Optional state-transition map |
+| $R_D$ | Residual representation | Information not preserved by a selected projection |
+
+Subscript $D$ denotes Dragon Math in this appendix. It does not denote a new primitive of Lavictoire's original system.
+
+### A.4. RDGA: Relational Algebraic Representation
+
+The source defines a collection of typed quantities and their mathematical dependencies.
+
+We extract:
+
+$$
+\mathcal{R}_D=(V,\mathcal{E},\mathcal{O},\mathcal{C},\tau)
+$$
+
+where:
+
+- $V$ is the set of state fields and derived mathematical objects.
+- $\mathcal{E}$ is the set of dependency relations.
+- $\mathcal{O}$ contains mathematical operators.
+- $\mathcal{C}$ contains domain constraints and established invariants.
+- $\tau$ assigns mathematical types.
+
+The principal operators include:
+
+$$
+\mathcal{O}=
+\{+,-,\times,\div,\exp,\cos,\tanh,\max,\min,|\cdot|,\operatorname{pow}\}
+$$
+
+The source's expression tree contains complex exponentials and a complex norm, so the intermediate representation must preserve complex-valued subexpressions even though $G'$ is real-valued.
+
+The principal dependency relationships are:
+
+$$
+s\longmapsto(g(s),F(s),W(s),\hat S(s))
+$$
+
+$$
+(g,F,W,\hat S)\longmapsto G'
+$$
+
+A compact relational expression is:
+
+$$
+\mathcal{R}_D(s)=\operatorname{Compose}_{\times}(g(s),\hat S(s),F(s),W(s))
+$$
+
+This expression is an RDGA projection of the source's multiplicative structure, not a replacement definition.
+
+#### Structural invariants
+
+The supplied gate theorems yield:
+
+$$
+g(s)=0\Rightarrow G'(s)=0
+$$
+
+$$
+g(s)=0\iff\exists i:\chi_i(s)=0
+$$
+
+$$
+g(s)>0\iff\forall i:\chi_i(s)>0
+$$
+
+These invariants are retained as explicit constraints of the relational representation.
+
+### A.5. SID: Structural Decomposition
+
+SID separates structural invariants, relational couplings, and composition while preserving the information needed for reconstruction.
+
+Define:
+
+$$
+\operatorname{SID}(G')=(S_D,I_D,D_D)
+$$
+
+#### S: Structural Slice
+
+$$
+S_D=
+\left\{
+\begin{aligned}
+&s\in\mathbb{R}^{39}\times\mathbb{N}^{6},\\
+&g(s)=\prod_{i=1}^{6}\chi_i(s),\\
+&g(s)=0\iff\exists i:\chi_i(s)=0,\\
+&0\leq\Gamma(s),\sigma(s),\hat B(s),\tilde\Phi(s)\leq1,\\
+&\hat S(s)>0
+\end{aligned}
+\right\}
+$$
+
+These are type and invariant constraints extracted from the original definitions.
+
+#### I: Interaction Slice
+
+$$
+I_D=
+\left\{
+\begin{aligned}
+&F(s)=\prod_{j=1}^{9}f_j(s),\\
+&W(s)=\prod_{k=1}^{3}w_k(s)^{\kappa_k},\\
+&G'(s)=g(s)\hat S(s)F(s)W(s)
+\end{aligned}
+\right\}
+$$
+
+Here $f_j$ and $w_k$ are indexed aliases for the original named factors, not replacements for their complete definitions.
+
+#### D: Dynamic/Composition Slice
+
+The shared reconstruction kernel is:
+
+$$
+D_D(s)=\operatorname{Compose}_{\times}(g(s),\hat S(s),F(s),W(s))
+$$
+
+The term *dynamic* in the SID/PED architecture denotes the shared executable composition kernel. It does not establish that Dragon Math supplies an autonomous state-evolution law.
+
+For a lossless decomposition, $D_D$ must retain the original expression tree, field references, constants, casts, operator semantics, and the source conditional.
+
+The reconstructed equation is:
+
+$$
+\operatorname{Recompose}(S_D,I_D,D_D)(s)=G'(s)
+$$
+
+This is a target preservation identity for the complete decomposition. The compact equations above expose the structural slices but are not, by themselves, a fully implemented lossless compiler.
+
+### A.6. PED: Parameter and Evaluation Decomposition
+
+PED provides a complementary view of the same mathematical construction.
+
+Define:
+
+$$
+\operatorname{PED}(G')=(P_D,E_D,D_D)
+$$
+
+with the shared composition kernel:
+
+$$
+\operatorname{SID}.D_D=\operatorname{PED}.D_D
+$$
+
+#### P: Power/Influence Parameters
+
+The influence parameters include:
+
+- The six gate values $\chi_i$.
+- The real-valued state parameters.
+- The weighting exponents $\kappa_\Phi,\kappa_{\mathrm{DM}},\kappa_{\mathrm{heart}}$.
+- The constants embedded in component functions.
+
+Their mathematical roles are not identical. Gates provide multiplicative scaling, phase parameters influence complex interference, and exponents determine weighted sensitivity.
+
+#### E: Evaluation Slice
+
+Define the evaluated factor vector:
+
+$$
+E_D(s)=
+\begin{pmatrix}
+g(s)\\
+\hat S(s)\\
+\Gamma(s)\\
+\sigma(s)\\
+\rho(s)\\
+\hat P(s)\\
+\hat B(s)\\
+\hat Z'(s)\\
+\Psi_S(s)\\
+A(s)\\
+\hat A(s)\\
+\tilde\Phi(s)\\
+\widetilde{\mathrm{DM}}(s)\\
+\tilde H'(s)
+\end{pmatrix}
+$$
+
+The scalar evaluation is obtained through the shared composition kernel:
+
+$$
+G'(s)=D_D(P_D,E_D(s))
+$$
+
+Here $D_D$ includes the required exponentiation and multiplication rules.
+
+The evaluation vector alone is not sufficient for exact reconstruction of the original source. The operator tree and parameter dependencies must also be retained.
+
+### A.7. Q: Admissibility and Numerical Scaling
+
+The original gate product combines two distinguishable operations:
+
+1. Whether all gates are nonzero.
+2. The numerical scaling produced by their values.
+
+Define a derived admissibility predicate:
+
+$$
+Q_D(s)=
+\begin{cases}
+1,&g(s)>0\\
+0,&g(s)=0
+\end{cases}
+$$
+
+For natural-number gates:
+
+$$
+Q_D(s)=1\iff\forall i:\chi_i(s)>0
+$$
+
+The original equation can then be written:
+
+$$
+G'(s)=Q_D(s)g(s)\hat S(s)F(s)W(s)
+$$
+
+This is algebraically equivalent because:
+
+$$
+Q_D(s)g(s)=g(s)
+$$
+
+The decomposition separates admissibility from scaling without modifying the original output.
+
+#### Admissibility is not output positivity
+
+The source permits:
+
+$$
+Q_D(s)=1,\qquad G'(s)=0
+$$
+
+For example:
+
+$$
+t=0\Rightarrow\rho(s)=0\Rightarrow G'(s)=0
+$$
+
+Therefore:
+
+$$
+Q_D(s)=1\not\Rightarrow G'(s)>0
+$$
+
+This establishes that the gates control one zero-producing mechanism, not every possible zero-output condition.
+
+#### Q and signature admission
+
+A proposed signature interface is:
+
+$$
+\Xi:\Sigma_D\to\Sigma_{\mathrm{RDGA}}
+$$
+
+where $\Sigma_D$ is the source signature and $\Sigma_{\mathrm{RDGA}}$ is its typed relational representation.
+
+Q may evaluate whether a proposed projection preserves required invariants:
+
+$$
+Q_{\mathrm{pres}}(\Xi)=
+\begin{cases}
+1,&\text{required preservation conditions hold}\\
+0,&\text{otherwise}
+\end{cases}
+$$
+
+This preservation predicate is a proposed RDG-MFE-Q operation and is distinct from the derived Dragon Math gate predicate $Q_D$.
+
+### A.8. MFE: Conditional Dynamical Projection
+
+Dragon Math contains time-dependent functions:
+
+$$
+\rho(t)=1-e^{-0.05t}
+$$
+
+$$
+\hat P(t)=\frac{|Z_P(t)|}{27}
+$$
+
+$$
+\hat Z'(t)=|\cos(480.3\pi t)|\left(\frac{10^{-6}}{a}\right)^3
+$$
+
+These permit analysis of temporal variation when the other state fields are fixed or assigned specified time-dependent trajectories.
+
+However, the supplied artifact does not define:
+
+$$
+T:\mathcal{S}\to\mathcal{S}
+$$
+
+or:
+
+$$
+s_{n+1}=T(s_n)
+$$
+
+Consequently, no complete MFE state-evolution projection can be derived solely from the source.
+
+#### Conditional time derivative
+
+Suppose a differentiable state trajectory is independently supplied:
+
+$$
+s(t)\in\mathcal{S}
+$$
+
+with constant natural-number gates over the interval of analysis.
+
+Then, wherever the relevant real-valued components are differentiable:
+
+$$
+\frac{dG'}{dt}=\nabla_{\mathbb{R}^{39}}G'(s(t))\cdot\frac{ds_{\mathbb{R}^{39}}}{dt}
+$$
+
+This is a derived chain-rule relationship, not an author-supplied dynamical law.
+
+On intervals where all multiplicative factors are positive:
+
+$$
+\frac{1}{G'}\frac{dG'}{dt}
+=
+\frac{d}{dt}\ln G'
+$$
+
+Expanding the product gives:
+
+$$
+\begin{aligned}
+\frac{d}{dt}\ln G'={}&
+\frac{d}{dt}\ln g+
+\frac{d}{dt}\ln\hat S+
+\frac{d}{dt}\ln F+
+\frac{d}{dt}\ln W
+\end{aligned}
+$$
+
+For fixed gate values:
+
+$$
+\frac{d}{dt}\ln g=0
+$$
+
+This permits an MFE-oriented examination of changes in evaluated quantities, but not a claim that the original system possesses a proved momentum-flux evolution.
+
+#### Proposed MFE observables
+
+A future extension could define evaluation momentum and flux proxies:
+
+$$
+M_G(t)=\frac{dG'(s(t))}{dt}
+$$
+
+$$
+F_G(t)=\frac{dM_G(t)}{dt}
+$$
+
+These are illustrative derived observables, not canonical MFE definitions or Dragon Math source equations. Their physical dimensions and interpretation would depend on the selected trajectory and evaluation units.
+
+### A.9. Residuals and Projection Limits
+
+Not every source distinction is necessarily preserved by a simplified relational projection.
+
+Define a reconstruction residual:
+
+$$
+R_D(x)=x-\operatorname{Reconstruct}(\operatorname{Project}(x))
+$$
+
+This expression applies when subtraction is defined for the chosen representation.
+
+For structured mathematical artifacts, a more general residual is:
+
+$$
+R_D(x)=\operatorname{Diff}\left(x,\operatorname{Reconstruct}(\operatorname{Project}(x))\right)
+$$
+
+The residual may include:
+
+- Lost source syntax or field names.
+- Changes in numerical types.
+- Lost operator ordering or expression structure.
+- Changes in exceptional-value semantics.
+- Missing dependencies or parameter constraints.
+- Unrepresented interpretive metadata.
+
+A zero numerical residual does not necessarily imply complete source equivalence.
+
+### A.10. Relational Reconstruction Test
+
+Let:
+
+$$
+E_D:\mathcal{A}_D\to\mathcal{R}_D
+$$
+
+be an extraction function from supported Dragon Math artifacts to RDGA representations.
+
+Let:
+
+$$
+R_D:\mathcal{R}_D\to\mathcal{A}_D
+$$
+
+be a reconstruction function.
+
+The target property is:
+
+$$
+R_D(E_D(x))\equiv_D x
+$$
+
+where $\equiv_D$ is a declared equivalence relation.
+
+Possible preservation levels include:
+
+1. Structural equivalence: identical typed dependency structure.
+2. Algebraic equivalence: identical mathematical values over the stated domain.
+3. Operational equivalence: matching evaluation behavior.
+4. Source equivalence: preservation of the original formal expression and its metadata.
+
+These levels must not be treated as interchangeable.
+
+The present appendix constructs an analytical representation. It does not claim that an executable, formally verified round-trip compiler has already been implemented.
+
+### A.11. Comparative Higher Criticism
+
+| Authorial construction or term | Extracted mathematical relationship | RDG-MFE-Q interpretation |
+| --- | --- | --- |
+| Six chi gates | Natural-number multiplicative factors | Admissibility and scaling |
+| Super-equation $G'$ | Composite scalar function | Relational evaluation |
+| Smoothstep Gamma | Bounded nonlinear transition | Structural constraint and evaluated response |
+| Complex phasor $\hat P$ | Interference-sensitive magnitude | Coupled phase relationships |
+| Weighted factors | Exponentiated component products | Parameter-dependent influence |
+| Recursive coherence | Claimed system behavior | Requires an independently defined recursion |
+| Harmonic integration | Interpretive objective | Not established by gate theorems |
+| Fail-safe behavior | Zero-gate output suppression | Restricted algebraic fail-safe property |
+
+This comparison does not assert that Lavictoire intended RDG-MFE-Q meanings.
+
+It distinguishes the author's terminology from the mathematical relationships that can be independently extracted.
+
+### A.12. Findings
+
+The relational reconstruction identifies five principal results.
+
+1. **Admissibility and amplitude are distinct.** The gate product simultaneously determines zero suppression and numerical scaling.
+
+2. **The source contains multiple zero-output mechanisms.** Open gates do not guarantee positive or nonzero output.
+
+3. **The super-equation is a coupled evaluation structure.** Its components share state variables and combine through multiplicative and exponentiated dependencies.
+
+4. **Time dependence is present, but autonomous dynamics is not specified.** MFE evolution requires an additional trajectory or transition law.
+
+5. **A structural translation is feasible in principle.** The source contains typed mathematical expressions suitable for RDGA representation, but exact round-trip preservation remains an implementation and verification objective.
+
 
 ## Appendix: Mathematical Interoperability
 [TBD]
