@@ -478,7 +478,7 @@ Its most significant structural distinction is between gate admissibility, numer
 The mathematical reconstruction does not establish the author's broader physical or metaphysical claims, but those claims should remain documented as part of the system's historical interpretation.
 
 ## 13. Future Work 
-* Outstanding Questions*
+*Outstanding Questions*
 
 - What does $G'(s)$ measure or represent according to the author?
 - What constraints and units apply to the 39 real-valued fields?
