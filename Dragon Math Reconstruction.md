@@ -471,9 +471,7 @@ The surviving artifact supports reconstruction of:
 - Four supplied gate proof scripts.
 - Four additional reported bound theorems.
 
-Its most significant structural distinction is between gate admissibility, numerical amplification, normalization, and scalar evaluation.
-
-The mathematical reconstruction does not establish the author's broader physical or metaphysical claims, but those claims should remain documented as part of the system's historical interpretation.
+Its most significant structural distinction is between gate admissibility, numerical amplification, normalization, and scalar evaluation. The mathematical reconstruction does not establish the author's broader physical or metaphysical claims, but those claims should remain documented as part of the system's historical interpretation.
 
 ## 13. Future Work 
 *Outstanding Questions*
@@ -506,10 +504,6 @@ R(E(x)) \equiv x
 $$
 
 where $E$ is extraction, $R$ is reconstruction, and $\equiv$ is an explicitly defined preservation relation. The interoperability experiment is independent of author participation or adoption and does not imply that all mathematical systems are automatically translatable.
-
-
-
-
 
 ## Appendix: Condensed Formulas and Notation
 
