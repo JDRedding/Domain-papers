@@ -5,9 +5,11 @@
 
 ## Abstract
 
-Dragon Math's surviving mathematical core is a composite scalar evaluation system built from a 45-field state, six multiplicative gates, nonlinear component functions, and weighted factors. Its reported theorems concern gate behavior and selected factor bounds. The source supports an algebraic reconstruction of $G'$ but does not independently establish recursive convergence or physical interpretation. 
+Dragon Math's surviving mathematical core is a time-dependent scalar evaluation function constructed from a 45-field state, six multiplicative gates, nonlinear component functions, and weighted factors. The available artifacts do not supply an autonomous state-evolution law or establish how the particular constants, normalization factors, and functional forms were selected or derived.
 
-The appropriate historical treatment is to preserve the terminology, reconstruct the available mathematics, distinguish formal results from interpretive claims, and document unresolved evidence without prematurely dismissing or validating the broader system.
+The reported theorems concern gate behavior and selected factor bounds. The source supports an algebraic reconstruction of $G'$ but does not independently establish recursive convergence or physical interpretation.
+
+This study preserves the author's terminology, reconstructs the available mathematics, distinguishes formal results from interpretive claims, and documents unresolved evidence without prematurely dismissing or validating the broader system.
 
 ## 1. Introduction
 
