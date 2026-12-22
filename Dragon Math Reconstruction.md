@@ -148,7 +148,7 @@ Z_P(s) = e^{i\theta_1} + a_P e^{i\theta_2} + r e^{i\theta_3}
 $$
 
 $$
-\hat{P}(s) = \frac{\vert{}Z_P(s)\vert{}}{27}
+\hat{P}(s) = \frac{\lvert Z_P(s)\rvert{}}{27}
 $$
 
 Derived magnitude expansion:
