@@ -28,3 +28,23 @@ X[0] = Load(C, X_reset)
 X[t+1] = F_console(X[t], U[t], C)
 
 Y[t] = O_console(X[t])
+
+
+```text
+Historical Consoles
+    |
+    v
+Machine specifications
+    |
+    v
+RDGA
+    |
+    +--> SID: Structural organization
+    |
+    +--> PED: Dynamic execution
+    |
+    +--> Q: Valid machine transitions
+    |
+    v
+Native virtual-console
+```
