@@ -4,12 +4,26 @@ Domain-papers/
   000–099 Knowledge/
     005 Programming/
     
-      Browser Cartridge Console/
-        README.md
-        SPECIFICATION.md
-        ARCHITECTURE.md
-        console/
-        cartridges/
+005.1 Browser Cartridge Console/
+
+    README.md
+    SPECIFICATION.md
+    ARCHITECTURE.md
+
+    console/
+        index.html
+        console.css
+        console.js
+        loader.js
+
+    cartridges/
+        hello/
+            manifest.json
+            index.html
+
+        demo/
+            manifest.json
+            index.html
 
 ---
 Architecture:
