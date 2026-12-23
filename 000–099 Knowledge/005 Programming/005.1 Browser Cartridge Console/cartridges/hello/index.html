@@ -123,34 +123,36 @@
 
   </main>
 
-  <script>
+<script>
+  "use strict";
 
-    "use strict";
+  const testButton =
+    document.getElementById("test-button");
 
-    const testButton =
-      document.getElementById("test-button");
+  const message =
+    document.getElementById("message");
 
-    const message =
-      document.getElementById("message");
+  let testCount = 0;
 
-    let testCount = 0;
+  testButton.addEventListener("click", () => {
 
-    testButton.addEventListener("click", () => {
+    testCount++;
 
-      testCount++;
+    message.textContent =
+      `Cartridge test successful (${testCount})`;
 
-      message.textContent =
-        `Cartridge test successful (${testCount})`;
-      
-window.parent.postMessage({
-  protocol: "bcc",
-  version: "0.1",
-  type: "CARTRIDGE_READY"
-}, "*");
-      
-    });
+  });
 
-  </script>
+  // Cartridge initialization complete.
+  // Notify the parent console.
+
+  window.parent.postMessage({
+    protocol: "bcc",
+    version: "0.1",
+    type: "CARTRIDGE_READY"
+  }, "*");
+
+</script>
 
 </body>
 </html>
