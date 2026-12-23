@@ -1,0 +1,309 @@
+DERIVATIVE DERIVATIONS
+Foundations, Rules, Types, Variables, and Applications
+
+- Derivatives quantify instantaneous change.
+- The limit definition establishes the foundation.
+- Differentiation rules follow from rigorous proofs.
+- The chain rule handles composite functions.
+- Higher derivatives describe successive changes.
+- Partial derivatives handle multiple variables.
+- Algebraic derivations preserve linearity and
+  the Leibniz product identity.
+- Understanding derivations reduces memorization
+  and strengthens mathematical reasoning.
+
+1. DEFINITION
+Derivative derivations explain how differentiation
+rules are obtained from foundational principles.
+
+A derivative measures a function's instantaneous
+rate of change or the slope of its tangent line.
+
+First-principles definition:
+f'(x) = lim[h->0] (f(x+h)-f(x))/h
+
+Core principle:
+Standard differentiation rules follow from the
+limit definition and properties of limits.
+
+2. VARIABLES AND NOTATION
+x        = Independent variable
+y        = Dependent variable
+f(x)     = Function of x
+h        = Nonzero input increment approaching 0
+Delta x  = Change in input
+Delta y  = Change in output
+f'(x)    = First derivative
+f''(x)   = Second derivative
+f^(n)(x) = nth derivative
+dy/dx    = Leibniz derivative notation
+d/dx     = Differentiation operator
+lim      = Limit operator
+n        = Exponent or derivative order
+c        = Constant
+u,v      = Differentiable functions
+g,q      = Functions used in composition
+D        = Abstract derivation operator
+
+3. GEOMETRIC INTERPRETATION
+A secant connects two points on a curve.
+A tangent gives the limiting slope at one point.
+
+                 y
+                 ^
+                 |                  Q *
+                 |               .'
+                 |            .'
+                 |         .'
+                 |     P *
+                 |    .'
+                 |  .'
+                 +----------------------> x
+
+Secant slope = Delta y / Delta x
+Tangent slope = lim[Delta x->0] Delta y/Delta x
+
+4. DERIVATION FROM FIRST PRINCIPLES
+Example: f(x) = x^2
+
+f'(x) = lim[h->0] ((x+h)^2-x^2)/h
+      = lim[h->0] (x^2+2xh+h^2-x^2)/h
+      = lim[h->0] (2x+h)
+      = 2x
+
+Example: f(x) = x^3
+
+f'(x) = lim[h->0] ((x+h)^3-x^3)/h
+      = lim[h->0] (3x^2+3xh+h^2)
+      = 3x^2
+
+5. FUNDAMENTAL DIFFERENTIATION RULES
+
+Constant Rule:
+d/dx(c) = 0
+
+Identity Rule:
+d/dx(x) = 1
+
+Power Rule:
+d/dx(x^n) = n*x^(n-1)
+
+Sum Rule:
+(u+v)' = u'+v'
+
+Difference Rule:
+(u-v)' = u'-v'
+
+Constant Multiple Rule:
+(c*u)' = c*u'
+
+Product Rule:
+(u*v)' = u'*v+u*v'
+
+Quotient Rule:
+(u/v)' = (u'*v-u*v')/v^2
+Condition: v != 0
+
+Chain Rule:
+d/dx[g(q(x))] = g'(q(x))*q'(x)
+
+Reciprocal Rule:
+d/dx(1/u) = -u'/u^2
+Condition: u != 0
+
+6. DERIVING THE MAJOR RULES
+
+POWER RULE
+For positive integer n:
+
+f(x) = x^n
+f'(x) = lim[h->0] ((x+h)^n-x^n)/h
+
+Binomial expansion:
+(x+h)^n = x^n+n*x^(n-1)*h+O(h^2)
+
+Subtract x^n, divide by h, take the limit:
+f'(x) = n*x^(n-1)
+
+The rule extends to real exponents wherever
+the relevant power function is differentiable.
+
+PRODUCT RULE
+f(x) = u(x)*v(x)
+
+Add and subtract u(x+h)*v(x):
+
+f'(x) = lim[h->0] {
+  u(x+h)*(v(x+h)-v(x))/h
+  + v(x)*(u(x+h)-u(x))/h
+}
+
+Using continuity and derivative limits:
+f'(x) = u*v'+u'*v
+
+QUOTIENT RULE
+f(x) = u(x)/v(x), v(x) != 0
+
+Rewrite:
+f = u*v^(-1)
+
+Apply product and chain rules:
+f' = u'/v-u*v'/v^2
+   = (u'*v-u*v')/v^2
+
+CHAIN RULE
+f(x) = g(q(x))
+
+Let Delta q = q(x+t)-q(x).
+
+When Delta q != 0:
+[f(x+t)-f(x)]/t
+= [g(q(x)+Delta q)-g(q(x))]/Delta q
+  * Delta q/t
+
+Taking limits gives:
+f'(x) = g'(q(x))*q'(x)
+
+A continuous extension of the first quotient
+handles cases where Delta q = 0.
+
+7. COMMON DERIVATIVE TYPES
+
+Polynomial:
+d/dx(x^n) = n*x^(n-1)
+
+Trigonometric (radians):
+d/dx(sin x) = cos x
+d/dx(cos x) = -sin x
+d/dx(tan x) = sec^2 x
+d/dx(cot x) = -csc^2 x
+d/dx(sec x) = sec x*tan x
+d/dx(csc x) = -csc x*cot x
+
+Exponential:
+d/dx(e^x) = e^x
+d/dx(a^x) = a^x*ln(a)
+
+Logarithmic:
+d/dx(ln x) = 1/x
+d/dx(log_a x) = 1/(x*ln(a))
+
+Conditions:
+x > 0 for logarithmic formulas above.
+a > 0 and a != 1 for logarithm bases.
+Trigonometric formulas require defined inputs.
+
+8. METHODS OF DIFFERENTIATION
+Explicit:
+y = f(x)
+Find dy/dx directly.
+
+Implicit:
+F(x,y) = 0
+Differentiate both sides, treating y as y(x).
+
+Parametric:
+x = x(t), y = y(t)
+dy/dx = (dy/dt)/(dx/dt), dx/dt != 0
+
+Logarithmic:
+Take logarithms to simplify products,
+quotients, or variable exponents.
+
+Higher-Order:
+f'(x)   = First derivative
+f''(x)  = Second derivative
+f'''(x) = Third derivative
+f^(n)   = nth derivative
+
+Partial:
+For f(x,y), differentiate with respect to
+one variable while holding the other fixed.
+
+Directional:
+D_v f = grad(f) dot v
+For differentiable f and direction vector v.
+
+9. HIGHER-ORDER EXAMPLE
+f(x) = x^4
+
+f'(x)   = 4x^3
+f''(x)  = 12x^2
+f'''(x) = 24x
+f^(4)   = 24
+f^(5)   = 0
+
+10. ABSTRACT ALGEBRAIC DERIVATIONS
+A derivation D on an algebra A over a
+commutative base ring k is k-linear and
+satisfies the Leibniz rule.
+
+Linearity:
+D(a+b) = D(a)+D(b)
+D(c*a) = c*D(a), c in k
+
+Leibniz Rule:
+D(a*b) = D(a)*b+a*D(b)
+
+Polynomial example:
+D(x^n) = n*x^(n-1)
+
+Lie Algebra:
+[D1,D2] = D1 o D2-D2 o D1
+
+Here "o" denotes operator composition.
+The commutator of derivations is a derivation.
+
+Differential Algebra:
+Differential ring = Ring with a derivation
+Differential field = Field with a derivation
+
+Abstract derivations generalize differentiation
+without requiring a limit-based construction.
+
+11. APPLICATIONS
+Physics:
+Velocity     = ds/dt
+Acceleration = d^2s/dt^2
+
+Geometry:
+Tangent slope = dy/dx
+Curvature involves first and second derivatives.
+
+Optimization:
+Critical points occur where f'(x) = 0
+or where f' is undefined at an interior point.
+
+Differential Equations:
+Relate unknown functions to their derivatives.
+
+Numerical Analysis:
+Approximate rates of change and local behavior.
+
+Machine Learning:
+Gradients support optimization algorithms.
+
+12. UNIFIED STRUCTURE
+
+Limit Definition
+      |
+      v
+First-Principles Derivations
+      |
+      v
+Differentiation Rules
+      |
+      +--> Power, Product, Quotient, Chain
+      |
+      +--> Higher-Order Derivatives
+      |
+      +--> Partial and Directional Derivatives
+      |
+      v
+Linearity and Leibniz Properties
+      |
+      v
+Abstract Algebraic Derivations
+      |
+      v
+Differential Algebra and Lie Algebras
