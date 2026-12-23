@@ -400,7 +400,7 @@ Residual amplitude:
 This isolates the double-frequency power ripple
 created by departures from cancellation.
 
-13. OPEN QUESTIONS
+FUTURE WORK
 
 Q1. How do unequal amplitudes change R(theta)?
 Q2. How do unequal phase displacements change A2?
