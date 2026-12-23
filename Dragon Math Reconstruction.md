@@ -11,6 +11,8 @@ The reported theorems concern gate behavior and selected factor bounds. The sour
 
 This study preserves the author's terminology, reconstructs the available mathematics, distinguishes formal results from interpretive claims, and documents unresolved evidence without prematurely dismissing or validating the broader system.
 
+**Development status**: This reconstruction covers the foundations of Dragon Math identified in the available research materials. Subsequent Gate 0 developments appear to exist but are not yet represented in this study or may not have been made public. Accordingly, this study remains a version-scoped reconstruction of the available source artifacts, subject to revision as additional primary material becomes available.
+
 ## 1. Introduction
 
 Dragon Math is a system organized around a composite real-valued super-equation, six multiplicative gates, nonlinear component functions, and weighted factors. Its author associates the construction with recursive coherence, harmonic integration, and fail-safe behavior.
