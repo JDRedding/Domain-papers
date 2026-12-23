@@ -141,7 +141,13 @@
 
       message.textContent =
         `Cartridge test successful (${testCount})`;
-
+      
+window.parent.postMessage({
+  protocol: "bcc",
+  version: "0.1",
+  type: "CARTRIDGE_READY"
+}, "*");
+      
     });
 
   </script>
