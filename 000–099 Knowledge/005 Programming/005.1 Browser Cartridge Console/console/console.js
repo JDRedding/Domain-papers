@@ -35,7 +35,7 @@ const BCC = {
 
   runtime: null,
 
-  initialized: false
+  initialized: false,
 
   busy: false,
 };
