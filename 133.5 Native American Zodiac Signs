@@ -1,0 +1,205 @@
+Native American Zodiac Signs
+Classification: DDC 133.5 (Astrology), 398 (Folklore)
+Artifact: Everyday Horoscopes, twelve-animal calendar
+The calendar cycle and its animal labels are distinct.
+
+R = (D_Y,A,{I_i},f_Y,sigma)
+
+f_Y(d) = a_i iff d in I_i(Y)
+
+union(I_i(Y)) = D_Y
+I_i(Y) intersect I_j(Y) = empty, i != j
+
+sum(L_i) = N(Y)
+
+sigma(a_i) = a_((i+1) mod 12)
+sigma^12 = id_A
+
+h : A -> P (undefined by artifact)
+
+Q(R) = 1 iff the partition and cyclic constraints hold.
+
+The cyclic structure may remain invariant under
+relabeling, provided the successor relation is
+transported consistently.
+
+Thus:
+Stable temporal structure
+  -> symbolic projection
+  -> optional cultural interpretation
+
+ARTIFACT INVENTORY
+
+i   Animal       Interval         Days*
+0   Otter        Jan 20-Feb 18      30
+1   Wolf         Feb 19-Mar 20      30
+2   Falcon       Mar 21-Apr 19      30
+3   Beaver       Apr 20-May 20      31
+4   Deer         May 21-Jun 20      31
+5   Woodpecker   Jun 21-Jul 21      31
+6   Salmon       Jul 22-Aug 21      31
+7   Bear         Aug 22-Sep 21      31
+8   Raven        Sep 22-Oct 22      31
+9   Snake        Oct 23-Nov 22      31
+10  Owl          Nov 23-Dec 21      29
+11  Goose        Dec 22-Jan 19      29
+
+*Inclusive counts for a non-leap year.
+Wolf = 31 days in a leap year.
+
+Observed:
+- 12 animal labels.
+- 12 consecutive calendar intervals.
+- Cyclic annual ordering.
+- Unequal interval durations.
+- No explicit equations or personality definitions.
+- No identified Indigenous nation.
+- No demonstrated astronomical or dynamical law.
+
+HISTORICAL PROVENANCE
+
+The popular twelve-animal system is associated with
+Sun Bear and Wabun, The Medicine Wheel: Earth
+Astrology (1980).
+
+Its date divisions resemble Western zodiac intervals.
+Different published versions substitute animal labels.
+
+The artifact is best classified as a modern symbolic
+calendar synthesis, not a demonstrated universal
+ancient Indigenous zodiac.
+
+The horse, headdress, and landscape are visual
+elements, not evidence of a particular tribal origin.
+
+TYPES AND NOTATION
+
+Y        : CalendarYear
+N(Y)     : Nat = 365 or 366
+D_Y      : FiniteSet(CalendarDay)
+A        : FiniteSet(Animal), |A| = 12
+a_i      : Animal, i in Z_12
+I_i(Y)   : Subset(D_Y)
+d        : CalendarDay
+i,j      : Z_12
+L_i      : Nat, interval length
+f_Y      : D_Y -> A
+sigma    : A -> A
+h        : A -> P
+P        : SymbolicAttributeSpace
+Q        : Classification -> {0,1}
+Z_12     : Integers modulo 12
+id_A     : Identity map on A
+
+Assumptions:
+- Dates are interpreted in a Gregorian calendar.
+- Both interval endpoints are included.
+- The annual cycle crosses the year boundary.
+- Every calendar day receives exactly one label.
+- Animal labels are distinct identifiers.
+
+Animal set:
+A = {a_0,a_1,...,a_11}
+
+Calendar domain:
+D_Y = {1,2,...,N(Y)}
+N(Y) in {365,366}
+
+Classification:
+f_Y(d) = a_i iff d in I_i(Y)
+
+Partition:
+union(i=0..11, I_i(Y)) = D_Y
+I_i(Y) intersect I_j(Y) = empty, i != j
+
+Cardinality:
+|A| = 12
+sum(i=0..11, L_i) = N(Y)
+L_i = |I_i(Y)|
+
+Common-year mean:
+L_avg = 365/12 = 30.4167 days
+
+Leap-year mean:
+L_avg = 366/12 = 30.5 days
+
+The intervals are categorical partitions, not
+necessarily equal-duration subdivisions.
+
+CYCLIC STRUCTURE
+
+Successor:
+sigma(a_i) = a_((i+1) mod 12)
+
+Closure:
+sigma^12(a_i) = a_i
+sigma^12 = id_A
+
+Cycle:
+Otter -> Wolf -> Falcon -> Beaver
+  -> Deer -> Woodpecker -> Salmon
+  -> Bear -> Raven -> Snake -> Owl
+  -> Goose -> Otter
+
+The successor operation generates a cyclic group
+of order 12 on the animal labels.
+
+RELATIONS
+
+CalendarDay -> Interval -> Animal -> Attribute
+     d      ->   I_i    ->  a_i  -> h(a_i)
+
+Relations:
+R_T(d,I_i) = temporal membership
+R_L(I_i,a_i) = symbolic labeling
+R_P(a_i,p) = interpretive attribution
+
+Composition:
+f_Y = R_L o R_T
+
+Optional interpretation:
+h : A -> P
+
+The artifact defines the calendar-label mapping,
+but does not specify h or validate its predictions.
+
+RDGA -> SID -> PED -> Q -> MFE
+
+RDGA:
+R = (D_Y,A,{I_i},f_Y,sigma)
+
+SID:
+S = (D_Y,A,{I_i},Z_12)
+I = (R_T,R_L,sigma)
+D = (f_Y,sigma^12=id_A,partition closure)
+
+S: sets, distinctions, invariants.
+I: membership, coupling, successor relations.
+D: composition, reconstruction, closure.
+
+PED (proposed extension):
+P_dyn = transition parameters
+E = partition and transition evaluation
+D_PED = D_SID
+
+Q (structural admissibility):
+Q(R) = 1 iff
+  union(I_i) = D_Y
+  I_i intersect I_j = empty for i != j
+  f_Y(d) is unique for every d in D_Y
+  sigma^12 = id_A
+
+Otherwise:
+Q(R) = 0
+
+MFE:
+No autonomous evolution law is supplied.
+A calendar successor is a discrete ordering,
+not by itself a physical momentum-flux dynamic.
+
+A dynamical extension would require:
+- State space X.
+- Evolution parameter t.
+- State transition F_t : X -> X.
+- Explicit coupling and evaluation rules.
+- Evidence connecting dynamics to observations.
