@@ -1,0 +1,414 @@
+Balanced Three-Phase Power and Relational Invariance
+
+Three continuously varying phase contributions
+can produce an invariant aggregate through
+fixed relational phase structure.
+
+The constant-power result follows from
+trigonometric cancellation and cyclic symmetry.
+
+  theta = omega*t
+  delta = (0,-2*pi/3,+2*pi/3)
+
+  v_k = Vp*sin(theta+delta_k)
+  i_k = Ip*sin(theta+delta_k-phi)
+
+  p_k = v_k*i_k
+  p_total = sum_k(p_k)
+
+  sum_k(v_k) = 0
+  sum_k(p_k) = (3/2)*Vp*Ip*cos(phi)
+
+  d(p_total)/dt = 0
+
+  P = 3*Vrms*Irms*cos(phi)
+  P = sqrt(3)*VLL*IL*cos(phi)
+
+  zeta = exp(i*2*pi/3)
+  1+zeta+zeta^2 = 0
+
+  A2 = sum_k[Vk*Ik*exp(i*(2*delta_k-phi_k))]
+  R(theta) = -Re[A2*exp(i*2*theta)]/2
+  R_amp = |A2|/2
+
+  p_total = P0+R(theta)
+  A2 = 0 => R(theta) = 0
+
+The RDG-MFE-Q interpretation provides a proposed
+structural and dynamic representation of this
+verified mathematical result, without establishing
+a new physical law.
+
+FUNDAMENTALS
+
+Three sinusoidal voltage phases separated by 120 degrees
+produce constant total instantaneous real power when
+their currents are balanced sinusoids with a common
+voltage-current phase displacement.
+
+Individual phase powers oscillate. Their oscillatory
+components cancel in the aggregate.
+
+The original result assumes unity power factor.
+
+TYPES AND NOTATION
+
+Type definitions:
+  R       = real numbers
+  C       = complex numbers
+  T       = time domain, T subseteq R
+  K       = {a,b,c}, phase index set
+  S1      = angular phase domain, R/(2*pi*Z)
+  V       = voltage, volts
+  A       = current, amperes
+  W       = power, watts
+  rad     = angular measure
+  rad/s   = angular frequency
+  1/s     = inverse time
+
+Variables:
+  t:T           = time
+  omega:R       = angular frequency, rad/s
+  theta:T->S1   = electrical phase, theta=omega*t
+  delta_k:S1    = phase displacement
+  phi:S1        = common current lag
+  Vp:R>=0       = peak phase voltage, V
+  Ip:R>=0       = peak phase current, A
+  Vrms:R>=0     = RMS phase voltage, V
+  Irms:R>=0     = RMS phase current, A
+  v_k:T->R      = instantaneous phase voltage, V
+  i_k:T->R      = instantaneous phase current, A
+  p_k:T->R      = instantaneous phase power, W
+  p_total:T->R  = total instantaneous power, W
+  zeta:C        = primitive cube root of unity
+  Q_adm         = admissibility predicate, Boolean
+
+Assumptions:
+  omega > 0
+  delta_a = 0
+  delta_b = -2*pi/3
+  delta_c = +2*pi/3
+  Equal voltage amplitudes
+  Equal current amplitudes
+  Common sinusoidal frequency
+  Common voltage-current displacement phi
+  Ideal balanced steady-state operation
+
+Voltage equations:
+  v_a = Vp*sin(theta)
+  v_b = Vp*sin(theta - 2*pi/3)
+  v_c = Vp*sin(theta + 2*pi/3)
+
+Phase relationships:
+  a -> b -> c -> a
+  Separation = 120 degrees = 2*pi/3 radians
+  3*(2*pi/3) = 2*pi
+
+Original claim:
+  phi = 0
+  p_total = (3/2)*Vp*Ip
+
+PHASE REPRESENTATION
+
+Electrical phase positions:
+
+             A (0 deg)
+                *
+               / \
+              /   \
+             /     \
+            *-------*
+       B (-120)   C (+120)
+
+  A -> B = -120 degrees
+  A -> C = +120 degrees
+  B -> C = 240 degrees = -120 degrees (mod 360)
+
+Representative voltage samples, normalized by Vp:
+
+  theta       0     90    180    270    360
+  v_a/Vp      0     +1      0     -1      0
+  v_b/Vp    -0.866  +0.5  +0.866  -0.5  -0.866
+  v_c/Vp    +0.866  -0.5  -0.866  +0.5  +0.866
+
+  v_a + v_b + v_c = 0 at every theta
+
+POWER RECONSTRUCTION
+
+At unity power factor:
+  phi = 0
+
+Currents:
+  i_a = Ip*sin(theta)
+  i_b = Ip*sin(theta - 2*pi/3)
+  i_c = Ip*sin(theta + 2*pi/3)
+
+Instantaneous phase powers:
+  p_a = Vp*Ip*sin^2(theta)
+  p_b = Vp*Ip*sin^2(theta - 2*pi/3)
+  p_c = Vp*Ip*sin^2(theta + 2*pi/3)
+
+Total:
+  p_total = p_a + p_b + p_c
+
+Trigonometric identity:
+  sin^2(x) = (1 - cos(2*x))/2
+
+Cancellation:
+  cos(2*theta)
+  + cos(2*theta - 4*pi/3)
+  + cos(2*theta + 4*pi/3) = 0
+
+Invariant:
+  sin^2(theta)
+  + sin^2(theta - 2*pi/3)
+  + sin^2(theta + 2*pi/3) = 3/2
+
+Therefore:
+  p_total = (3/2)*Vp*Ip
+  d(p_total)/dt = 0
+
+POWER REPRESENTATION
+
+Normalized instantaneous phase powers:
+
+  theta    p_a    p_b    p_c    total
+    0       0    0.75   0.75    1.50
+   30      0.25  1.00   0.25    1.50
+   60      0.75  0.75   0       1.50
+   90      1.00  0.25   0.25    1.50
+  120      0.75  0      0.75    1.50
+  150      0.25  0.25   1.00    1.50
+  180       0    0.75   0.75    1.50
+  210      0.25  1.00   0.25    1.50
+  240      0.75  0.75   0       1.50
+  270      1.00  0.25   0.25    1.50
+  300      0.75  0      0.75    1.50
+  330      0.25  0.25   1.00    1.50
+  360       0    0.75   0.75    1.50
+
+  Units: each power divided by Vp*Ip.
+
+  Individual phase powers: variable
+  Aggregate phase power:   invariant
+
+ROOT-OF-UNITY STRUCTURE
+
+Define:
+  zeta = exp(i*2*pi/3)
+  i^2 = -1
+
+Then:
+  zeta^3 = 1
+  zeta != 1
+  1 + zeta + zeta^2 = 0
+
+The three phase displacements form a cyclic
+representation of C3.
+
+Cyclic permutation:
+  a -> b -> c -> a
+
+The complex root-of-unity identity explains the
+cancellation of equally spaced sinusoidal terms.
+
+Linear invariant:
+  v_a + v_b + v_c = 0
+
+Quadratic invariant at unity power factor:
+  p_a + p_b + p_c = (3/2)*Vp*Ip
+
+These are distinct mathematical relationships.
+
+GENERAL POWER-FACTOR EXTENSION
+
+For common current lag phi:
+
+  v_k = Vp*sin(theta + delta_k)
+  i_k = Ip*sin(theta + delta_k - phi)
+
+Using:
+  sin(A)*sin(B)
+    = [cos(A-B) - cos(A+B)]/2
+
+Each phase contributes:
+  p_k = (Vp*Ip/2)*
+        [cos(phi) - cos(2*theta+2*delta_k-phi)]
+
+The double-frequency terms cancel.
+
+Thus:
+  p_total = (3/2)*Vp*Ip*cos(phi)
+
+RMS definitions:
+  Vrms = Vp/sqrt(2)
+  Irms = Ip/sqrt(2)
+
+Equivalent:
+  P = 3*Vrms*Irms*cos(phi)
+
+For a balanced three-phase connection:
+  P = sqrt(3)*VLL*IL*cos(phi)
+
+Where:
+  VLL = RMS line-to-line voltage
+  IL  = RMS line current
+
+Special cases:
+  phi = 0       -> positive constant power
+  phi = +/-pi/2 -> zero constant real power
+  cos(phi) < 0  -> negative constant real power
+
+Constant power does not necessarily mean
+strictly positive power.
+
+STRUCTURE
+
+Objects:
+  Three voltage functions
+  Three current functions
+  Three instantaneous power functions
+  One aggregate power function
+
+Relations:
+  Equal frequency
+  Equal amplitudes within each three-phase set
+  Fixed 120-degree phase separation
+  Common voltage-current displacement
+  Multiplicative voltage-current coupling
+  Additive power composition
+
+Invariants:
+  delta = 2*pi/3
+  sum_k(v_k) = 0
+  sum_k(p_k) = (3/2)*Vp*Ip*cos(phi)
+  d(p_total)/dt = 0
+
+Symmetry:
+  Cyclic group C3
+  Threefold rotational phase symmetry
+  Cancellation of double-frequency power terms
+
+RDGA -> SID -> PED -> Q -> MFE
+
+RDGA:
+  K = {a,b,c}
+  delta = (0,-2*pi/3,+2*pi/3)
+  v_k = Vp*sin(theta+delta_k)
+  i_k = Ip*sin(theta+delta_k-phi)
+  p_k = v_k*i_k
+  p_total = sum_k(p_k)
+
+SID:
+  S:
+    delta = 2*pi/3
+    zeta^3 = 1
+    1+zeta+zeta^2 = 0
+    sum_k(v_k) = 0
+
+  I:
+    v_k = Vp*sin(theta+delta_k)
+    i_k = Ip*sin(theta+delta_k-phi)
+    p_k = v_k*i_k
+
+  D:
+    p_total = sum_k(p_k)
+    p_total = (3/2)*Vp*Ip*cos(phi)
+
+PED:
+  P:
+    Vp, Ip, omega, phi, delta_k
+
+  E:
+    E(theta) = sum_k(v_k*i_k)
+    E(theta) = (3/2)*Vp*Ip*cos(phi)
+
+  D:
+    d(theta)/dt = omega
+    d(E)/dt = 0
+
+  SID.D = PED.D:
+    Shared composition and reconstruction kernel.
+    PED additionally evaluates time evolution.
+
+Q:
+  Q_adm = 1 if:
+    All three voltages are balanced sinusoids.
+    All three currents are balanced sinusoids.
+    Phase separation is 2*pi/3.
+    Voltage-current lag is common.
+    Frequencies are equal.
+
+  Otherwise:
+    Q_adm = 0
+
+  This is a sufficient-condition predicate for
+  the specified model, not a necessary condition
+  for every possible constant-power waveform.
+
+MFE candidate:
+  dp_a/dt != 0 identically
+  dp_b/dt != 0 identically
+  dp_c/dt != 0 identically
+
+  d(p_a+p_b+p_c)/dt = 0
+
+  Dynamic components coexist with an invariant
+  aggregate through compensating phase relations.
+
+  This supplies a test case for MFE interpretation,
+  not a derivation of independent MFE field dynamics.
+
+SYMMETRY BREAKING AND RESIDUALS
+
+General sinusoidal phase model:
+  v_k = Vk*sin(theta+delta_k)
+  i_k = Ik*sin(theta+delta_k-phi_k)
+
+Total power:
+  p_total = P0 + R(theta)
+
+Where:
+  P0 = (1/2)*sum_k[Vk*Ik*cos(phi_k)]
+
+  R(theta) =
+    -(1/2)*sum_k[
+      Vk*Ik*cos(2*theta+2*delta_k-phi_k)
+    ]
+
+Define complex residual amplitude:
+  A2 = sum_k[
+    Vk*Ik*exp(i*(2*delta_k-phi_k))
+  ]
+
+Then:
+  R(theta) = -(1/2)*Re[A2*exp(i*2*theta)]
+
+Exact constant-power condition:
+  A2 = 0
+
+Balanced operation implies:
+  A2 = 0
+
+But:
+  A2 = 0 does not require every parameter
+  to satisfy the balanced sufficient conditions.
+
+Residual amplitude:
+  R_amp = |A2|/2
+
+This isolates the double-frequency power ripple
+created by departures from cancellation.
+
+13. OPEN QUESTIONS
+
+Q1. How do unequal amplitudes change R(theta)?
+Q2. How do unequal phase displacements change A2?
+Q3. Can residual cancellation survive imbalance?
+Q4. What autonomous physical dynamics generate
+    and maintain the phase relationships?
+Q5. Can SID/PED reconstruct the original equations
+    without losing phase, amplitude, or units?
+Q6. Can Q distinguish sufficient balance conditions
+    from the exact A2=0 cancellation condition?
+
