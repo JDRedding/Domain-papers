@@ -16,6 +16,7 @@
 
 const BCC_STATES = Object.freeze({
   READY: "READY",
+  BUSY: "BUSY",
   VALIDATED: "VALIDATED",
   LOADED: "LOADED",
   RUNNING: "RUNNING",
@@ -35,6 +36,8 @@ const BCC = {
   runtime: null,
 
   initialized: false
+
+  busy: false,
 };
 
 /* 3. DOM REFERENCES */
@@ -155,25 +158,69 @@ function setConsoleState(state, message = "") {
   updateConsoleControls();
 }
 
+async function performConsoleOperation(
+  operation,
+  action
+) {
+
+  if (BCC.busy) {
+    return;
+  }
+
+  BCC.busy = true;
+
+  setConsoleState(
+    BCC_STATES.BUSY,
+    `${operation} in progress.`
+  );
+
+  try {
+    await action();
+  } catch (error) {
+
+    setConsoleState(
+      BCC_STATES.ERROR,
+      error instanceof Error
+        ? error.message
+        : String(error)
+    );
+
+  } finally {
+
+    BCC.busy = false;
+    updateConsoleControls();
+
+  }
+}
+
 /* 6. CONTROL MANAGEMENT */
 
 function updateConsoleControls() {
 
   const hasCartridge = BCC.cartridge !== null;
+  const busy = BCC.busy;
 
   const isRunning =
     BCC.state === BCC_STATES.RUNNING;
 
-  BCC_UI.insertButton.disabled = hasCartridge;
+  const canRun =
+    hasCartridge &&
+    !busy &&
+    (
+      BCC.state === BCC_STATES.LOADED ||
+      BCC.state === BCC_STATES.STOPPED
+    );
 
-  BCC_UI.runButton.disabled =
-    !hasCartridge ||
-    isRunning ||
-    BCC.state === BCC_STATES.ERROR;
+  BCC_UI.insertButton.disabled =
+    busy || hasCartridge;
 
-  BCC_UI.stopButton.disabled = !isRunning;
+  BCC_UI.runButton.disabled = !canRun;
 
-  BCC_UI.ejectButton.disabled = !hasCartridge;
+  BCC_UI.stopButton.disabled =
+    busy || !isRunning;
+
+  BCC_UI.ejectButton.disabled =
+    busy || !hasCartridge;
 }
 
 /* 7. CARTRIDGE INFORMATION */
@@ -222,50 +269,27 @@ function clearCartridgeDisplay() {
 }
 
 /* 9. INSERT CONTROL */
-
 async function handleInsert() {
 
-  if (BCC.cartridge) {
-    return;
-  }
+  if (BCC.busy || BCC.cartridge) return;
 
-  setConsoleState(
-    BCC_STATES.READY,
-    "Cartridge insertion requested."
-  );
+  await performConsoleOperation("Insert", async () => {
 
-  /*
-   * Cartridge discovery and validation
-   * will be implemented in loader.js.
-   */
+    if (typeof window.BCCLoader?.insert !== "function") {
+      throw new Error("Cartridge loader unavailable.");
+    }
 
-  if (typeof window.BCCLoader?.insert !== "function") {
-
-    setConsoleState(
-      BCC_STATES.ERROR,
-      "Cartridge loader is not available."
-    );
-
-    return;
-  }
-
-  try {
-
-    const cartridge =
-      await window.BCCLoader.insert();
+    const cartridge = await window.BCCLoader.insert();
 
     if (!cartridge) {
-
       setConsoleState(
         BCC_STATES.READY,
-        "Cartridge insertion cancelled."
+        "Insertion cancelled."
       );
-
       return;
     }
 
     BCC.cartridge = cartridge;
-
     updateCartridgeInformation();
 
     setConsoleState(
@@ -273,123 +297,98 @@ async function handleInsert() {
       `Cartridge loaded: ${cartridge.name}`
     );
 
-  } catch (error) {
-
-    setConsoleState(
-      BCC_STATES.ERROR,
-      error.message
-    );
-  }
+  });
 }
-
-/* 10. RUN CONTROL */
 
 async function handleRun() {
 
-  if (!BCC.cartridge) {
-    return;
-  }
+  if (
+    BCC.busy ||
+    !BCC.cartridge ||
+    ![
+      BCC_STATES.LOADED,
+      BCC_STATES.STOPPED
+    ].includes(BCC.state)
+  ) return;
 
-  if (BCC.state === BCC_STATES.RUNNING) {
-    return;
-  }
-
-  try {
+  await performConsoleOperation("Run", async () => {
 
     if (typeof window.BCCLoader?.start !== "function") {
-      throw new Error(
-        "Cartridge runtime is not available."
-      );
+      throw new Error("Cartridge runtime unavailable.");
     }
 
-    await window.BCCLoader.start(
-      BCC.cartridge,
-      BCC_UI.frame
-    );
+    try {
 
-    showCartridgeDisplay();
+      await window.BCCLoader.start(
+        BCC.cartridge,
+        BCC_UI.frame
+      );
 
-    setConsoleState(
-      BCC_STATES.RUNNING,
-      `Running: ${BCC.cartridge.name}`
-    );
+      showCartridgeDisplay();
 
-  } catch (error) {
+      setConsoleState(
+        BCC_STATES.RUNNING,
+        `Running: ${BCC.cartridge.name}`
+      );
 
-    clearCartridgeDisplay();
+    } catch (error) {
 
-    setConsoleState(
-      BCC_STATES.ERROR,
-      error.message
-    );
-  }
+      clearCartridgeDisplay();
+      throw error;
+
+    }
+
+  });
 }
-
-/* 11. STOP CONTROL */
 
 async function handleStop() {
 
-  if (BCC.state !== BCC_STATES.RUNNING) {
-    return;
-  }
+  if (
+    BCC.busy ||
+    BCC.state !== BCC_STATES.RUNNING
+  ) return;
 
-  try {
+  await performConsoleOperation("Stop", async () => {
 
-    if (typeof window.BCCLoader?.stop === "function") {
+    try {
 
       await window.BCCLoader.stop(
         BCC.cartridge,
         BCC_UI.frame
       );
-    }
 
-    clearCartridgeDisplay();
+    } finally {
+      clearCartridgeDisplay();
+    }
 
     setConsoleState(
       BCC_STATES.STOPPED,
       "Cartridge stopped."
     );
 
-  } catch (error) {
-
-    clearCartridgeDisplay();
-
-    setConsoleState(
-      BCC_STATES.ERROR,
-      error.message
-    );
-  }
+  });
 }
-
-/* 12. EJECT CONTROL */
 
 async function handleEject() {
 
-  if (!BCC.cartridge) {
-    return;
-  }
+  if (BCC.busy || !BCC.cartridge) return;
 
-  try {
+  await performConsoleOperation("Eject", async () => {
 
-    if (BCC.state === BCC_STATES.RUNNING) {
+    const cartridge = BCC.cartridge;
 
-      if (typeof window.BCCLoader?.stop === "function") {
+    if (window.BCCLoader.isRunning()) {
 
-        await window.BCCLoader.stop(
-          BCC.cartridge,
-          BCC_UI.frame
-        );
-      }
+      await window.BCCLoader.stop(
+        cartridge,
+        BCC_UI.frame
+      );
+
     }
+
+    await window.BCCLoader.eject(cartridge);
 
     clearCartridgeDisplay();
-
-    if (typeof window.BCCLoader?.eject === "function") {
-
-      await window.BCCLoader.eject(
-        BCC.cartridge
-      );
-    }
 
     BCC.cartridge = null;
     BCC.runtime = null;
@@ -401,15 +400,7 @@ async function handleEject() {
       "Cartridge ejected. Console ready."
     );
 
-  } catch (error) {
-
-    clearCartridgeDisplay();
-
-    setConsoleState(
-      BCC_STATES.ERROR,
-      error.message
-    );
-  }
+  });
 }
 
 /* 13. PUBLIC CONSOLE INTERFACE */
