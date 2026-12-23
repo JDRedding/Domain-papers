@@ -1,0 +1,416 @@
+PATH OF THE PRIMES
+
+Classification: Mathematics / Number Theory
+Artifact: Hopping Along the Primes
+Domain: First 40 primes, 2 through 173
+Method: Catalog -> Compare -> Cross-reference -> Extract -> Interpret
+Framework: RDGA -> SID -> PED -> Q -> MFE
+Status: Exact arithmetic reconstruction; proposed relational interpretation
+
+This transforms a discrete arithmetic sequence
+into a continuous-looking geometric representation.
+
+Its visible irregularity is constrained by modular
+arithmetic, successor relations, and statistical laws.
+
+However:
+
+Geometric oscillation != Physical dynamics
+Modular admissibility != Primality
+Statistical expectation != Exact prediction
+Sequence reconstruction != Generative explanation
+
+
+Prime distinctions
+  -> RDGA: relational successor graph
+  -> SID: invariants, couplings, reconstruction
+  -> PED: parameters and evaluated properties
+  -> Q: admissibility
+  -> MFE: proposed dynamic extension
+
+The observed prime sequence is mathematically exact.
+The geometric representation is conventional.
+The dynamic interpretation remains a hypothesis.
+
+Can an independently specified relational transition
+generate the prime-gap sequence while preserving
+primality, consecutiveness, modular admissibility,
+and exact reconstruction, without simply embedding
+a primality oracle or the known sequence?
+
+That is the distinction between visualizing the
+path of the primes and deriving a generative law.
+
+
+INTRODUCTION
+
+The represention of consecutive primes as semicircular arcs
+alternating above and below a number line. Arc diameter encodes
+prime-gap magnitude. Blue represents smaller gaps; orange represents
+larger gaps. The precise color threshold is unspecified.
+
+The arithmetic determines the endpoints and gap magnitudes.
+Arc orientation and color are visualization conventions, not
+intrinsic properties of the primes.
+
+TYPES AND NOTATION
+
+N       = Natural numbers
+Z       = Integers
+R       = Real numbers
+B       = Boolean values {0,1}
+P       = Ordered set of prime numbers
+n:N     = Prime index, starting at 1
+p_n:P   = nth prime
+g_n:N   = Consecutive prime gap
+m_n:R   = Gap midpoint
+r_n:R   = Semicircle radius
+s_n     = Arc orientation in {-1,+1}
+x,y:R   = Visualization coordinates
+k:Z     = Integer residue-class parameter
+Q       = Admissibility predicate
+pi(x)   = Number of primes <= x
+ln(x)   = Natural logarithm
+mod     = Modular arithmetic
+iff     = If and only if
+=>      = Logical implication
+forall  = Universal quantifier
+exists  = Existential quantifier
+
+ARTIFACT
+
+Prime count: 40
+First prime: 2
+Last prime: 173
+Consecutive gaps: 39
+Total gap length: 171
+Mean gap: 171/39 = 57/13 ~= 4.384615
+Largest gap: 14, between 113 and 127
+Twin-prime pairs: 10
+
+Prime sequence:
+
+2,3,5,7,11,13,17,19,23,29,
+31,37,41,43,47,53,59,61,67,71,
+73,79,83,89,97,101,103,107,109,113,
+127,131,137,139,149,151,157,163,167,173
+
+Gap sequence:
+
+1,2,2,4,2,4,2,4,6,2,
+6,4,2,4,6,6,2,6,4,2,
+6,4,6,8,4,2,4,2,4,14,
+4,6,2,10,2,6,6,4,6
+
+Gap frequencies:
+
+Gap   Count   ASCII frequency
+ 1      1     *
+ 2     10     **********
+ 4     11     ***********
+ 6     13     *************
+ 8      1     *
+10      2     **
+14      1     *
+
+Total: 39
+
+FUNDAMENTAL EQUATIONS
+
+Prime-gap definition:
+
+g_n = p_(n+1) - p_n
+
+Prime reconstruction:
+
+p_(n+1) = p_n + g_n
+
+p_n = 2 + SUM(i=1 to n-1) g_i
+
+Gap midpoint:
+
+m_n = (p_n + p_(n+1))/2
+
+Semicircle radius:
+
+r_n = g_n/2
+
+Semicircle equation:
+
+(x - m_n)^2 + y^2 = r_n^2
+
+Selected semicircle:
+
+y_n(x) = s_n*sqrt(r_n^2 - (x-m_n)^2)
+
+Domain:
+
+p_n <= x <= p_(n+1)
+
+For strict alternation:
+
+s_n = (-1)^(n-1)
+
+The sign is a display convention, not a prime invariant.
+
+MODULAR STRUCTURE
+
+Every prime greater than 3 satisfies:
+
+p > 3 and Prime(p) => p = 6k +/- 1
+
+Equivalent:
+
+p mod 6 in {1,5}
+
+Residue classification:
+
+6k     -> divisible by 6
+6k+1   -> possible prime
+6k+2   -> divisible by 2
+6k+3   -> divisible by 3
+6k+4   -> divisible by 2
+6k+5   -> possible prime
+
+For consecutive primes greater than 3:
+
+Residue transition    Gap constraint
+1 -> 1                g mod 6 = 0
+5 -> 5                g mod 6 = 0
+5 -> 1                g mod 6 = 2
+1 -> 5                g mod 6 = 4
+
+These are necessary, not sufficient, conditions.
+
+All consecutive prime gaps after 2 -> 3 are even:
+
+p_n > 2 => g_n mod 2 = 0
+
+The mod-6 partition constrains possible transitions but
+does not independently determine which candidates are prime.
+
+TWIN-PRIME STRUCTURE
+
+Twin-prime condition:
+
+Prime(p) and Prime(p+2)
+
+For consecutive primes:
+
+g_n = 2
+
+Twin pairs in the artifact:
+
+(3,5), (5,7), (11,13), (17,19), (29,31),
+(41,43), (59,61), (71,73), (101,103), (107,109)
+
+For p > 3, a twin-prime pair must have the form:
+
+(6k-1,6k+1)
+
+Exception:
+
+(3,5)
+
+Only one pair of adjacent gaps of size 2 exists:
+
+3 -> 5 -> 7
+   2    2
+
+A twin-prime pair produces one gap-2 arc.
+Two adjacent gap-2 arcs represent a prime triplet.
+
+Whether infinitely many twin primes exist remains unproved.
+
+STATISTICAL FUNDAMENTALS
+
+Prime-counting function:
+
+pi(x) = #{p in P : p <= x}
+
+Prime Number Theorem:
+
+pi(x) ~ x/ln(x), as x -> infinity
+
+Approximate local mean gap:
+
+E[g near x] ~ ln(x)
+
+This is an asymptotic average, not an exact prediction
+of the next gap.
+
+Prime gaps are unbounded:
+
+forall G in N, exists n such that g_n > G
+
+Finite observations establish exact local patterns,
+not universal laws of prime-gap evolution.
+
+RDGA RELATIONS
+
+Types:
+
+PrimeNode = {p in N : Prime(p)}
+PrimeEdge = PrimeNode x PrimeNode
+Gap       = N
+Graph     = (V,E)
+
+Vertices:
+
+V = {p_1,p_2,...,p_40}
+
+Edges:
+
+E = {(p_n,p_(n+1)) : 1 <= n < 40}
+
+Edge weight:
+
+w(p_n,p_(n+1)) = g_n
+
+Relational reconstruction:
+
+p_n --g_n--> p_(n+1)
+
+Prime distinction
+    |
+    v
+Successor relation
+    |
+    v
+Gap magnitude
+    |
+    v
+Modular constraint
+    |
+    v
+Geometric projection
+    |
+    v
+Statistical evaluation
+
+The ordered graph preserves arithmetic adjacency.
+The semicircle drawing is a projection of that graph.
+
+STRUCTURAL DECOMPOSITION
+
+S = Structural invariants
+
+S = {
+  Prime(p_n),
+  p_n < p_(n+1),
+  p_n > 3 => p_n mod 6 in {1,5}
+}
+
+I = Relational couplings
+
+I = {
+  g_n = p_(n+1)-p_n,
+  E_n = (p_n,p_(n+1))
+}
+
+D = Reconstruction kernel
+
+D = {
+  p_(n+1) = p_n+g_n,
+  p_n = 2+SUM(i=1 to n-1)g_i
+}
+
+SID = (S,I,D)
+
+S identifies admissible arithmetic structure.
+I identifies consecutive-prime relationships.
+D reconstructs the ordered prime sequence from
+its initial value and complete gap sequence.
+
+EVALUATION PROJECTION
+
+PED = (P,E,D)
+
+P = Projection parameters
+
+P = {
+  g_n,
+  r_n = g_n/2,
+  s_n in {-1,+1}
+}
+
+E = Evaluated properties
+
+E = {
+  gap magnitude,
+  residue transition,
+  twin-prime condition,
+  gap frequency
+}
+
+D = Shared reconstruction kernel
+
+SID.D = PED.D
+
+The geometric projection is:
+
+(p_n,g_n,s_n) -> semicircle_n
+
+The display parameters do not constitute a
+physical momentum or flux law.
+
+ADMISSIBILITY
+
+Define:
+
+Prime:N -> B
+
+Q:N x N -> B
+
+Q(p,g) = 1 iff:
+
+  Prime(p)
+  and Prime(p+g)
+  and forall j in N:
+      0 < j < g => not Prime(p+j)
+
+Successor rule:
+
+p_(n+1) = p_n + g_n
+subject to Q(p_n,g_n) = 1
+
+This selects consecutive prime pairs exactly.
+
+Q does not independently predict g_n.
+It formalizes admissibility using primality.
+
+The residue constraint supplies a preliminary filter:
+
+p > 3 => p mod 6 in {1,5}
+
+Passing the residue filter does not establish primality.
+
+INTERPRETATION AND LIMITATIONS
+
+Established:
+
+1. Prime gaps define exact successor relations.
+2. All gaps after 2 -> 3 are even.
+3. Primes greater than 3 occupy 6k +/- 1 classes.
+4. Twin primes correspond to gaps of 2.
+5. Gap frequencies exhibit arithmetic structure.
+6. Average gaps increase logarithmically in scale.
+7. Prime gaps are unbounded.
+
+Representational choices:
+
+1. Alternating arc orientation.
+2. Color classification.
+3. Semicircular geometry.
+4. Visual resemblance to a wave.
+
+Unresolved:
+
+1. Infinitude of twin primes.
+2. Exact long-range behavior of prime gaps.
+3. Independent generative dynamics for the sequence.
+4. Whether an MFE transition can reproduce the
+   sequence without encoding primality testing
+   or previously known prime gaps.
+
+
