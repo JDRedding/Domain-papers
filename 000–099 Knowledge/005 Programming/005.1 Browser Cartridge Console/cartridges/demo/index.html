@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>BCC Interactive Demo</title>
+
+  <style>
+
+    :root {
+      color-scheme: dark;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      background: #101820;
+      color: #e8edf3;
+
+      font-family:
+        system-ui,
+        sans-serif;
+    }
+
+    .application {
+      width: min(90%, 600px);
+      padding: 32px;
+
+      text-align: center;
+
+      background: #1b2835;
+
+      border: 1px solid #394453;
+      border-radius: 8px;
+    }
+
+    h1 {
+      margin-top: 0;
+      color: #52c7b8;
+    }
+
+    .counter {
+      margin: 24px 0;
+
+      font-size: 4rem;
+      font-weight: 700;
+
+      color: #f2cf68;
+    }
+
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+    }
+
+    button {
+      min-width: 100px;
+      padding: 12px 20px;
+
+      background: #52c7b8;
+      color: #07110f;
+
+      border: 0;
+      border-radius: 6px;
+
+      font: inherit;
+      font-weight: 700;
+
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #75e0d0;
+    }
+
+    button:focus-visible {
+      outline: 3px solid #f2cf68;
+      outline-offset: 3px;
+    }
+
+    #reset-button {
+      background: #394453;
+      color: #e8edf3;
+    }
+
+    #reset-button:hover {
+      background: #526174;
+    }
+
+    #status {
+      margin-top: 24px;
+      color: #aab6c5;
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <main class="application">
+
+    <h1>Interactive Demo</h1>
+
+    <p>
+      Browser Cartridge Console v0.1
+    </p>
+
+    <p>
+      Cartridge: example.demo
+    </p>
+
+    <div
+      id="counter"
+      class="counter"
+      role="status"
+      aria-live="polite"
+    >
+      0
+    </div>
+
+    <div class="controls">
+
+      <button
+        id="decrement-button"
+        type="button"
+      >
+        Decrease
+      </button>
+
+      <button
+        id="increment-button"
+        type="button"
+      >
+        Increase
+      </button>
+
+      <button
+        id="reset-button"
+        type="button"
+      >
+        Reset
+      </button>
+
+    </div>
+
+    <p id="status">
+      Cartridge initialized.
+    </p>
+
+  </main>
+
+  <script>
+
+    "use strict";
+
+    /* APPLICATION STATE */
+
+    const state = {
+      count: 0,
+      minimum: -999,
+      maximum: 999
+    };
+
+    /* DOM REFERENCES */
+
+    const counter =
+      document.getElementById("counter");
+
+    const status =
+      document.getElementById("status");
+
+    const incrementButton =
+      document.getElementById("increment-button");
+
+    const decrementButton =
+      document.getElementById("decrement-button");
+
+    const resetButton =
+      document.getElementById("reset-button");
+
+    /* DISPLAY UPDATE */
+
+    function render() {
+
+      counter.textContent = state.count;
+
+      decrementButton.disabled =
+        state.count <= state.minimum;
+
+      incrementButton.disabled =
+        state.count >= state.maximum;
+
+    }
+
+    /* STATE TRANSITIONS */
+
+    function increment() {
+
+      if (state.count >= state.maximum) {
+        return;
+      }
+
+      state.count++;
+
+      status.textContent =
+        "Counter increased.";
+
+      render();
+    }
+
+    function decrement() {
+
+      if (state.count <= state.minimum) {
+        return;
+      }
+
+      state.count--;
+
+      status.textContent =
+        "Counter decreased.";
+
+      render();
+    }
+
+    function reset() {
+
+      state.count = 0;
+
+      status.textContent =
+        "Counter reset.";
+
+      render();
+    }
+
+    /* INPUT HANDLERS */
+
+    incrementButton.addEventListener(
+      "click",
+      increment
+    );
+
+    decrementButton.addEventListener(
+      "click",
+      decrement
+    );
+
+    resetButton.addEventListener(
+      "click",
+      reset
+    );
+
+    /* INITIALIZATION */
+
+    render();
+
+  </script>
+
+</body>
+</html>
