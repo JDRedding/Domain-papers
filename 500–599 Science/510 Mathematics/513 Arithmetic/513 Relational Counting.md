@@ -302,6 +302,59 @@ $$
 
 This separates the generation of relational number from its entropy-based evaluation.
 
+# Appendix: Macro-Count vs. Micro-Distribution
+
+Relational counting distinguishes two complementary mathematical evaluations: **macro-count**, which identifies the number of distinct relational equivalence classes, and **micro-distribution**, which evaluates their dynamically moderated weights. Macro-count and micro-distribution are complementary projections of the same relational construction, not interchangeable definitions of counting. This distinction provides a foundation for investigating how relational arithmetic can preserve structural identity while permitting dynamically evolving evaluations.
+
+## 1. Macro-Count: Quotient Cardinality
+
+$$
+K(X)=|{Conf}(X)/\sim_{RDG}|
+$$
+
+Where:
+- $X$: relational domain.
+- ${Conf}(X)$: generated admissible relational configurations.
+- $\sim_{RDG}$: RDG-allowed equivalence relation.
+- $K(X)$: number of distinct equivalence classes.
+
+Macro-count measures the number of distinguishable relational configurations modulo symmetry.
+
+## 2. Micro-Distribution: Entropy-Weighted Evaluation
+
+$$
+\mathcal{N}_{RDG}(X;Q)=-\sum_{c\in\mathcal{C}_X}p_Q(c)\log p_Q(c)
+$$
+
+Where:
+- $\mathcal{C}_X={Conf}(X)/\sim_{RDG}$: quotient classes.
+- $c$: an equivalence class.
+- $p_Q(c)$: normalized Q-moderated probability of class $c$.
+- $Q$: admissibility and dynamic moderation.
+- $\mathcal{N}_{RDG}(X;Q)$: entropy-weighted relational evaluation.
+
+Micro-distribution measures how relational weight is distributed across the quotient classes, rather than counting those classes directly.
+
+## 3. Unified Relational Number Construction
+
+Both evaluations arise from a richer generative structure:
+
+$$
+\mathfrak{N}(X)=(\mathcal{C}_X,p_Q,\mathcal{G}_X)
+$$
+
+Where:
+- $\mathcal{C}_X$: generated relational quotient structure.
+- $p_Q$: Q-moderated probability distribution.
+- $\mathcal{G}_X$: admissible generators and composition rules.
+- $\mathfrak{N}(X)$: proposed relational-number structure.
+
+The resulting distinction is:
+
+- **Relational number:** the generated mathematical structure.
+- **Macro-count:** the number of distinct relational equivalence classes.
+- **Micro-distribution:** the entropy-based evaluation of their dynamic weights.
+
 # Appendix: Open Questions
 
 1. **Relational Zero:** Can zero be generated as the absence of an admissible distinction without assuming an empty set?
