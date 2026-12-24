@@ -409,11 +409,11 @@ The proposed RDG approach investigates whether counting can instead be generated
 A candidate construction is:
 
 $$
-\mathcal{C}_X=\operatorname{Conf}(X)/{\sim_{\mathrm{RDG}}}
+\mathcal{C}_X={Conf}(X)/{\sim_{\mathrm{RDG}}}
 $$
 
 Where:
-- $\operatorname{Conf}(X)$: Generated configurations associated with $X$.
+- ${Conf}(X)$: Generated configurations associated with $X$.
 - $\sim_{\mathrm{RDG}}$: Proposed relational equivalence relation.
 - $\mathcal{C}_X$: Generated quotient structure.
 
