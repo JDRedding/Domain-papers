@@ -414,7 +414,7 @@ The resulting distinction is:
 # Appendix: Questions
 
 ## Open
-- **Relational One:** Can unity be generated through a minimal admissible relational closure?
+
 - **Relational Succession:** Can a successor operation be constructed through admissible relational generation?
 - **Arithmetic Composition:** Can addition and multiplication emerge from operations on relational configurations?
 - **Algebraic Laws:** Under which conditions do closure, associativity, identity, commutativity, and distributivity hold?
@@ -424,6 +424,7 @@ The resulting distinction is:
 
 ## Tentative answers
 - **Relational Zero:** Can zero be generated as the absence of an admissible distinction without assuming an empty set? Relational zero is the Q□-bounded condition in which no generated relational distinction is currently admitted. It is not defined by an empty set, absolute nothingness, or a characterization of the unknown remainder. Subsequent admissible generation may produce distinctions without contradicting the prior zero condition.
+- **Relational One:** Can unity be generated through a minimal admissible relational closure?  Yes. Relational One can be generated as the smallest nontrivial, recursively closed relational construction that satisfies Q-admissibility and the coherence conditions of persistence, ordering, separation, and uniformity. Unity arises from minimal coherent relational closure, not from assuming a single element or invoking the Q□ boundary. 
 
 # Appendix: Construction Pipeline
 
