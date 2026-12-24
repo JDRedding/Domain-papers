@@ -411,19 +411,19 @@ Where $X,Y$ are discrete random variables with well-defined probability distribu
 Precision:
 
 $$
-\operatorname{Precision}=\frac{TP}{TP+FP}
+{Precision}=\frac{TP}{TP+FP}
 $$
 
 Recall:
 
 $$
-\operatorname{Recall}=\frac{TP}{TP+FN}
+{Recall}=\frac{TP}{TP+FN}
 $$
 
 F1 score:
 
 $$
-F_1=2\frac{\operatorname{Precision}\operatorname{Recall}}{\operatorname{Precision}+\operatorname{Recall}}
+F_1=2\frac{{Precision}{Recall}}{{Precision}+{Recall}}
 $$
 
 Where:
