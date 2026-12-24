@@ -244,6 +244,20 @@ This is the canonical RDG counting operator.
 
 The objective is to establish RDG relational arithmetic as an independent, generative mathematical foundation, rather than merely an entropy-weighted extension of conventional counting. Existing mathematical systems serve as comparative references and interoperability targets, not as assumed foundational primitives.
 
+## **Comparison with other counting systems**
+
+| System | What it counts | Why RDG rejects it |
+|--------|----------------|--------------------|
+| ZF cardinality | elements | RDG has no elements |
+| Ordinals | order-type | RDG is not linear |
+| Measure | volume | RDG is discrete-relational |
+| Homotopy | deformation classes | lacks operator weighting |
+| Category theory | isomorphism classes | missing dynamic weights |
+| Entropy | distribution complexity | ✔ matches Q-slice |
+| Quotient counting | equivalence classes | ✔ matches SID/PED |
+
+RDG counting = **entropy × quotient × relational geometry**.
+
 ## 🧭 Relational Counting Table
 
 | Candidate | Relations | Verdict |
@@ -259,21 +273,6 @@ The objective is to establish RDG relational arithmetic as an independent, gener
 | Quotient counting | equivalence classes | ✔️ strongest |
 
 **Closest establish relation system: entropy‑weighted quotient counting.**
-
-## **Comparison with other counting systems**
-
-| System | What it counts | Why RDG rejects it |
-|--------|----------------|--------------------|
-| ZF cardinality | elements | RDG has no elements |
-| Ordinals | order-type | RDG is not linear |
-| Measure | volume | RDG is discrete-relational |
-| Homotopy | deformation classes | lacks operator weighting |
-| Category theory | isomorphism classes | missing dynamic weights |
-| Entropy | distribution complexity | ✔ matches Q-slice |
-| Quotient counting | equivalence classes | ✔ matches SID/PED |
-
-RDG counting = **entropy × quotient × relational geometry**.
-
 
 ## Relational Number Construction
 
