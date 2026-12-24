@@ -1,4 +1,5 @@
 RDG Noether Theorem
+530.15 Mathematical physics
 -------------------
 Given a SID-automorphism δq = ε K and time shift δt = ε ξ:
 
