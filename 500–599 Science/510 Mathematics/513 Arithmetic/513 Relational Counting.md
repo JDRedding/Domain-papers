@@ -327,7 +327,12 @@ $$
 $$
 
 Where:
-- $\mathcal{C}_{X}={Conf}{X}\sim_{RDG}$: quotient classes.
+- Quotient classes:
+
+$$
+\mathcal{C}_X = {Conf}(X) / \sim_{\mathrm{RDG}}
+$$
+
 - $c$: an equivalence class.
 - $p_Q(c)$: normalized Q-moderated probability of class $c$.
 - $Q$: admissibility and dynamic moderation.
