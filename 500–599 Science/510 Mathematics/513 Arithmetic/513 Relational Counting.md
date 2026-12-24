@@ -119,6 +119,8 @@ This matches:
 - Kolmogorov complexity  
 - information geometry  
 
+*Entropy analogues*: Shannon entropy and Kolmogorov complexity are not interchangeable; They as related but distinct information-theoretic concepts
+
 ---
 
 ### **3. Category‑theoretic invariants**  
@@ -343,4 +345,6 @@ This separates the generation of relational number from its entropy-based evalua
                   v
              Entropy Scalar
 
-
+Notes: 
+- *Quotient counting*: Uses ${X}\sim$, while the pipeline uses ${Conf}{X}\sim$; Standardize on the generated configuration space
+- *Dynamic invariance*: Entropy can change as Q-weights evolve; Distinguish symmetry invariance from dynamic conservation
