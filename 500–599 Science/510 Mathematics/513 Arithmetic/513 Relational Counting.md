@@ -327,7 +327,7 @@ $$
 $$
 
 Where:
-- $\mathcal{C}_X={Conf}(X)/\sim_{RDG}$: quotient classes.
+- $\mathcal{C}_{X}={Conf}{X}\sim_{RDG}$: quotient classes.
 - $c$: an equivalence class.
 - $p_Q(c)$: normalized Q-moderated probability of class $c$.
 - $Q$: admissibility and dynamic moderation.
@@ -344,7 +344,7 @@ $$
 $$
 
 Where:
-- $\mathcal{C}_X$: generated relational quotient structure.
+- $\mathcal{C}_{X}$: generated relational quotient structure.
 - $p_Q$: Q-moderated probability distribution.
 - $\mathcal{G}_X$: admissible generators and composition rules.
 - $\mathfrak{N}(X)$: proposed relational-number structure.
