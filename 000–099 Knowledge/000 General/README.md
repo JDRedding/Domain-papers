@@ -587,22 +587,7 @@ The collection supports four complementary investigative approaches.
 
 **Critical:** Evaluate claims against source artifacts, formal assumptions, and available evidence.
 
-## 16. Future Work
-
-- Verify exact Dewey Decimal assignments.
-- Normalize filenames and directory conventions.
-- Build reciprocal links among related documents.
-- Create searchable indexes of concepts, source artifacts, and equations.
-- Develop structured provenance records.
-- Distinguish information representation from semantic interpretation.
-- Compare classification hierarchies with relational knowledge graphs.
-- Investigate generative computing and relational systems.
-- Develop explicit SID/PED/MFE/Q representations where appropriate.
-- Test admissibility, invariance, and reconstruction.
-- Preserve unresolved structures and residuals for mathematical archaeology.
-- Maintain repository-specific classifications without presenting them as official DDC assignments.
-
-## 17. Cataloging Principle
+## 16. Cataloging Principle
 
 ```text
 Take Note
