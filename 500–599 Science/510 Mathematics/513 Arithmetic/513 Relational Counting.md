@@ -228,22 +228,6 @@ $$
 
 ---
 
-# **Comparison with other counting systems**
-
-| System | What it counts | Why RDG rejects it |
-|--------|----------------|--------------------|
-| ZF cardinality | elements | RDG has no elements |
-| Ordinals | order-type | RDG is not linear |
-| Measure | volume | RDG is discrete-relational |
-| Homotopy | deformation classes | lacks operator weighting |
-| Category theory | isomorphism classes | missing dynamic weights |
-| Entropy | distribution complexity | ✔ matches Q-slice |
-| Quotient counting | equivalence classes | ✔ matches SID/PED |
-
-RDG counting = **entropy × quotient × relational geometry**.
-
----
-
 # Appendix: **Compact operator form**  
 ASCII-stable operator notation:
 
@@ -275,6 +259,20 @@ The objective is to establish RDG relational arithmetic as an independent, gener
 | Quotient counting | equivalence classes | ✔️ strongest |
 
 **Closest establish relation system: entropy‑weighted quotient counting.**
+
+## **Comparison with other counting systems**
+
+| System | What it counts | Why RDG rejects it |
+|--------|----------------|--------------------|
+| ZF cardinality | elements | RDG has no elements |
+| Ordinals | order-type | RDG is not linear |
+| Measure | volume | RDG is discrete-relational |
+| Homotopy | deformation classes | lacks operator weighting |
+| Category theory | isomorphism classes | missing dynamic weights |
+| Entropy | distribution complexity | ✔ matches Q-slice |
+| Quotient counting | equivalence classes | ✔ matches SID/PED |
+
+RDG counting = **entropy × quotient × relational geometry**.
 
 
 ## Relational Number Construction
