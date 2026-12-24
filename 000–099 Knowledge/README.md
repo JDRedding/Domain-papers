@@ -163,6 +163,24 @@ Research and design connections:
 
 "Math Creatures" is the collection's creative name. The underlying artifacts are mathematical gaming cards, not a proposed class of mathematical entities.
 
+#### Cards
+
+**Directory:** `Cards/`
+
+Supporting card-based reference materials and reusable informational artifacts.
+
+Possible research uses:
+- Compact reference entries
+- Concept summaries
+- Cross-references
+- Catalog records
+- Research prompts
+
+### Parent-Level Documents
+
+- `* 000–099 Knowledge Folders.md` - Master classification and directory reference.
+- `* 070.5 Publish first, publish often.md` - Publishing practice and communication strategy.
+
 ### 050 Magazines
 
 **Directory:** `050 Magazines/`
@@ -260,24 +278,6 @@ Research connections:
 - Textual comparison
 - Material history
 - Mathematical archaeology
-
-### Cards
-
-**Directory:** `Cards/`
-
-Supporting card-based reference materials and reusable informational artifacts.
-
-Possible research uses:
-- Compact reference entries
-- Concept summaries
-- Cross-references
-- Catalog records
-- Research prompts
-
-### Parent-Level Documents
-
-- `* 000–099 Knowledge Folders.md` - Master classification and directory reference.
-- `* 070.5 Publish first, publish often.md` - Publishing practice and communication strategy.
 
 ## 4. Fundamental Information Types
 
