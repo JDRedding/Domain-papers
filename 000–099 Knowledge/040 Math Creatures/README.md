@@ -35,7 +35,7 @@ The creatures are representations of mathematics, not independent mathematical e
 
 The 040–049 range is normally unassigned in DDC. Its use for Math Creatures is specific to this repository.
 
-## 4. Design
+## 3. Design
 
 Each creature is represented by a structured record:
 
