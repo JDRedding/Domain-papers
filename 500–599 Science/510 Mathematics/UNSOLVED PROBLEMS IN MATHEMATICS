@@ -1,0 +1,325 @@
+UNSOLVED PROBLEMS IN MATHEMATICS
+Classification: Number Theory, Algebra, Geometry, Topology, Analysis, Dynamics, Computation, Mathematical Physics
+
+Open mathematical problems reveal limits in proof,
+construction, representation, computation, and dynamics.
+Systematic investigation begins with exact definitions,
+explicit assumptions, known results, and unresolved
+conditions before introducing new interpretations.
+
+Artifact -> Catalog -> Compare -> Cross-reference
+         -> Extract structure -> Interpret -> Argue
+
+For each problem record:
+ID: Unique identifier.
+Field: Mathematical discipline.
+Type: Existence, uniqueness, regularity, etc.
+Domain: Sets and spaces involved.
+Variables: Symbols, types, and ranges.
+Statement: Exact proposition or question.
+Assumptions: Required hypotheses.
+Relations: Equations and constraints.
+Dynamics: Evolution or generating rules, if present.
+Invariants: Quantities preserved under operations.
+Known: Established theorems and special cases.
+Residual: Conditions not yet resolved.
+Verification: Computational, formal, or analytic evidence.
+Status: Open, claimed, active, or solved.
+Sources: Primary statements and dated references.
+
+Distinction -> Relation -> Dynamics -> Structure
+-> Geometry -> Representation -> Verification
+-> Interpretation -> New Distinctions
+
+This is an interpretive research sequence, not a theorem asserting mathematical equivalence among the problems.
+
+INTRODUCTION
+Unsolved mathematical problems concern statements or constructions without generally accepted resolutions. They range from elementary integer sequences to complex geometric, analytic, computational, and quantum systems.
+
+Fundamental types:
+Conjecture: Statement awaiting proof or counterexample.
+Open problem: Question without an accepted resolution.
+Theorem: Statement established by proof.
+Partial result: Proof under restricted conditions.
+Computational verification: Finite testing of cases.
+Formal verification: Machine checking of a formal statement and proof.
+Existence: Whether an object satisfying given conditions exists.
+Construction: A procedure generating such an object.
+Uniqueness: Whether the object is determined up to specified equivalence.
+Regularity: Whether a solution maintains required smoothness.
+Admissibility: Whether an object satisfies defined constraints.
+
+RECURRING MATHEMATICAL OBSTRUCTIONS
+
+Finite verification != universal proof.
+Local regularity != global regularity.
+Existence != constructive generation.
+Formal proof != automatic semantic equivalence.
+Numerical evidence != exact theorem.
+Classical dynamics != quantum construction.
+A restricted case != the general conjecture.
+Proposed proof != accepted resolution.
+Official prize status != independent mathematical assessment.
+
+
+MILLENNIUM PRIZE PROBLEMS
+Established: Clay Mathematics Institute, 2000.
+Original problems: 7.
+Prize allocation: USD 1,000,000 per problem.
+Official classifications: 1 solved, 3 active, 3 unsolved.
+Recent proof claims require separate mathematical and institutional assessment.
+
+.1 Riemann Hypothesis
+Field: Analytic Number Theory.
+Type: Spectral zeros, prime distribution.
+Status: Active (Clay classification).
+zeta(s) = sum(n=1..infinity) 1/n^s, Re(s)>1
+RH: zeta(s)=0 and s nontrivial => Re(s)=1/2
+Variables:
+s = sigma+it in C
+sigma = real component
+t = imaginary component
+n in N+ = positive integer
+Fundamental: Analytic continuation of zeta(s) and the relationship between its zeros and prime distribution.
+
+.2 P versus NP
+Field: Computational Complexity.
+Type: Decision, verification, construction.
+Status: Unsolved.
+P ?= NP
+P = problems decidable in polynomial time.
+NP = problems with polynomial-time verifiable yes-certificates.
+Variables:
+n = input length
+T(n) = algorithmic running time
+k = fixed nonnegative integer exponent
+Polynomial bound: T(n)=O(n^k)
+Fundamental: Efficient verification does not establish efficient solution.
+
+.3 Navier-Stokes Existence and Smoothness
+Field: Partial Differential Equations, Fluid Dynamics.
+Type: Evolution, existence, regularity.
+Status: Active (Clay classification).
+du/dt+(u.grad)u = -grad(p)+nu*Delta(u)+f
+div(u)=0
+Variables:
+u(x,t) in R^3 = velocity field
+x in R^3 = spatial coordinate
+t>=0 = time
+p = pressure divided by density
+nu>0 = kinematic viscosity
+f = external force per unit mass
+Delta = Laplacian
+Fundamental: Global existence and smoothness, or breakdown, under the precise three-dimensional prize conditions.
+
+.4 Birch and Swinnerton-Dyer Conjecture
+Field: Arithmetic Geometry.
+Type: Algebraic-analytic correspondence.
+Status: Active (Clay classification).
+rank(E(Q)) ?= ord_(s=1)L(E,s)
+Variables:
+E = elliptic curve over Q
+E(Q) = group of rational points
+rank = rank of its free abelian part
+L(E,s) = associated L-function
+ord_(s=1) = order of vanishing at s=1
+Fundamental: Relates rational-point structure to analytic behavior. The refined leading-coefficient formula is an additional issue.
+
+.5 Hodge Conjecture
+Field: Algebraic Geometry, Topology.
+Type: Cohomological representation.
+Status: Unsolved.
+H^(2p)(X,Q) intersect H^(p,p)(X)
+  ?= span_Q{[Z] : Z algebraic cycle of codimension p}
+Variables:
+X = smooth complex projective variety
+p = nonnegative integer
+H^(2p)(X,Q) = rational cohomology
+H^(p,p)(X) = Hodge component
+[Z] = cohomology class of an algebraic cycle
+Fundamental: Whether rational Hodge classes arise from algebraic cycles.
+
+.6 Yang-Mills Existence and Mass Gap
+Field: Quantum Field Theory, Gauge Theory.
+Type: Quantum construction, spectral gap.
+Status: Unsolved.
+F_mu,nu = partial_mu A_nu-partial_nu A_mu+[A_mu,A_nu]
+D^mu F_mu,nu = 0
+Delta = E_1-E_0 > 0
+Variables:
+A_mu = gauge connection
+F_mu,nu = field strength
+D_mu = gauge-covariant derivative
+E_0 = vacuum energy
+E_1 = bottom of nonvacuum excitation spectrum
+Delta = mass/energy gap in appropriate units
+Fundamental: Rigorous nontrivial four-dimensional quantum Yang-Mills construction with positive mass gap. Classical field equations alone do not establish the quantum result.
+
+.7 Poincare Conjecture
+Field: Geometric Topology.
+Type: Classification.
+Status: Solved by Grigori Perelman.
+M^3 homeomorphic to S^3
+Assumptions:
+M^3 = closed, connected, simply connected 3-manifold
+S^3 = three-dimensional sphere
+Fundamental: Ricci flow and geometrization.
+
+
+NUMBER THEORY AND DISCRETE DYNAMICS
+
+.1 Twin Prime Conjecture
+Type: Prime distribution.
+p and p+2 prime for infinitely many p.
+p in P = prime number.
+Open: Infinitude of prime pairs separated by exactly 2.
+
+.2 Goldbach Conjecture
+Type: Additive number theory.
+2n=p+q, n>=2, p,q in P.
+Open: Every even integer greater than 2 is the sum of two primes.
+
+.3 Odd Perfect Numbers
+Type: Divisor arithmetic.
+sigma(n)=2n, n odd, n>1.
+sigma(n)=sum of positive divisors of n.
+Open: Existence of any odd perfect number.
+
+.4 Collatz Conjecture
+Type: Discrete dynamical system.
+C(n) = n/2    if n even
+C(n) = 3n+1   if n odd
+n in N+
+Conjecture: For every n>0, some k>=0 satisfies C^k(n)=1.
+C^k = k-fold iteration.
+Fundamental: Simple local rules with unresolved universal long-term behavior.
+
+.5 Lehmer's Totient Problem
+Type: Divisibility.
+phi(n) divides n-1, n>1.
+phi(n) = Euler totient function.
+Open: Whether any composite n satisfies this condition.
+
+.6 196 Palindrome Problem
+Type: Iterative arithmetic.
+R(n)=n+rev_10(n)
+n_0=196
+n_(k+1)=R(n_k)
+rev_10 = reversal of decimal digits.
+Open: Whether any iterate is a decimal palindrome.
+
+.7 Legendre's Conjecture
+Type: Prime intervals.
+For every n>=1, exists prime p:
+n^2 < p < (n+1)^2.
+
+.8 Erdos-Straus Conjecture
+Type: Diophantine equations.
+4/n=1/x+1/y+1/z
+n>=2; x,y,z in N+.
+Open: Existence of a positive-integer solution for every n.
+
+
+GEOMETRY AND COMBINATORICS
+
+.1 Hadamard Matrix Conjecture
+Type: Discrete matrix construction.
+H in {-1,+1}^(n x n)
+H*H^T=nI
+n=4k, k>=1
+Variables:
+H = square sign matrix
+H^T = transpose
+I = identity matrix
+Open: Existence for every positive order divisible by 4.
+
+.2 Happy Ending Problem
+Type: Discrete geometry.
+ES(m) = minimum N such that every N-point set
+in general position in R^2 contains m points
+forming a convex m-gon.
+m>=3
+General position = no three points collinear.
+Open: Exact ES(m) for general m.
+
+.3 Perfect Cuboid
+Type: Integer geometry.
+a^2+b^2=d_1^2
+a^2+c^2=d_2^2
+b^2+c^2=d_3^2
+a^2+b^2+c^2=D^2
+a,b,c,d_1,d_2,d_3,D in N+
+Variables:
+a,b,c = edges
+d_1,d_2,d_3 = face diagonals
+D = space diagonal
+Open: Existence of a positive-integer solution.
+
+ALGEBRA, ANALYSIS, AND TOPOLOGY
+
+.1 Inverse Galois Problem
+Type: Algebraic realization.
+For every finite group G, does there exist
+a finite Galois extension K/Q such that:
+Gal(K/Q) is isomorphic to G?
+
+.2 Jacobian Conjecture
+Type: Polynomial invertibility.
+F:C^n -> C^n polynomial
+det(JF)=nonzero constant
+Conjecture: F has a polynomial inverse.
+JF = Jacobian matrix of F.
+
+.3 Euler-Mascheroni Irrationality
+Type: Mathematical analysis.
+gamma=lim(n->infinity)(sum(k=1..n)1/k-ln(n))
+Open: gamma irrational?
+
+.4 Generalized Poincare Questions
+Type: Higher-dimensional topology.
+Investigate classification of manifolds
+under homeomorphism, PL equivalence,
+and diffeomorphism.
+These categories must remain distinct.
+The topological generalized Poincare conjecture
+is solved; related smooth and PL questions remain.
+
+
+STRUCTURAL CLASSIFICATION
+
+Distribution and arithmetic:
+Riemann, Goldbach, Twin Primes, Legendre.
+
+Iteration and evolution:
+Collatz, Navier-Stokes, 196 Palindrome.
+
+Existence and construction:
+Odd Perfect Numbers, Perfect Cuboid, Hadamard.
+
+Representation and correspondence:
+Hodge, Birch-Swinnerton-Dyer, Inverse Galois.
+
+Computation and verification:
+P versus NP, Jacobian invertibility.
+
+Geometry and classification:
+Poincare, Happy Ending, generalized topology.
+
+Quantum dynamics and spectral structure:
+Yang-Mills Mass Gap.
+
+
+EXTERNAL ARTICLES AND REFERENCES
+
+Clay Mathematics Institute:
+https://www.claymath.org/millennium-problems/
+
+Official Millennium Problem Descriptions:
+https://www.claymath.org/library/monographs/MPPc.pdf
+
+Wolfram MathWorld, Unsolved Problems:
+https://mathworld.wolfram.com/UnsolvedProblems.html
+
+Wikipedia, List of Unsolved Problems:
+https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics
+
