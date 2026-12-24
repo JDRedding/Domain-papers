@@ -36,7 +36,7 @@ Counting must therefore:
 3. **Weight configurations by dynamic relevance**  
 4. **Produce a scalar invariant under SID/PED/Q evolution**
 
-Entropy‑quotient counting is the *only* operator that satisfies all four.
+Entropy‑quotient counting is the canonical operator that satisfies all four.
 
 # Hybrid Set Theory 
 
@@ -302,6 +302,57 @@ $$
 
 This separates the generation of relational number from its entropy-based evaluation.
 
+
+### Notation
+
+| Symbol | Definition |
+|---|---|
+| $X$ | Relational domain |
+| ${Conf}(X)$ | Generated admissible relational configurations |
+| $\sim_{\mathrm{RDG}}$ | RDG-allowed equivalence relation |
+| $\mathcal{C}_X$ | Quotient classes of relational configurations |
+| $K(X)$ | Macro-count of distinct equivalence classes |
+| $Q$ | Admissibility and dynamic moderation |
+| $p_Q(c)$ | Normalized Q-moderated probability of class $c$ |
+| $\mathcal{N}_{\mathrm{RDG}}(X;Q)$ | Entropy-weighted relational evaluation |
+| $\mathcal{G}_X$ | Admissible generators and composition rules |
+| $\mathfrak{N}(X)$ | Unified generative relational-number structure |
+
+### Counting Equations
+
+These equations provide a shared reference for relational counting, distinguishing generated structure, macro-count, micro-distribution, and unified relational-number construction.
+
+### 1. Generated Quotient Structure
+
+$$
+\mathcal{C}_X = {Conf}(X) / \sim_{\mathrm{RDG}}
+$$
+
+### 2. Macro-Count
+
+$$
+K(X) = |\mathcal{C}_X|
+$$
+
+### 3. Micro-Distribution
+
+$$
+\mathcal{N}_{\mathrm{RDG}}(X;Q) = -\sum_{c\in\mathcal{C}_X}p_Q(c)\log p_Q(c)
+$$
+
+### 4. Unified Relational-Number Construction
+
+$$
+\mathfrak{N}(X) = (\mathcal{C}_X,p_Q,\mathcal{G}_X)
+$$
+
+### Normalization Condition
+
+$$
+p_Q(c)\geq 0,\qquad \sum_{c\in\mathcal{C}_X}p_Q(c)=1
+$$
+
+
 # Appendix: Macro-Count vs. Micro-Distribution
 
 Relational counting distinguishes two complementary mathematical evaluations: **macro-count**, which identifies the number of distinct relational equivalence classes, and **micro-distribution**, which evaluates their dynamically moderated weights. Macro-count and micro-distribution are complementary projections of the same relational construction, not interchangeable definitions of counting. This distinction provides a foundation for investigating how relational arithmetic can preserve structural identity while permitting dynamically evolving evaluations.
@@ -404,5 +455,5 @@ The resulting distinction is:
              Entropy Scalar
 
 Notes: 
-- *Quotient counting*: Uses ${X}\sim$, while the pipeline uses ${Conf}{X}\sim$; Standardize on the generated configuration space
+- *Quotient counting*: Uses ${X}\sim$, while the pipeline uses ${Conf}{X}\sim$; Either are acceptibale, use on ${Conf}{X}\sim$ the generated configuration space when necessary to be explicit
 - *Dynamic invariance*: Entropy can change as Q-weights evolve; Distinguish symmetry invariance from dynamic conservation
