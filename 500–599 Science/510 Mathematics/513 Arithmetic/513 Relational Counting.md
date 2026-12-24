@@ -411,16 +411,19 @@ The resulting distinction is:
 - **Macro-count:** the number of distinct relational equivalence classes.
 - **Micro-distribution:** the entropy-based evaluation of their dynamic weights.
 
-# Appendix: Open Questions
+# Appendix: Questions
 
-1. **Relational Zero:** Can zero be generated as the absence of an admissible distinction without assuming an empty set?
-2. **Relational One:** Can unity be generated through a minimal admissible relational closure?
-3. **Relational Succession:** Can a successor operation be constructed through admissible relational generation?
-4. **Arithmetic Composition:** Can addition and multiplication emerge from operations on relational configurations?
-5. **Algebraic Laws:** Under which conditions do closure, associativity, identity, commutativity, and distributivity hold?
-6. **Dynamic Invariance:** Which relational quantities remain invariant under SID/PED/Q evolution, and which vary?
-7. **Uniqueness:** Under what axioms, if any, is entropy-weighted quotient counting uniquely determined?
-8. **Classical Reconstruction:** Can conventional natural-number arithmetic be recovered as a restricted projection of relational arithmetic?
+## Open
+- **Relational One:** Can unity be generated through a minimal admissible relational closure?
+- **Relational Succession:** Can a successor operation be constructed through admissible relational generation?
+- **Arithmetic Composition:** Can addition and multiplication emerge from operations on relational configurations?
+- **Algebraic Laws:** Under which conditions do closure, associativity, identity, commutativity, and distributivity hold?
+ **Dynamic Invariance:** Which relational quantities remain invariant under SID/PED/Q evolution, and which vary?
+- **Uniqueness:** Under what axioms, if any, is entropy-weighted quotient counting uniquely determined?
+- **Classical Reconstruction:** Can conventional natural-number arithmetic be recovered as a restricted projection of relational arithmetic?
+
+## Tentative answers
+- **Relational Zero:** Can zero be generated as the absence of an admissible distinction without assuming an empty set? Relational zero is the Q□-bounded condition in which no generated relational distinction is currently admitted. It is not defined by an empty set, absolute nothingness, or a characterization of the unknown remainder. Subsequent admissible generation may produce distinctions without contradicting the prior zero condition.
 
 # Appendix: Construction Pipeline
 
