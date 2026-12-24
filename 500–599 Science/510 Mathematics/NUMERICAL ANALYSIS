@@ -1,0 +1,446 @@
+NUMERICAL ANALYSIS
+Classification: Applied Mathematics, Computational Mathematics, Scientific Computing
+
+Numerical analysis connects continuous mathematics with finite computational procedures. Its central task is not merely producing approximate answers, but establishing when those answers are accurate, stable, convergent, and reliable.
+
+Core distinctions:
+Problem conditioning != algorithmic stability.
+Accuracy != precision.
+Convergence != correctness of the mathematical model.
+Small residual != necessarily small forward error.
+Finite computation != exact mathematical proof.
+Numerical approximation != physical validation.
+
+1. INTRODUCTION
+Numerical analysis studies algorithms for approximating solutions to mathematical problems, particularly those involving continuous quantities. Its primary concerns are accuracy, efficiency, convergence, conditioning, and numerical stability.
+
+Fundamental types:
+Exact solution: Mathematically precise result.
+Approximation: Computed estimate of an exact quantity.
+Algorithm: Finite sequence of computational operations.
+Iteration: Repeated application of an update rule.
+Discretization: Representation of continuous structures by finite data.
+Convergence: Approach toward a target solution.
+Stability: Control of error amplification.
+Conditioning: Sensitivity of the underlying problem.
+Consistency: Agreement of a discretization with its continuous model as resolution improves.
+
+Continuous mathematical problem
+-> Define variables and assumptions
+-> Select numerical representation
+-> Discretize or approximate
+-> Construct computational algorithm
+-> Evaluate conditioning
+-> Analyze consistency and stability
+-> Execute numerical computation
+-> Estimate approximation and round-off errors
+-> Verify convergence
+-> Interpret computed result
+
+2. NOTATION
+x in R = exact scalar value
+x_tilde in R = approximate scalar value
+x_n = approximation at iteration n
+n in N_0 = iteration index
+h>0 = step size or grid spacing
+epsilon>0 = tolerance
+f:R->R = scalar function
+f'(x) = first derivative
+f''(x) = second derivative
+A in R^(m x n) = coefficient matrix
+b in R^m = right-hand-side vector
+x in R^n = unknown vector
+I = identity matrix
+||.|| = specified vector or matrix norm
+Delta = perturbation or change
+O(.) = asymptotic order notation
+kappa = condition number
+rho = spectral radius
+lambda = eigenvalue
+v = eigenvector
+
+3. ERROR ANALYSIS
+Absolute error:
+E_abs=|x-x_tilde|
+
+Relative error, x!=0:
+E_rel=|x-x_tilde|/|x|
+
+Percentage error:
+E_pct=100*E_rel
+
+Total error may include:
+- Input uncertainty
+- Round-off error
+- Truncation error
+- Discretization error
+- Iteration error
+
+Floating-point model:
+fl(a op b)=(a op b)(1+delta)
+|delta|<=u
+
+Variables:
+fl = floating-point evaluation
+op = arithmetic operation
+delta = relative rounding error
+u = unit roundoff
+
+The model applies to suitable normal-range operations without overflow or underflow.
+
+4. CONDITIONING AND STABILITY
+Conditioning concerns the problem.
+Stability concerns the algorithm.
+
+Scalar relative condition number:
+kappa_f(x)=|x*f'(x)/f(x)|
+
+Valid where x!=0 and f(x)!=0.
+
+Matrix condition number:
+kappa(A)=||A||*||A^(-1)||
+
+Requires nonsingular square A and a compatible induced norm.
+
+Forward error:
+||x_tilde-x||
+
+Backward error:
+Smallest input perturbation making x_tilde an exact solution of a nearby problem.
+
+Fundamental:
+A stable algorithm can produce large forward error when the underlying problem is ill-conditioned.
+
+5. ROOT FINDING
+Goal:
+f(x)=0
+
+5.1 Bisection
+Assumptions:
+f continuous on [a,b]
+f(a)*f(b)<0
+
+Update:
+c=(a+b)/2
+
+Retain the half-interval containing a sign change.
+
+After n bisections:
+Interval width=(b-a)/2^n
+
+Convergence:
+Guaranteed under the stated assumptions.
+
+5.2 Newton's Method
+x_(n+1)=x_n-f(x_n)/f'(x_n)
+
+Requirements:
+f'(x_n)!=0
+
+Local quadratic convergence is possible for a sufficiently close initial estimate near a simple root with suitable smoothness.
+
+5.3 Secant Method
+x_(n+1)=x_n
+-f(x_n)*(x_n-x_(n-1))
+ /(f(x_n)-f(x_(n-1)))
+
+Requires a nonzero denominator.
+Uses function values without explicit derivatives.
+
+6. INTERPOLATION AND APPROXIMATION
+Interpolation constructs a function matching supplied data.
+
+Data:
+(x_i,y_i), i=0,...,n
+
+Polynomial interpolation:
+p_n(x_i)=y_i
+
+Lagrange form:
+p_n(x)=sum(i=0..n)y_i*L_i(x)
+
+L_i(x)=product(j!=i)(x-x_j)/(x_i-x_j)
+
+Assumptions:
+All interpolation nodes x_i are distinct.
+
+Spline interpolation:
+Piecewise polynomial approximation with specified continuity conditions.
+
+Least squares:
+min_c ||Ac-b||_2^2
+
+For full-column-rank A:
+A^T*A*c=A^T*b
+
+QR or SVD methods are generally preferable to explicitly forming normal equations when numerical conditioning matters.
+
+Minimax approximation:
+min_p max(x in D)|f(x)-p(x)|
+
+Variables:
+p = approximating function
+D = approximation domain
+
+7. NUMERICAL DIFFERENTIATION
+Forward difference:
+f'(x)~[f(x+h)-f(x)]/h
+Truncation error: O(h)
+
+Central difference:
+f'(x)~[f(x+h)-f(x-h)]/(2h)
+Truncation error: O(h^2)
+
+Second derivative:
+f''(x)~[f(x+h)-2f(x)+f(x-h)]/h^2
+Truncation error: O(h^2)
+
+These orders assume sufficient smoothness and exact arithmetic. Round-off error can increase as h becomes very small.
+
+8. NUMERICAL INTEGRATION
+Goal:
+I=int(a..b)f(x)dx
+
+8.1 Trapezoidal Rule
+T=(b-a)*[f(a)+f(b)]/2
+
+Composite form:
+T_h=h*[f(x_0)/2
++sum(i=1..n-1)f(x_i)
++f(x_n)/2]
+
+h=(b-a)/n
+x_i=a+i*h
+
+Global error: O(h^2) for sufficiently smooth f.
+
+8.2 Simpson's Rule
+S=(b-a)*[f(a)+4*f((a+b)/2)+f(b)]/6
+
+Composite Simpson's rule requires an even number of equal subintervals.
+Global error: O(h^4) under sufficient smoothness.
+
+8.3 Gaussian Quadrature
+int(a..b)f(x)dx
+~sum(i=1..n)w_i*f(x_i)
+
+Variables:
+x_i = quadrature nodes
+w_i = quadrature weights
+
+An n-point Gauss rule is exact for polynomials of degree <=2n-1 with the corresponding weight and interval.
+
+9. NUMERICAL LINEAR ALGEBRA
+Linear system:
+A*x=b
+
+9.1 Gaussian Elimination
+Transform A into triangular form, then use back substitution.
+Pivoting improves numerical reliability.
+
+9.2 LU Factorization
+P*A=L*U
+
+P = permutation matrix
+L = lower triangular matrix
+U = upper triangular matrix
+
+Solve:
+L*y=P*b
+U*x=y
+
+9.3 Iterative Linear Solvers
+Generic stationary iteration:
+x_(k+1)=B*x_k+c
+
+Convergence for every initial vector in finite dimensions:
+rho(B)<1
+
+Jacobi:
+x_i^(k+1)=[b_i-sum(j!=i)A_ij*x_j^k]/A_ii
+
+Requires nonzero diagonal entries.
+
+Gauss-Seidel:
+Uses newly updated components as soon as available.
+
+10. EIGENVALUE PROBLEMS
+A*v=lambda*v
+v!=0
+
+Variables:
+A = square matrix
+lambda = eigenvalue
+v = eigenvector
+
+Power iteration:
+y_(k+1)=A*x_k
+x_(k+1)=y_(k+1)/||y_(k+1)||
+
+Convergence requires suitable spectral and initial-vector conditions.
+
+Rayleigh quotient:
+R(x)=(x^T*A*x)/(x^T*x)
+
+For real symmetric A, R(x) estimates an eigenvalue when x approximates an eigenvector.
+
+11. ORDINARY DIFFERENTIAL EQUATIONS
+Initial-value problem:
+y'(t)=f(t,y(t))
+y(t_0)=y_0
+
+Variables:
+t = independent variable
+y = scalar or vector state
+f = evolution function
+h = time step
+
+11.1 Forward Euler
+y_(n+1)=y_n+h*f(t_n,y_n)
+
+Global order: O(h) under standard regularity and stability assumptions.
+
+11.2 Runge-Kutta Fourth Order
+k1=f(t_n,y_n)
+k2=f(t_n+h/2,y_n+h*k1/2)
+k3=f(t_n+h/2,y_n+h*k2/2)
+k4=f(t_n+h,y_n+h*k3)
+
+y_(n+1)=y_n+h*(k1+2*k2+2*k3+k4)/6
+
+Global order: O(h^4) under standard assumptions.
+
+11.3 Multistep Methods
+Use multiple previous states or derivatives.
+Examples:
+- Adams-Bashforth
+- Adams-Moulton
+- Backward Differentiation Formulas
+
+12. PARTIAL DIFFERENTIAL EQUATIONS
+PDEs describe functions of multiple independent variables.
+
+12.1 Heat Equation
+u_t=alpha*u_xx
+alpha>0 = diffusivity
+
+Explicit finite difference:
+u_i^(n+1)=u_i^n
++r*(u_(i+1)^n-2*u_i^n+u_(i-1)^n)
+
+r=alpha*Delta_t/(Delta_x)^2
+
+For the standard one-dimensional explicit scheme:
+0<=r<=1/2 is the usual stability condition.
+
+12.2 Wave Equation
+u_tt=c^2*u_xx
+
+c>0 = wave speed
+
+12.3 Numerical PDE Methods
+Finite differences: Approximate derivatives on grids.
+Finite elements: Approximate solutions in finite-dimensional function spaces.
+Finite volumes: Enforce discrete conservation over control volumes.
+Spectral methods: Expand solutions in global basis functions.
+
+13. NUMERICAL OPTIMIZATION
+Unconstrained problem:
+min(x in R^n)f(x)
+
+Gradient descent:
+x_(k+1)=x_k-alpha_k*grad(f(x_k))
+
+alpha_k>0 = step length.
+
+Newton optimization:
+x_(k+1)=x_k-[H_f(x_k)]^(-1)*grad(f(x_k))
+
+H_f = Hessian matrix.
+
+Requires an invertible Hessian at the update; additional conditions are needed for convergence to a minimum.
+
+Constrained optimization:
+min f(x)
+subject to g_i(x)<=0
+           h_j(x)=0
+
+14. CONVERGENCE FUNDAMENTALS
+Convergence:
+lim(n->infinity)||x_n-x*||=0
+
+x* = target solution.
+
+Order of convergence:
+e_(n+1)~C*(e_n)^p
+
+e_n=||x_n-x*||
+C>0 = asymptotic error constant
+p>=1 = convergence order
+
+p=1: Linear convergence.
+p=2: Quadratic convergence.
+p=3: Cubic convergence.
+
+Consistency:
+Discretization residual tends to zero as h->0.
+
+Stability:
+Perturbations remain appropriately controlled.
+
+Convergence:
+Discrete approximations approach the intended solution.
+
+Consistency and stability imply convergence only within mathematical settings where the corresponding equivalence theorem applies.
+
+15. NEWTON METHOD EXAMPLE
+Problem:
+f(x)=x^2-2
+f'(x)=2x
+x_0=1
+
+Iteration:
+x_(n+1)=x_n-(x_n^2-2)/(2*x_n)
+       =(x_n+2/x_n)/2
+
+Results:
+x_0=1
+x_1=1.5
+x_2=1.4166666667
+x_3=1.4142156863
+x_4=1.4142135624
+
+Target:
+sqrt(2)~1.4142135623730951
+
+Fundamental:
+Newton's method exhibits quadratic convergence near this simple root.
+
+16. TYPICAL LEARNING SEQUENCE
+1. Floating-point arithmetic and error.
+2. Conditioning and numerical stability.
+3. Root-finding algorithms.
+4. Polynomial and spline interpolation.
+5. Numerical differentiation.
+6. Numerical integration and quadrature.
+7. Direct linear-system solvers.
+8. Iterative linear-system methods.
+9. Least-squares approximation.
+10. Eigenvalues and eigenvectors.
+11. Ordinary differential equations.
+12. Stability and convergence theory.
+13. Partial differential equations.
+14. Numerical optimization.
+15. Verification and error certification.
+
+17. APPLICATIONS
+Weather and climate modeling.
+Fluid dynamics and turbulence.
+Structural and crash simulation.
+Spacecraft trajectories.
+Electrical and mechanical engineering.
+Quantum and spectral computation.
+Scientific data analysis.
+Economics and financial modeling.
+Medical imaging and biological modeling.
+Optimization and machine learning.
