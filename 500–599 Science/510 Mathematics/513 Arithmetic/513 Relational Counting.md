@@ -34,7 +34,7 @@ Counting must therefore:
 1. **Ignore raw elements**  
 2. **Collapse configurations under RDG‑allowed symmetries**  
 3. **Weight configurations by dynamic relevance**  
-4. **Produce a scalar Q-mediated invariant under SID/PED/Q evolution**
+4. **Produce a Q-mediated scalar invariant under admissible SID/PED/Q evolution**
 
 Entropy‑quotient counting is the canonical operator that satisfies all four.
 
