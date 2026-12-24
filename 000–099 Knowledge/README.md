@@ -170,11 +170,6 @@ Possible research uses:
 - Catalog records
 - Research prompts
 
-Parent-Level Documents
-
-- `* 000–099 Knowledge Folders.md` - Master classification and directory reference.
-- `* 070.5 Publish first, publish often.md` - Publishing practice and communication strategy.
-
 ### 050 Magazines
 
 **Directory:** `050 Magazines/`
@@ -272,6 +267,12 @@ Research connections:
 - Textual comparison
 - Material history
 - Mathematical archaeology
+
+## Parent-Level Documents
+
+- `* 000–099 Knowledge Folders.md` - Master classification and directory reference.
+- `* 070.5 Publish first, publish often.md` - Publishing practice and communication strategy.
+
 
 ## 4. Fundamental Information Types
 
