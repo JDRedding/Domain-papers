@@ -105,7 +105,7 @@ Scientific knowledge develops through repeated comparison between observations, 
 | $\sigma$ | Standard deviation |
 | $\mu$ | Mean |
 | $\mathbb{E}$ | Expectation |
-| $\operatorname{Var}$ | Variance |
+| ${Var}$ | Variance |
 | $H$ | Entropy or horizon, context-dependent |
 | $\Gamma$ | Refinement or coarse-graining generator |
 | $Q$ | RDG admissibility mechanism |
@@ -204,13 +204,13 @@ Where:
 Mean squared error:
 
 $$
-\operatorname{MSE} = \frac{1}{n}\sum_{i=1}^{n}(y_i-\hat y_i)^2
+{MSE} = \frac{1}{n}\sum_{i=1}^{n}(y_i-\hat y_i)^2
 $$
 
 Root mean squared error:
 
 $$
-\operatorname{RMSE} = \sqrt{\operatorname{MSE}}
+{RMSE} = \sqrt{{MSE}}
 $$
 
 Model selection must also consider assumptions, uncertainty, complexity, reproducibility, and explanatory scope.
