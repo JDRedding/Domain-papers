@@ -34,7 +34,7 @@ Counting must therefore:
 1. **Ignore raw elements**  
 2. **Collapse configurations under RDG‑allowed symmetries**  
 3. **Weight configurations by dynamic relevance**  
-4. **Produce a scalar invariant under SID/PED/Q evolution**
+4. **Produce a scalar Q-mediated invariant under SID/PED/Q evolution**
 
 Entropy‑quotient counting is the canonical operator that satisfies all four.
 
@@ -119,7 +119,7 @@ This matches:
 - Kolmogorov complexity  
 - information geometry  
 
-*Entropy analogues*: Shannon entropy and Kolmogorov complexity are not interchangeable; They as related but distinct information-theoretic concepts
+*Entropy analogues*: Shannon entropy and Kolmogorov complexity are not interchangeable; They are related but distinct information-theoretic concepts
 
 ---
 
@@ -274,7 +274,7 @@ RDG counting = **entropy × quotient × relational geometry**.
 | Entropy | dynamic complexity | ✔️ strong |
 | Quotient counting | equivalence classes | ✔️ strongest |
 
-**Closest establish relation system: entropy‑weighted quotient counting.**
+**Closest relational system analogue: entropy‑weighted quotient counting.**
 
 ## Relational Number Construction
 
