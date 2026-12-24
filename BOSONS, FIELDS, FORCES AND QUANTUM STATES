@@ -1,0 +1,225 @@
+BOSONS, FIELDS, FORCES AND QUANTUM STATES
+Classification: Quantum Field Theory, Particle Physics, Quantum Statistics
+
+Photon: Electromagnetism, U(1), spin 1, massless.
+Gluon: Strong interaction, SU(3), spin 1, massless.
+W+, W-, Z: Weak interaction, spin 1, massive.
+Higgs: Scalar field excitation, spin 0, massive.
+Graviton: Hypothetical gravitational quantum, spin 2.
+Gauge bosons: Mediators associated with gauge symmetries.
+Force mediation: Field coupling, propagators, scattering.
+Integer spin: Bosonic spin classification.
+Quantum fields: Underlying fields admitting particle excitations.
+
+  s = 0,1,2,...
+  |S_spin| = hbar*sqrt(s*(s+1))
+  Psi(x1,x2) = +Psi(x2,x1)
+  n_k = 0,1,2,...
+  <n_k> = 1/[exp((E_k-mu)/(k_B*T))-1]
+  [a_k,a_l^dagger] = delta_kl
+  G_SM = SU(3)_C x SU(2)_L x U(1)_Y
+  L_int = -g*bar(psi)*gamma^mu*T^a*A_mu^a*psi
+  delta(S_action)/delta(phi) = 0
+  P_transition proportional to |M|^2
+
+Boson is a spin/statistics classification, not synonymous
+with force carrier. Composite bosons also exist.
+
+TYPES AND FUNDAMENTALS
+
+Types:
+  s             : nonnegative integer (spin quantum number)
+  phi(x)        : scalar field
+  A_mu^a(x)     : gauge field
+  psi(x)        : fermionic matter field
+  Psi(x1,x2)    : two-particle wavefunction
+  a_k           : bosonic annihilation operator
+  a_k^dagger    : bosonic creation operator
+  n_k           : nonnegative integer occupation number
+  G_SM          : Standard Model gauge group
+  L             : Lagrangian density
+  S_action      : action functional
+  M             : scattering amplitude
+  Gamma         : proposed coarse-graining map
+
+Constants and variables:
+  hbar          : reduced Planck constant
+  k_B           : Boltzmann constant
+  T             : absolute temperature
+  mu            : chemical potential
+  E_k           : energy of mode k
+  g             : coupling constant
+  T^a           : gauge-group generator
+  gamma^mu      : Dirac matrix
+  delta_kl      : Kronecker delta
+  x             : spacetime coordinate
+  k,l           : mode indices
+
+INTEGER SPIN AND EXCHANGE SYMMETRY
+
+  s = 0, 1, 2, ...
+
+  |S_spin| = hbar*sqrt(s*(s+1))
+
+  Psi(x1,x2) = +Psi(x2,x1)
+
+Identical bosons have symmetric exchange states.
+Integer spin is linked to Bose statistics by the
+spin-statistics theorem under standard relativistic
+quantum-field-theory assumptions.
+
+BOSE-EINSTEIN STATISTICS
+
+  n_k = 0, 1, 2, ...
+
+  <n_k> = 1/[exp((E_k-mu)/(k_B*T))-1]
+
+Conditions:
+  Thermal equilibrium
+  Noninteracting or appropriate quasiparticle modes
+  mu below the lowest relevant single-particle energy
+
+Bosons permit multiple occupancy of one quantum state.
+Permission does not imply actual collective occupation.
+
+  Allowed(n_k) != Realized(n_k)
+
+QUANTUM FIELD QUANTIZATION
+
+For a free bosonic scalar field:
+
+  phi_hat(x) = SUM_k[
+    a_k*u_k(x) + a_k^dagger*u_k*(x)
+  ]
+
+  [a_k,a_l^dagger] = delta_kl
+  [a_k,a_l] = 0
+
+  |n_k> = (a_k^dagger)^n_k/sqrt(n_k!)*|0>
+
+Definitions:
+  u_k(x) : normalized field mode
+  *      : complex conjugation
+  |0>    : vacuum state
+  |n_k>  : n-particle mode state
+
+The field expansion is schematic; normalization and
+mode measure depend on the field and geometry.
+
+GAUGE STRUCTURE AND INTERACTIONS
+
+  G_SM = SU(3)_C x SU(2)_L x U(1)_Y
+
+  SU(3)_C : strong/color gauge symmetry
+  SU(2)_L : weak-isospin gauge symmetry
+  U(1)_Y  : weak-hypercharge gauge symmetry
+
+Representative matter-gauge interaction:
+
+  L_int = -g*bar(psi)*gamma^mu*T^a*A_mu^a*psi
+
+  bar(psi) = psi^dagger*gamma^0
+
+This is a representative interaction term, not a
+universal equation for every bosonic field.
+
+Field equations:
+
+  S_action = integral(d^4x*L)
+
+  delta(S_action)/delta(phi) = 0
+
+Scattering:
+
+  P_transition proportional to |M|^2
+
+Observable rates also require phase-space, normalization,
+and appropriate initial/final-state factors.
+
+FIELD-INTERACTION 
+
+  Field modes
+      |
+      v
+  Quantized excitations
+      |
+      v
+  Coupling vertices and propagators
+      |
+      v
+  Scattering amplitudes
+      |
+      v
+  Observable interaction effects
+
+This is a representation pipeline, not a fundamental
+chronological sequence.
+
+CONSISTENCY
+
+Photon:
+  Correct electromagnetic gauge boson.
+
+Gluon:
+  Mediates color interactions; confinement requires
+  non-Abelian strong-interaction dynamics.
+
+W and Z:
+  Mediate weak interactions, including beta decay.
+  Not every radioactive decay is weak.
+
+Higgs:
+  Higgs-field couplings generate elementary masses.
+  Most ordinary hadronic mass comes from QCD dynamics.
+
+Graviton:
+  Hypothetical spin-2 quantum, not observed.
+  Gravity lies outside the Standard Model.
+
+Integer spin:
+  Supports bosonic exchange statistics.
+
+Lasers:
+  Bosonic photons permit mode occupation; stimulated
+  emission, gain and population inversion are essential
+  to ordinary laser operation.
+
+Superfluid helium-4:
+  Composite bosons exhibit collective quantum behavior;
+  interactions are essential to the liquid's dynamics.
+
+INTEROPERABILITY
+
+SID:
+  S = structural invariants, spin, representations
+  I = couplings, symmetry operators, field relations
+  D = executable dynamics and reconstruction kernel
+
+PED:
+  P = influence and coupling parameters
+  E = evaluated quantities and observables
+  D = shared reconstruction kernel
+
+  SID.D = PED.D
+
+Q:
+  Admissibility controller for candidate projections.
+
+Gamma:
+  Coarse-graining map between effective descriptions.
+
+MFE:
+  Proposed momentum-flux dynamic interpretation.
+
+OPEN QUESTIONS
+
+R1: Field versus particle
+    Is particle identity basis-dependent?
+R2: Structure versus geometry
+    Which geometry is assumed and which is derivable?
+R3: Statistics versus dynamics
+    What produces actual collective occupation?
+R4: Quantum gravity
+    What dynamics would support a spin-2 description?
+R5: Coarse-graining
+    Which relations and invariants survive Gamma?
