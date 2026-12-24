@@ -1,101 +1,101 @@
-PATH OF THE PRIMES
+# THE PATH OF THE PRIMES
 
 Classification: Mathematics / Number Theory
-Artifact: Hopping Along the Primes
-Domain: First 40 primes, 2 through 173
+Scope: First 40 primes, 2 through 173
 Method: Catalog -> Compare -> Cross-reference -> Extract -> Interpret
 Framework: RDGA -> SID -> PED -> Q -> MFE
-Status: Exact arithmetic reconstruction; proposed relational interpretation
+Status: Exact arithmetic and sieve reconstruction; proposed relational
+interpretation
 
-This transforms a discrete arithmetic sequence
-into a continuous-looking geometric representation.
+## 1. INTRODUCTION
 
-Its visible irregularity is constrained by modular
-arithmetic, successor relations, and statistical laws.
+The consecutive prime gaps as alternating semicircles and explains
+their emergence through accumulated composite-exclusion rules.
 
-However:
+Each discovered prime p introduces an exclusion rule beginning
+at p^2. The surviving integers determine the prime sequence,
+whose consecutive differences determine the semicircular arcs.
 
-Geometric oscillation != Physical dynamics
-Modular admissibility != Primality
-Statistical expectation != Exact prediction
-Sequence reconstruction != Generative explanation
+The update distinguishes:
 
+1. Candidate integers
+2. Prime discovery
+3. Rule activation at p^2
+4. Composite exclusion
+5. Surviving primes
+6. Consecutive-prime gaps
+7. Geometric projection
 
-Prime distinctions
-  -> RDGA: relational successor graph
-  -> SID: invariants, couplings, reconstruction
-  -> PED: parameters and evaluated properties
-  -> Q: admissibility
-  -> MFE: proposed dynamic extension
+The sieve is deterministic. Its computational evolution does
+not independently establish a physical dynamics of primes.
 
-The observed prime sequence is mathematically exact.
-The geometric representation is conventional.
-The dynamic interpretation remains a hypothesis.
+## 2. TYPES AND NOTATION
 
-Can an independently specified relational transition
-generate the prime-gap sequence while preserving
-primality, consecutiveness, modular admissibility,
-and exact reconstruction, without simply embedding
-a primality oracle or the known sequence?
+N          = Natural numbers
+Z          = Integers
+R          = Real numbers
+B          = Boolean values {0,1}
+P          = Set of primes
+n:N        = Prime index, starting at 1
+p_n:P      = nth prime
+c:N        = Candidate integer
+N_max:N    = Verification limit
+q:P        = Prime defining an exclusion rule
+k:N        = Integer multiplier or residue parameter
+g_n:N      = Consecutive prime gap
+m_n:R      = Gap midpoint
+r_n:R      = Semicircle radius
+s_n       = Arc orientation in {-1,+1}
+x,y:R      = Visualization coordinates
+A(N_max)   = Active sieve-rule set
+C(N_max)   = Composite integers in the verified interval
+V(N_max)   = Surviving primes
+Q          = Admissibility predicate
+pi(x)      = Prime-counting function
+ln(x)      = Natural logarithm
+mod        = Modular arithmetic
+SUM        = Finite summation
+forall     = Universal quantifier
+exists     = Existential quantifier
+iff        = If and only if
+=>         = Logical implication
+~          = Asymptotic equivalence where specified
 
-That is the distinction between visualizing the
-path of the primes and deriving a generative law.
+## 3. OBSERVED 
 
-
-INTRODUCTION
-
-The represention of consecutive primes as semicircular arcs
-alternating above and below a number line. Arc diameter encodes
-prime-gap magnitude. Blue represents smaller gaps; orange represents
-larger gaps. The precise color threshold is unspecified.
-
-The arithmetic determines the endpoints and gap magnitudes.
-Arc orientation and color are visualization conventions, not
-intrinsic properties of the primes.
-
-TYPES AND NOTATION
-
-N       = Natural numbers
-Z       = Integers
-R       = Real numbers
-B       = Boolean values {0,1}
-P       = Ordered set of prime numbers
-n:N     = Prime index, starting at 1
-p_n:P   = nth prime
-g_n:N   = Consecutive prime gap
-m_n:R   = Gap midpoint
-r_n:R   = Semicircle radius
-s_n     = Arc orientation in {-1,+1}
-x,y:R   = Visualization coordinates
-k:Z     = Integer residue-class parameter
-Q       = Admissibility predicate
-pi(x)   = Number of primes <= x
-ln(x)   = Natural logarithm
-mod     = Modular arithmetic
-iff     = If and only if
-=>      = Logical implication
-forall  = Universal quantifier
-exists  = Existential quantifier
-
-ARTIFACT
-
+Verification limit: 173
 Prime count: 40
-First prime: 2
-Last prime: 173
+Composite count: 132
+Integers examined: 172
 Consecutive gaps: 39
 Total gap length: 171
 Mean gap: 171/39 = 57/13 ~= 4.384615
 Largest gap: 14, between 113 and 127
 Twin-prime pairs: 10
 
-Prime sequence:
+Active exclusion rules:
+
+A(173) = {2,3,5,7,11,13}
+
+Next rule activation:
+
+17^2 = 289
+
+Current rule set is sufficient for all candidates c < 289.
+
+The next prime, 17, does not require its own exclusion
+rule until candidate 289.
+
+## 4. PRIME AND GAP SEQUENCES
+
+Primes:
 
 2,3,5,7,11,13,17,19,23,29,
 31,37,41,43,47,53,59,61,67,71,
 73,79,83,89,97,101,103,107,109,113,
 127,131,137,139,149,151,157,163,167,173
 
-Gap sequence:
+Consecutive gaps:
 
 1,2,2,4,2,4,2,4,6,2,
 6,4,2,4,6,6,2,6,4,2,
@@ -104,26 +104,187 @@ Gap sequence:
 
 Gap frequencies:
 
-Gap   Count   ASCII frequency
- 1      1     *
- 2     10     **********
- 4     11     ***********
- 6     13     *************
- 8      1     *
-10      2     **
-14      1     *
+Gap  Count  Frequency
+ 1     1    *
+ 2    10    **********
+ 4    11    ***********
+ 6    13    *************
+ 8     1    *
+10     2    **
+14     1    *
 
 Total: 39
 
-FUNDAMENTAL EQUATIONS
+## 5. INCREMENTAL SIEVE FUNDAMENTALS
 
-Prime-gap definition:
+A composite integer c has at least one prime divisor q
+satisfying:
+
+q <= sqrt(c)
+
+Therefore, primality through N_max requires exclusion
+rules only for primes satisfying:
+
+q^2 <= N_max
+
+Active-rule set:
+
+A(N_max) = {q in P : q^2 <= N_max}
+
+For N_max = 173:
+
+sqrt(173) ~= 13.153
+
+A(173) = {2,3,5,7,11,13}
+
+For each active prime q, eliminate composite multiples:
+
+E_q(N_max) = {q*k <= N_max : k >= q}
+
+The lower bound k >= q ensures that the rule begins
+at q^2. Earlier multiples have smaller prime factors
+and are already covered by earlier rules.
+
+Accumulated composite exclusions:
+
+C(N_max) = UNION(q in A(N_max)) E_q(N_max)
+
+Surviving primes:
+
+V(N_max) = {c in N : 2 <= c <= N_max} \ C(N_max)
+
+For N_max = 173:
+
+|V(173)| = 40
+|C(173)| = 132
+40 + 132 = 172
+
+The sieve establishes primality by eliminating composites.
+The prime-gap sequence is extracted from its survivors.
+
+## 6. RULE ACTIVATION AND ACCUMULATION
+
+Prime rule  Activation
+    2       2^2 = 4
+    3       3^2 = 9
+    5       5^2 = 25
+    7       7^2 = 49
+   11      11^2 = 121
+   13      13^2 = 169
+   17      17^2 = 289
+
+Rule accumulation:
+
+Candidates
+    |
+    v
+Exclude multiples of 2 from 4
+    |
+    v
+Exclude multiples of 3 from 9
+    |
+    v
+Exclude multiples of 5 from 25
+    |
+    v
+Exclude multiples of 7 from 49
+    |
+    v
+Exclude multiples of 11 from 121
+    |
+    v
+Exclude multiples of 13 from 169
+    |
+    v
+Surviving primes through 173
+
+The exclusion sets overlap.
+
+A composite may satisfy multiple exclusion rules.
+Its first elimination is attributed to the earliest
+applicable prime-divisor rule.
+
+The count of newly eliminated integers for rule q is:
+
+Delta_q(N_max) =
+  |E_q(N_max) \ UNION(r<q, r prime) E_r(N_max)|
+
+For N_max = 173:
+
+Rule   New exclusions
+  2          85
+  3          28
+  5          10
+  7           6
+ 11           2
+ 13           1
+
+Total: 132
+
+These counts are exact for the stated finite interval.
+
+## 7. EXAMPLE: THE 113 TO 127 GAP
+
+Prime endpoints:
+
+113 and 127
+
+Gap:
+
+g = 127 - 113 = 14
+
+Intermediate composite integers:
+
+114 = 2*57
+115 = 5*23
+116 = 2*58
+117 = 3*39
+118 = 2*59
+119 = 7*17
+120 = 2*60
+121 = 11^2
+122 = 2*61
+123 = 3*41
+124 = 2*62
+125 = 5^3
+126 = 2*63
+
+Prime gap reconstruction:
+
+113
+  |
+  +-- 114 excluded by 2
+  +-- 115 excluded by 5
+  +-- 116 excluded by 2
+  +-- 117 excluded by 3
+  +-- 118 excluded by 2
+  +-- 119 excluded by 7
+  +-- 120 excluded by 2
+  +-- 121 excluded by 11
+  +-- 122 excluded by 2
+  +-- 123 excluded by 3
+  +-- 124 excluded by 2
+  +-- 125 excluded by 5
+  +-- 126 excluded by 2
+  |
+127
+
+All 13 intermediate integers are composite.
+
+The gap of 14 is the distance between consecutive
+surviving primes, not an independently imposed interval.
+
+## 8. FUNDAMENTAL PRIME-GAP EQUATIONS
+
+Consecutive gap:
 
 g_n = p_(n+1) - p_n
 
-Prime reconstruction:
+Successor reconstruction:
 
 p_(n+1) = p_n + g_n
+
+Sequence reconstruction:
 
 p_n = 2 + SUM(i=1 to n-1) g_i
 
@@ -137,23 +298,26 @@ r_n = g_n/2
 
 Semicircle equation:
 
-(x - m_n)^2 + y^2 = r_n^2
+(x-m_n)^2 + y^2 = r_n^2
 
-Selected semicircle:
+Selected half-circle:
 
-y_n(x) = s_n*sqrt(r_n^2 - (x-m_n)^2)
+y_n(x) = s_n*sqrt(r_n^2-(x-m_n)^2)
 
 Domain:
 
 p_n <= x <= p_(n+1)
 
-For strict alternation:
+For strict alternating orientation:
 
 s_n = (-1)^(n-1)
 
-The sign is a display convention, not a prime invariant.
+Arc orientation is a display convention.
 
-MODULAR STRUCTURE
+The prime sequence determines endpoints and gap sizes.
+The visualization determines orientation and color.
+
+## 9. MODULAR STRUCTURE
 
 Every prime greater than 3 satisfies:
 
@@ -174,22 +338,23 @@ Residue classification:
 
 For consecutive primes greater than 3:
 
-Residue transition    Gap constraint
-1 -> 1                g mod 6 = 0
-5 -> 5                g mod 6 = 0
-5 -> 1                g mod 6 = 2
-1 -> 5                g mod 6 = 4
+Transition   Gap constraint
+1 -> 1       g mod 6 = 0
+5 -> 5       g mod 6 = 0
+5 -> 1       g mod 6 = 2
+1 -> 5       g mod 6 = 4
 
-These are necessary, not sufficient, conditions.
-
-All consecutive prime gaps after 2 -> 3 are even:
+All gaps after 2 -> 3 are even:
 
 p_n > 2 => g_n mod 2 = 0
 
-The mod-6 partition constrains possible transitions but
-does not independently determine which candidates are prime.
+These modular restrictions are necessary but not
+sufficient conditions for primality.
 
-TWIN-PRIME STRUCTURE
+The 6k +/- 1 partition supplies candidate structure.
+The sieve supplies exact composite exclusion.
+
+## 10. TWIN-PRIME STRUCTURE
 
 Twin-prime condition:
 
@@ -199,30 +364,30 @@ For consecutive primes:
 
 g_n = 2
 
-Twin pairs in the artifact:
+Twin pairs through 173:
 
 (3,5), (5,7), (11,13), (17,19), (29,31),
 (41,43), (59,61), (71,73), (101,103), (107,109)
 
-For p > 3, a twin-prime pair must have the form:
+For p > 3, twin primes have the form:
 
 (6k-1,6k+1)
 
-Exception:
+The exceptional pair is:
 
 (3,5)
 
-Only one pair of adjacent gaps of size 2 exists:
+Only one pair of adjacent gap-2 arcs occurs:
 
 3 -> 5 -> 7
    2    2
 
-A twin-prime pair produces one gap-2 arc.
+One twin-prime pair corresponds to one gap-2 arc.
 Two adjacent gap-2 arcs represent a prime triplet.
 
-Whether infinitely many twin primes exist remains unproved.
+The infinitude of twin primes remains unproved.
 
-STATISTICAL FUNDAMENTALS
+## 11. STATISTICAL FUNDAMENTALS
 
 Prime-counting function:
 
@@ -236,130 +401,136 @@ Approximate local mean gap:
 
 E[g near x] ~ ln(x)
 
-This is an asymptotic average, not an exact prediction
-of the next gap.
-
 Prime gaps are unbounded:
 
 forall G in N, exists n such that g_n > G
 
-Finite observations establish exact local patterns,
-not universal laws of prime-gap evolution.
+The sieve determines exact finite primality.
+Statistical laws describe asymptotic distributions.
 
-RDGA RELATIONS
+Neither the geometric arcs nor average-gap estimates
+independently predict the next prime.
+
+## 12. RDGA RELATIONAL EXTRACTION
 
 Types:
 
-PrimeNode = {p in N : Prime(p)}
-PrimeEdge = PrimeNode x PrimeNode
-Gap       = N
-Graph     = (V,E)
+CandidateNode = N
+PrimeNode     = {p in N : Prime(p)}
+DivisorEdge   = PrimeNode x CandidateNode
+SuccessorEdge = PrimeNode x PrimeNode
+Gap           = N
+Graph         = (V,E)
 
-Vertices:
+Candidate-divisor relation:
 
-V = {p_1,p_2,...,p_40}
+q -> c iff q divides c
 
-Edges:
-
-E = {(p_n,p_(n+1)) : 1 <= n < 40}
-
-Edge weight:
-
-w(p_n,p_(n+1)) = g_n
-
-Relational reconstruction:
+Prime-successor relation:
 
 p_n --g_n--> p_(n+1)
 
-Prime distinction
-    |
-    v
-Successor relation
-    |
-    v
-Gap magnitude
-    |
-    v
-Modular constraint
-    |
-    v
-Geometric projection
-    |
-    v
-Statistical evaluation
+The construction contains two distinct relational layers:
 
-The ordered graph preserves arithmetic adjacency.
-The semicircle drawing is a projection of that graph.
+A. Exclusion graph
 
-STRUCTURAL DECOMPOSITION
+Prime rule q
+    |
+    v
+Composite multiples
+    |
+    v
+Accumulated exclusion set
+
+B. Survivor graph
+
+Prime p_n
+    |
+    v
+Successor gap g_n
+    |
+    v
+Prime p_(n+1)
+
+The exclusion graph determines surviving candidates.
+The survivor graph determines prime-gap geometry.
+
+## 13. SID STRUCTURAL DECOMPOSITION
+
+SID = (S,I,D)
 
 S = Structural invariants
 
 S = {
   Prime(p_n),
   p_n < p_(n+1),
+  q^2 <= N_max for active rules,
   p_n > 3 => p_n mod 6 in {1,5}
 }
 
 I = Relational couplings
 
 I = {
-  g_n = p_(n+1)-p_n,
-  E_n = (p_n,p_(n+1))
+  q divides c,
+  E_q = {q*k : k >= q},
+  g_n = p_(n+1)-p_n
 }
 
 D = Reconstruction kernel
 
 D = {
-  p_(n+1) = p_n+g_n,
-  p_n = 2+SUM(i=1 to n-1)g_i
+  C(N_max) = UNION(q in A(N_max)) E_q(N_max),
+  V(N_max) = [2,N_max] \ C(N_max),
+  p_(n+1) = p_n+g_n
 }
 
-SID = (S,I,D)
+S identifies invariant arithmetic constraints.
+I identifies divisibility and successor relations.
+D reconstructs the finite sieve and prime sequence.
 
-S identifies admissible arithmetic structure.
-I identifies consecutive-prime relationships.
-D reconstructs the ordered prime sequence from
-its initial value and complete gap sequence.
-
-EVALUATION PROJECTION
+## 14. PED EVALUATION PROJECTION
 
 PED = (P,E,D)
 
-P = Projection parameters
+P = Influence and projection parameters
 
 P = {
+  q,
+  q^2,
+  E_q,
   g_n,
-  r_n = g_n/2,
-  s_n in {-1,+1}
+  r_n,
+  s_n
 }
 
 E = Evaluated properties
 
 E = {
+  active-rule status,
+  composite exclusion,
+  candidate survival,
+  new-removal count,
   gap magnitude,
-  residue transition,
-  twin-prime condition,
-  gap frequency
+  residue transition
 }
 
 D = Shared reconstruction kernel
 
 SID.D = PED.D
 
-The geometric projection is:
+The accumulated exclusion rules produce an evolving
+computational state as the verification horizon grows.
 
-(p_n,g_n,s_n) -> semicircle_n
+The semicircle representation projects the resulting
+prime-successor structure into geometry.
 
-The display parameters do not constitute a
-physical momentum or flux law.
+PED evaluation does not itself establish physical dynamics.
 
-ADMISSIBILITY
+## 15. Q ADMISSIBILITY
 
 Define:
 
 Prime:N -> B
-
 Q:N x N -> B
 
 Q(p,g) = 1 iff:
@@ -371,46 +542,146 @@ Q(p,g) = 1 iff:
 
 Successor rule:
 
-p_(n+1) = p_n + g_n
+p_(n+1) = p_n+g_n
 subject to Q(p_n,g_n) = 1
 
-This selects consecutive prime pairs exactly.
+Finite sieve admissibility:
 
-Q does not independently predict g_n.
-It formalizes admissibility using primality.
+Q_N(c) = 1 iff:
 
-The residue constraint supplies a preliminary filter:
+  2 <= c <= N
+  and forall q in A(N):
+      q does not divide c,
+      except when c = q
 
-p > 3 => p mod 6 in {1,5}
+Then:
 
-Passing the residue filter does not establish primality.
+V(N) = {c : Q_N(c) = 1}
 
-INTERPRETATION AND LIMITATIONS
+The sieve supplies an exact finite implementation
+of primality admissibility.
+
+Q filters candidates but does not independently
+derive a closed-form formula for the next prime.
+
+## 16. MFE DYNAMIC INTERPRETATION
+
+The explicit computational transition process:
+
+State at verification horizon N:
+
+X_N = (N,A(N),C(N),V(N))
+
+Transition:
+
+X_N -> X_(N+1)
+
+The active-rule set changes when N+1 = q^2
+for a newly activated prime q.
+
+Otherwise, the current rules determine whether the
+new candidate survives or is excluded.
+
+A generic transition can be written:
+
+X_(N+1) = T(X_N,N+1)
+
+where T performs:
+
+1. Rule activation when required
+2. Divisibility evaluation
+3. Composite exclusion or prime admission
+4. State accumulation
+
+This is an explicit algorithmic evolution law.
+
+It is not yet an autonomous physical momentum-flux
+system or an independently derived MFE closure.
+
+An MFE extension would require defined state variables,
+operators, admissibility conditions, and reconstruction
+rules beyond the existing sieve algorithm.
+
+## 17. REPRESENTATIONAL DISTINCTIONS
 
 Established:
 
-1. Prime gaps define exact successor relations.
-2. All gaps after 2 -> 3 are even.
-3. Primes greater than 3 occupy 6k +/- 1 classes.
-4. Twin primes correspond to gaps of 2.
-5. Gap frequencies exhibit arithmetic structure.
-6. Average gaps increase logarithmically in scale.
-7. Prime gaps are unbounded.
+1. Prime discovery activates exclusion at p^2.
+2. Six rules suffice to verify primes through 173.
+3. The current rules suffice for candidates below 289.
+4. Accumulated exclusions determine surviving primes.
+5. Consecutive survivors determine exact prime gaps.
+6. Prime gaps determine semicircle diameters.
+7. Modular constraints restrict possible prime positions.
 
-Representational choices:
+Conventional:
 
-1. Alternating arc orientation.
-2. Color classification.
-3. Semicircular geometry.
-4. Visual resemblance to a wave.
+1. Alternating semicircle orientation
+2. Arc colors and classification thresholds
+3. Display scale and geometric styling
+4. Visual wave interpretation
 
-Unresolved:
+Not established:
 
-1. Infinitude of twin primes.
-2. Exact long-range behavior of prime gaps.
-3. Independent generative dynamics for the sequence.
-4. Whether an MFE transition can reproduce the
-   sequence without encoding primality testing
-   or previously known prime gaps.
+1. A physical oscillation of prime numbers
+2. A new independent prime-generation law
+3. An autonomous MFE momentum-flux equation
+4. A proof of infinitely many twin primes
+5. An exact closed-form prediction of future gaps
 
+## 18. MATHEMATICAL ARCHAEOLOGY CONCLUSION
 
+The revised construction process behind the prime-gap
+visualization.
+
+Original projection:
+
+Primes
+  -> Gaps
+  -> Semicircles
+
+Updated construction:
+
+Integer candidates
+  -> Prime discovery
+  -> Rule activation at p^2
+  -> Accumulated composite exclusions
+  -> Surviving primes
+  -> Consecutive-prime gaps
+  -> Semicircle geometry
+
+RDG-MFE-Q INTEROPERABILITY:
+
+Candidate distinctions
+  -> RDGA: divisibility and successor relations
+  -> SID: invariants, couplings, reconstruction
+  -> PED: exclusion influence and evaluation
+  -> Q: finite primality admissibility
+  -> MFE: possible dynamic extension
+
+The updated visualization makes the underlying
+relational construction explicit rather than merely
+displaying its geometric result.
+
+The sieve is an exact deterministic algorithm.
+Its evolving exclusion state is computational dynamics.
+The semicircle wave is a geometric projection.
+A physical MFE interpretation remains unestablished.
+
+CENTRAL OPEN QUESTION
+
+Can the accumulated exclusion rules be represented
+as a relational field whose admissible surviving
+intervals generate the prime-gap geometry, while
+preserving exact sieve reconstruction?
+
+A stronger generative theory would additionally
+need to demonstrate mathematical results beyond
+reexpressing the existing sieve.
+
+The distinction is between:
+
+Visualizing prime gaps
+  -> Reconstructing their arithmetic origin
+  -> Formalizing their relational structure
+  -> Deriving genuinely new consequences
