@@ -575,34 +575,7 @@ RDG research
 
 Connections identify research relationships, not automatic mathematical equivalences.
 
-## 10. Classification Audit
-
-| Existing | Assessment | Recommendation |
-|---|---|---|
-| 510.0 General | General mathematics | Retain |
-| 510.13 Nonclassical Logic | Alternative logical systems | Cross-reference 511.3 |
-| 511 Foundations | Mathematical foundations | Retain |
-| 512 Algebra | Algebraic structures | Retain |
-| 513 Arithmetic | Arithmetic and number systems | Retain |
-| 514 Topology | Topological structures | Retain |
-| 515 Analysis | Mathematical analysis | Retain |
-| 516 Geometry | Geometric structures | Retain |
-| 517 Unsolved Problems | Repository-specific extension | Retain with explicit note |
-| 518 Numerical Analysis | Numerical methods | Retain |
-| 519 Logic | Conflicts with standard 519 | Review relocation or cross-reference |
-
-### Classification Findings
-
-1. **519 Logic:** Standard Dewey 519 concerns probability and applied mathematics. Logic generally belongs under 511.3.
-2. **510.13 Nonclassical Logic:** Useful local designation; cross-reference mathematical logic.
-3. **517 Unsolved Problems:** Retain as a repository-specific extension rather than an official Dewey category.
-4. **511 Foundations:** Distinguish foundations, logic, set theory, and formal verification.
-5. **513 Arithmetic:** Separate established number theory from proposed relational arithmetic.
-6. **516 Geometry:** Distinguish conventional geometry from generated RDG geometric representations.
-7. **Visual references:** Keep graphing images associated with relevant source documents.
-8. **Naming:** Normalize capitalization, spacing, and extensions where useful.
-
-## 11. Cross-Disciplinary Index
+## 10. Cross-Disciplinary Index
 
 ```text
 500 Natural Sciences and Mathematics
@@ -638,7 +611,7 @@ Connections identify research relationships, not automatic mathematical equivale
   006 Special computer methods
 ```
 
-## 12. Research Interpretation
+## 11. Research Interpretation
 
 The collection supports four complementary investigative approaches.
 
@@ -650,7 +623,7 @@ The collection supports four complementary investigative approaches.
 
 **Verification:** Test formal consistency, reconstructibility, invariance, and correspondence between representations.
 
-## 13. Cataloging Principle
+## 12. Cataloging Principle
 
 ```text
 Take Note
