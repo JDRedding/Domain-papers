@@ -470,19 +470,21 @@ Relational computing
 
 ## 12. Classifications
 
-| Classification | State | Cros-links |
+| Classification | State | Cross-links |
 |---|---|---|
 | 004 | Computing |  |
 | 004.1 | Historical computing |  |
-| 004.16 | Microcomputers and hardware | |
+| 004.1 | Microcomputers and hardware | |
 | 004.2 | System design and experimental computing | Cross-reference 005 |
-| 004.24 | Automata and process algebra | Cross-reference 511/005 |
+| 004.2 | Automata and process algebra | Cross-reference 511/005 |
 | 004.3 | Computer architecture |  |
-| 004.36 | APIs and interfaces |  |
-| 004.6 | Networking | Retain |
-| 004.65 | DNS and networking |  |
-| 004.678 | Internet systems |  |
-| 004.76 | Data storage and file formats |  |
+| 004.3 | APIs and interfaces |  |
+| 004.6 | Networking | |
+| 004.6 | DNS and networking |  |
+| 004.6 | Internet systems |  |
+| 004.7 | Data storage and file formats |  |
+
+| Classification | Main | Link |
 | 005 | Programming | Primary separate collection |
 
 1. Preserve 004 Computing as an independent subject collection.
