@@ -5,21 +5,25 @@
 **Repository:** JDRedding/Domain-papers  
 **Scope:** Knowledge theory, systems, computing, programming, information representation, data processing, knowledge systems, artificial intelligence, and meta-writing.
 
+The collection catalogs knowledge systems, computational structures, historical artifacts, mathematical constructions, and proposed relational models without assuming that every representation describes an identical underlying structure.
+
 ## 1. Introduction
 
-Computer science investigates computation, algorithms, information representation, data structures, programming languages, and computational systems.
+Computer science investigates computation, algorithms, data structures, programming languages, information representation, and computational systems.
 
-Information science investigates how information is organized, represented, retrieved, interpreted, and communicated.
-
-Knowledge systems connect these disciplines by organizing information for reasoning, decision-making, learning, and problem-solving.
+Information science examines how information is organized, represented, retrieved, interpreted, and communicated. Knowledge systems connect these disciplines by organizing information for reasoning, decision-making, learning, and problem-solving.
 
 Meta-writing documents the construction, assumptions, limitations, and interpretation of these processes.
 
 **Organizing principle:**
 
-Data -> Representation -> Processing -> Information -> Interpretation -> Knowledge -> Application -> Reflection
+```text
+Data -> Representation -> Processing -> Information
+     -> Interpretation -> Knowledge -> Application
+     -> Reflection -> New distinctions
+```
 
-Processing does not automatically produce meaning, and information does not automatically constitute knowledge. Interpretation requires context, conventions, and relationships.
+Processing does not automatically produce meaning, nor does information automatically constitute knowledge. Interpretation depends on context, conventions, relationships, and evidence.
 
 ## 2. Dewey Classification
 
@@ -27,16 +31,14 @@ Processing does not automatically produce meaning, and information does not auto
 |---|---|
 | 000 | Computer science, information & general works |
 | 001 | Knowledge |
-| 002 | The book; meta-writings about books |
+| 002 | The book |
 | 003 | Systems |
 | 004 | Data processing & computer science |
 | 005 | Computer programming, programs & data |
 | 006 | Special computer methods |
-| 007 | Unassigned |
-| 008 | Unassigned |
-| 009 | Unassigned |
+| 007–009 | Unassigned |
 
-The repository may use additional local subdivisions. These should be distinguished from official Dewey assignments.
+Repository-specific subdivisions must be distinguished from official Dewey assignments.
 
 ## 3. Categorized Directory Index
 
@@ -50,7 +52,7 @@ General works, knowledge theory, information systems, computing, and foundationa
 
 **Directory:** `000.01 Knowledge Theory/`
 
-Research concerning knowledge, evidence, interpretation, representation, and epistemological structures.
+Knowledge, evidence, interpretation, representation, and epistemological structures.
 
 ### 001 Knowledge and Paranormal Research
 
@@ -58,13 +60,13 @@ Research concerning knowledge, evidence, interpretation, representation, and epi
 
 Repository-specific organization for paranormal subjects and related investigations.
 
-**Classification note:** Standard DDC 001 concerns knowledge. The folder's paranormal designation is a local organizational choice.
+**Classification note:** Standard DDC 001 concerns knowledge. The paranormal designation is a local organizational choice.
 
 ### 002 The Book and Meta-Writing
 
 **Directory:** `002 The book (meta-writings)/`
 
-Research concerning books, nonlinear digital texts, hypertext, publishing structures, and writing about the construction of documents.
+Books, nonlinear digital texts, hypertext, publishing structures, and writing about document construction.
 
 ### 003 Systems
 
@@ -76,21 +78,23 @@ General systems theory, relational models, system organization, interactions, an
 
 **Directory:** `004 Computing/`
 
-Computer architecture, computational systems, data processing, hardware, and computing history.
-
-Includes computing-related artifacts such as Dragon-64 research.
+Computer architecture, computational systems, hardware, data processing, and computing history, including experimental systems research.
 
 ### 005 Programming, Programs, and Data
 
 **Directory:** `005 Programming, programs, data/`
 
-Programming languages, algorithms, software development, data structures, executable constructions, and computational analysis.
+General programming references, algorithms, software development, data structures, executable constructions, and computational analysis.
+
+**Primary programming collection:** `000–099 Knowledge/005 Programming/`
+
+The primary collection maintains the broader programming, compiler, verification, security, and generative reconstruction index. Both directories remain separate and cross-referenced.
 
 ### 006 Special Computer Methods
 
 **Directory:** `006 Special Computer Methods/`
 
-Specialized computational methods, artificial intelligence, and related computational research.
+Specialized computational methods, artificial intelligence, and related research.
 
 ### 006.74 Knowledge Graphs
 
@@ -98,7 +102,7 @@ Specialized computational methods, artificial intelligence, and related computat
 
 Knowledge representation, graph structures, semantic relationships, linked data, and computational knowledge organization.
 
-The exact decimal assignment should be verified against the adopted DDC edition.
+The exact decimal assignment requires verification against the adopted DDC edition.
 
 ### General Reference Documents
 
@@ -109,7 +113,7 @@ The exact decimal assignment should be verified against the adopted DDC edition.
 - `000–999 UML DIAGRAM`
 - `000–999 UML PACKAGE HIERARCHY`
 
-These documents provide general reference material, classification structures, and cross-domain representations.
+These documents provide classification references, conceptual indexes, system representations, and cross-domain structures.
 
 ## 4. Fundamental Information Types
 
@@ -143,7 +147,8 @@ These documents provide general reference material, classification structures, a
 | $I$ | Information quantity |
 | $K$ | Knowledge representation |
 | $R$ | Relation |
-| $R^*$ | Transitive closure of a relation |
+| $R^+$ | Transitive closure |
+| $R^*$ | Reflexive-transitive closure |
 | $G=(V,E)$ | Graph with vertices and edges |
 | $f:X\to Y$ | Function |
 | $\mathcal{G}$ | Generative construction |
@@ -159,7 +164,7 @@ These documents provide general reference material, classification structures, a
 | $Q_{\mathrm{RDG}}$ | RDG admissibility mechanism |
 | $\Xi$ | Signature transformation/admission construction |
 
-Symbols are context-dependent. Identical symbols do not imply identical mathematical types or meanings.
+Symbols are context-dependent. Identical notation does not imply identical mathematical types or meanings.
 
 ## 6. Information Representation
 
@@ -182,21 +187,18 @@ Where:
 - $n$: Number of bits.
 - $N$: Encoded unsigned integer.
 
-Character encodings, images, audio, and structured data use additional representation conventions.
+Character encodings, images, audio, and structured data require additional representation conventions.
 
 ### 6.2 Data Structures
 
 Common computational structures include:
-- Arrays
-- Linked lists
-- Trees
-- Graphs
+- Arrays and linked lists
+- Trees and graphs
 - Hash tables
-- Queues
-- Stacks
+- Queues and stacks
 - Relational tables
 
-Each structure defines different relationships among stored elements and different computational costs for operations.
+Each structure establishes relationships among stored elements and affects computational costs.
 
 ### 6.3 Relations and Graphs
 
@@ -209,38 +211,38 @@ $$
 Directed graph:
 
 $$
-G=(V,E)
-$$
-
-Where:
-
-$$
-E\subseteq V\times V
+G=(V,E),\qquad E\subseteq V\times V
 $$
 
 Transitive closure:
 
 $$
-R^*=\bigcup_{n\geq1}R^n
+R^+=\bigcup_{n=1}^{\infty}R^n
 $$
 
-Here $R^*$ denotes transitive closure. Reflexive-transitive closure additionally includes the identity relation.
+Reflexive-transitive closure:
+
+$$
+R^*=\operatorname{Id}_X\cup R^+
+$$
+
+Where $\operatorname{Id}_X$ is the identity relation on $X$.
 
 ## 7. Information Theory
 
 ### 7.1 Self-Information
 
 $$
-I(x)=-\log_2P(x)
+I(x)=-\log_2P(x),\qquad P(x)>0
 $$
-
-Where $P(x)>0$.
 
 ### 7.2 Shannon Entropy
 
 $$
 H(X)=-\sum_xP(x)\log_2P(x)
 $$
+
+Using the convention $0\log_2 0=0$.
 
 ### 7.3 Conditional Entropy
 
@@ -254,7 +256,7 @@ $$
 I(X;Y)=H(X)+H(Y)-H(X,Y)
 $$
 
-Where $X,Y$ are discrete random variables with defined probability distributions.
+Where $X,Y$ are discrete random variables with well-defined probability distributions.
 
 Shannon information quantifies uncertainty and statistical dependence. It does not independently establish semantic meaning or factual truth.
 
@@ -275,7 +277,7 @@ Raw data
   -> Interpretation
 ```
 
-The pipeline is iterative. Validation and correction may occur at multiple stages.
+The pipeline is iterative; validation and correction may occur at multiple stages.
 
 ### 8.2 Processing Methods
 
@@ -283,20 +285,17 @@ The pipeline is iterative. Validation and correction may occur at multiple stage
 - **Mechanical:** Physical calculating and tabulating devices.
 - **Batch:** Processing grouped transactions or records.
 - **Real-time:** Processing within specified response deadlines.
-- **Transactional:** Processing database operations with consistency requirements.
-- **Distributed:** Processing across multiple computational nodes.
-- **Automated:** Executing defined procedures with limited direct human intervention.
+- **Transactional:** Database operations with consistency requirements.
+- **Distributed:** Processing across computational nodes.
+- **Automated:** Execution with limited direct human intervention.
 
 ### 8.3 Programming Applications
 
 Programming supports:
-- Data cleaning and normalization.
-- Searching, sorting, and filtering.
-- Data integration and classification.
-- Statistical analysis.
-- Numerical computation.
-- Machine learning.
-- Visualization.
+- Data cleaning, normalization, and integration.
+- Searching, sorting, filtering, and classification.
+- Statistical analysis and numerical computation.
+- Machine learning and visualization.
 - Database operations.
 - System monitoring and automation.
 
@@ -304,15 +303,15 @@ Common tools include Python, R, SQL, Java, JavaScript, spreadsheets, and cloud c
 
 ## 9. Knowledge Systems
 
-Knowledge systems organize and apply information to support reasoning, decisions, learning, and problem-solving.
+Knowledge systems organize and apply information to support reasoning, decision-making, learning, and problem-solving.
 
 ### Core Components
 
 - **Knowledge base:** Facts, rules, documents, models, and relationships.
-- **Reasoning mechanism:** Procedures for inference, comparison, or evaluation.
-- **Acquisition mechanism:** Methods for incorporating new information.
-- **Interface:** Mechanism for querying, inspecting, and updating knowledge.
-- **Maintenance:** Procedures for revision, validation, and provenance tracking.
+- **Reasoning mechanism:** Procedures for inference, comparison, and evaluation.
+- **Acquisition mechanism:** Methods for incorporating information.
+- **Interface:** Querying, inspection, and updating.
+- **Maintenance:** Revision, validation, and provenance tracking.
 
 ### System Types
 
@@ -338,55 +337,31 @@ Evidence and source artifacts
   -> Revision
 ```
 
-The distinction between evidence, inference, and interpretation should remain explicit.
+Evidence, inference, and interpretation remain distinct stages.
 
 ## 10. Core Computer Science Domains
 
-### Algorithms and Data Structures
-
-Computational procedures, searching, sorting, storage, and complexity.
-
-### Programming and Software Engineering
-
-Languages, program design, testing, debugging, version control, and maintenance.
-
-### Computer Architecture
-
-Processors, memory, instruction systems, hardware interfaces, and computational devices.
-
-### Operating Systems and Databases
-
-Resource management, persistence, concurrency, structured storage, and query processing.
-
-### Networking
-
-Protocols, packets, addressing, routing, transmission, and distributed communication.
-
-### Artificial Intelligence
-
-Machine learning, knowledge representation, natural language processing, search, and computational reasoning.
-
-### Cybersecurity
-
-Confidentiality, integrity, availability, authentication, authorization, and secure system design.
-
-### Theoretical Computer Science
-
-Computability, formal languages, automata, algorithms, and computational complexity.
+- **Algorithms and Data Structures:** Computation, searching, sorting, storage, and complexity.
+- **Programming and Software Engineering:** Languages, design, testing, debugging, version control, and maintenance.
+- **Computer Architecture:** Processors, memory, instruction systems, and hardware interfaces.
+- **Operating Systems and Databases:** Resource management, persistence, concurrency, storage, and querying.
+- **Networking:** Protocols, packets, addressing, routing, and distributed communication.
+- **Artificial Intelligence:** Machine learning, knowledge representation, language processing, search, and reasoning.
+- **Cybersecurity:** Confidentiality, integrity, availability, authentication, authorization, and secure design.
+- **Theoretical Computer Science:** Computability, formal languages, automata, algorithms, and complexity.
 
 ## 11. Meta-Writing
 
-Meta-writing is writing that examines its own construction, assumptions, methods, purpose, or interpretation.
+Meta-writing examines its own construction, assumptions, methods, purpose, or interpretation.
 
 In computing and information science, it includes:
-- README documentation.
-- Design rationale.
-- Program comments.
-- Technical specifications.
-- Research methods.
-- Experiment logs.
-- Reflective educational writing.
-- Documentation of model assumptions and limitations.
+- README documentation
+- Design rationale
+- Program comments
+- Technical specifications
+- Research methods and experiment logs
+- Reflective educational writing
+- Documentation of assumptions and limitations
 
 ### Meta-Writing Pipeline
 
@@ -401,7 +376,7 @@ Artifact
   -> Revision
 ```
 
-Meta-writing helps readers distinguish what an artifact contains, how it was constructed, why particular representations were chosen, and what remains unresolved.
+Meta-writing makes an artifact's contents, construction, representational choices, and unresolved questions inspectable.
 
 ### Educational Applications
 
@@ -416,15 +391,16 @@ Meta-writing helps readers distinguish what an artifact contains, how it was con
 
 The repository includes proposed RDG-MFE-Q constructions investigating relational dynamics, admissibility, generated structures, and representation.
 
-### Generative Principle
+### 12.1 Generative Principle
 
-Relations and distinctions are treated as foundational.
+Within the proposed framework:
+- Distinctions and relations are foundational.
+- Generators produce admissible configurations and transformations.
+- Representations preserve selected aspects of generated structures.
+- Projection and reconstruction may introduce residual information.
+- Admissibility and interpretation remain distinct from formal execution.
 
-Generators produce admissible configurations and transformations.
-
-Representations preserve selected aspects of generated structures while potentially discarding other information.
-
-### General Generative Schema
+### 12.2 General Generative Schema
 
 $$
 x_{n+1}\in\mathcal{G}(x_n,\mathcal{C}_n)
@@ -436,19 +412,21 @@ Where:
 - $\mathcal{C}_n$: Active constraints.
 - $x_{n+1}$: Generated admissible successor.
 
-This is a general mathematical schema, not a universal empirical law.
+The inclusion permits multiple admissible successors.
 
-### SID/PED Construction
+This is a general mathematical construction, not a universal empirical law.
 
-SID:
+### 12.3 SID/PED Construction
+
+**SID:**
 - S: Structural invariants.
 - I: Relational couplings.
-- D: Shared reconstruction kernel.
+- D: Shared generative/reconstruction kernel.
 
-PED:
+**PED:**
 - P: Influence parameters.
 - E: Evaluated invariants.
-- D: Shared reconstruction kernel.
+- D: Shared generative/reconstruction kernel.
 
 Shared-kernel condition:
 
@@ -456,27 +434,29 @@ $$
 D_{\mathrm{SID}}=D_{\mathrm{PED}}
 $$
 
-Q governs admissibility and selection.
+Q chooses, filters, holds, and seals admissible projections.
 
 Gamma governs refinement, coarse-graining, and horizon-dependent re-stabilization.
 
-### Research Pipeline
+### 12.4 Research Pipeline
 
 ```text
 Source artifact
   -> Structural extraction
   -> Relational representation
   -> RDGA
-  -> SID/PED
+  -> SID
+  -> PED
   -> Q admissibility
   -> Gamma refinement
+  -> MFE dynamics
   -> Generated projections
   -> Reconstruction
   -> Comparison
   -> Revision
 ```
 
-The pipeline is a proposed research architecture. Exact reconstruction and preservation of meaning require explicit demonstrations.
+This is a proposed research architecture. Exact reconstruction, preservation of meaning, and empirical correspondence require separate demonstrations.
 
 ## 13. Cross-Domain Connection Map
 
@@ -530,7 +510,7 @@ Cross-domain lattice
   -> Knowledge navigation
 ```
 
-Connections indicate research relationships, not automatic equivalences.
+These connections identify research relationships, not automatic mathematical or semantic equivalences.
 
 ## 14. Cross-Disciplinary Index
 
@@ -579,13 +559,15 @@ Connections indicate research relationships, not automatic equivalences.
 
 The collection supports four complementary investigative approaches.
 
-**Historical:** Recover computing artifacts, terminology, technical practices, and changes in interpretation.
+**Historical:** Recover computing artifacts, terminology, technical practices, provenance, and changes in interpretation.
 
 **Structural:** Identify data types, relations, constraints, dependencies, and computational representations.
 
 **Generative:** Investigate how computational and mathematical generators produce admissible structures and transformations.
 
-**Critical:** Evaluate claims against source artifacts, formal assumptions, and available evidence.
+**Critical:** Evaluate claims against source artifacts, formal assumptions, interpretive conventions, and available evidence.
+
+Formal verification, semantic preservation, and empirical validation are distinct requirements.
 
 ## 16. Cataloging Principle
 
@@ -608,4 +590,4 @@ Take Note
 - **Provenance:** Records origin and transformation history.
 - **Verification:** Tests formal claims under stated assumptions.
 - **Interpretation:** Connects representations to intended meaning.
-- **Revision:** Incorporates new evidence while preserving historical context.
+- **Revision:** Incorporates evidence while preserving historical context.
