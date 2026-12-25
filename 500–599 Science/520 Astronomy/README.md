@@ -1,4 +1,4 @@
-# 520 Astronomy and Allied Sciences
+# 520 Astronomical Phenomena 
 
 **Dewey Decimal Classification:** 520  
 **Domain:** 500 Natural Sciences and Mathematics  
