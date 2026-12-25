@@ -33,7 +33,7 @@ Specification -> Types -> Generators -> Construction -> Execution -> Observation
 |---|---|
 | 005.0 | General Programming & Software Engineering |
 | 005.1 | [CUSTOM NAME PROJECTS] |
-| 005.1 | Programming Fundamentals, Languages & Semantics |
+| 005.1 | Fundamentals Semantics |
 | 005.2 | Historical Coding Systems |
 | 005.3 | Systems Bootloaders Design |
 | 005.4 | Operating Development Tools |
