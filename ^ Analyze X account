@@ -1,26 +1,47 @@
-Analyze X account
-Generate a 90-day account performance dashboard.
+Analyze X account. Generate a rolling 90-day performance dashboard ending today, with exact start and end dates.
 
-1. Followers and audience growth
-2. Impressions and engagement rates
-3. Likes, replies, reposts, bookmarks
-4. Top 10 performing posts
-5. Posting frequency and consistency
-6. Audience quality and recurring interactions
-7. Originality and intellectual influence
-8. Technical discussion effectiveness
-9. Strongest and weakest content categories
-10. Recommendations for improvement
+OBJECTIVE
+Evaluate audience growth, distribution, engagement, intellectual influence, and research development separately. Distinguish account performance from the validity or quality of the underlying research.
 
-Include KPI cards, charts, trends, and a scored evaluation.
-Use real accessible data, not invented numbers. Mark unavailable metrics clearly.
-Distinguish popularity, engagement, influence, and intellectual quality.
+DATA INTEGRITY
+- Use only directly accessible, verifiable data. Never invent or estimate missing metrics as facts.
+- Report data sources, retrieval date, sample size, search queries, selection criteria, and coverage limitations.
+- Prefer a chronological, representative sample of original posts; separately identify replies, quote posts, and reposts. Do not select only top-performing posts.
+- Deduplicate posts by URL or post ID. Provide source links for sampled posts.
+- Mark every metric as observed, calculated, estimated, subjective, or unavailable.
+- Do not infer follower growth, total impressions, audience retention, or historical trends from a single snapshot.
+- Distinguish post views from account impressions and likes from engagement rate.
 
-Chart these four scores for the account
-- Dimension: 	What it measures
-- Reach: 	How many people encounter your work
-- Engagement: 	How often people interact with it
-- Influence: 	Whether discussions continue, ideas spread, and people return
-- Development: 	Whether discussions and other material are gaining traction
-Include the sample size, selection method, post dataset, and historical comparison, if possible.
-Include dates, views, likes, replies, reposts, bookmarks, and content categories.
+DASHBOARD
+1. Followers: current count, verified historical changes, growth rate where available.
+2. Reach: post views, distribution, median, mean, range, and outliers.
+3. Engagement: likes, replies, reposts, bookmarks; calculate interactions/views for posts with valid denominators. Identify this as a proxy, not platform engagement rate.
+4. Top 10 posts: rank separately by views, interactions, and interaction-to-view ratio; specify eligibility and minimum-view thresholds.
+5. Posting activity: frequency, original posts vs replies vs reposts, weekly cadence.
+6. Audience: recurring public participants, substantive conversations, and observable repeat interactions; avoid unsupported demographic or quality claims.
+7. Intellectual influence: independent citations, substantive reuse, follow-up discussions, and external adoption, with evidence. Separate self-publication from external influence.
+8. Technical discussion: depth, response quality, continuity, and follow-through.
+9. Content categories: historical technical, relational mathematics/RDG-MFE-Q, conceptual explanations, diagrams/media, technical replies, and other topics. Compare performance using sample counts and medians.
+10. Conversion: observed GitHub referrals, repository engagement, link clicks, or documented follow-through, only if accessible.
+11. Historical comparison: compare with the preceding 90 days only when comparable evidence exists.
+12. Recommendations: prioritize actionable experiments, expected outcome, and measurement criteria; distinguish hypotheses from demonstrated findings.
+
+FOUR SCORES (0–10)
+- Reach: how widely work is encountered.
+- Engagement: how often readers interact.
+- Influence: whether ideas generate independent discussion, reuse, or recurring participation.
+- Development: whether the research, documentation, and associated discussions progress over time.
+For each score provide the rubric, evidence, confidence level, and reason for any change from the previous report. Never treat these scores as standardized measurements.
+
+VISUALS
+- KPI cards with period and sample coverage.
+- Four-score bar chart and radar chart on the same 0–10 scale.
+- Weekly views and engagement trends only where sampling permits.
+- Category comparison chart and top-post rankings.
+- Clearly label incomplete or biased samples; do not draw unsupported trend lines.
+
+DATASET
+Provide a post-level table with date, post URL/ID, type, category, views, likes, replies, reposts, bookmarks, total observed interactions, interaction/view ratio, and data collection date. Use N/A for unavailable fields, not zero.
+
+OUTPUT
+Executive summary; KPI dashboard; charts; ten strongest posts; category analysis; four scored dimensions; limitations; prioritized recommendations; complete sampled dataset. Conclude with three measurable experiments for the next 30 days and a list of missing data needed for a stronger evaluation.
