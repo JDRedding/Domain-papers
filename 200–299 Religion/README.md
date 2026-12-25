@@ -7,6 +7,7 @@
 
 The 200–299 Religion collection preserves religious traditions, theological arguments, historical sources, and comparative interpretations as distinct but related research artifacts.
 
+```text
 Classification: Identifies the primary subject.
 Provenance: Establishes the source's documented history.
 Historical context: Situates claims within their original setting.
@@ -16,6 +17,7 @@ Comparison: Examines relationships among traditions.
 Interpretation: Explains meaning within specified conventions.
 Evaluation: Assesses evidence, coherence, and competing explanations.
 Revision: Incorporates new findings while preserving historical context.
+```
 
 Research principle: Understand the artifact before evaluating its interpretation.
 
