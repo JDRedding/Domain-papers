@@ -89,7 +89,7 @@ The authoritative navigation and research index for programming-related material
 
 ### General Programming Reference
 
-[000–099 Knowledge/000 General/005 Programming, programs, data](https://github.com/JDRedding/Domain-papers/tree/main/000%E2%80%93099%20Knowledge/005%20Programming)
+[000–099 Knowledge/000 General/005 Programming, programs, data](https://github.com/JDRedding/Domain-papers/tree/main/000%E2%80%93099%20Knowledge/000%20General/005%20Programming%2C%20programs%2C%20data)
 
 An independent general-reference collection containing:
 
@@ -102,7 +102,7 @@ This directory preserves its specialized materials while directing readers to th
 
 ### Computing and Architecture
 
-[000–099 Knowledge/000 General/004 Computing](https://github.com/JDRedding/Domain-papers/tree/main/000%E2%80%93099%20Knowledge/005%20Programming)
+[000–099 Knowledge/000 General/004 Computing](https://github.com/JDRedding/Domain-papers/tree/main/000%E2%80%93099%20Knowledge/000%20General/004%20Computing)
 
 A complementary collection focused on computing systems, architecture, and their historical development.
 
