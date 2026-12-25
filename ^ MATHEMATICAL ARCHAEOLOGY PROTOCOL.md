@@ -1016,6 +1016,116 @@ silently identified or substituted for one another.
 Do not assume that any individual projection contains
 all information required for reconstruction.
 
+#### 1.1 Shared Reconstruction Kernel and Typed D Distinction
+
+**Mandatory rule:** Distinguish the shared generative
+reconstruction kernel from the SID and PED constructions
+generated through it.
+
+The shared-kernel condition is:
+
+$$
+SID.D_{\mathrm{kernel}}=PED.D_{\mathrm{kernel}}
+=\mathcal D_{\mathrm{shared}}
+$$
+
+This expresses common reconstruction machinery, not
+identity between geometric and dynamic representations.
+
+The projected constructions remain distinct:
+
+$$
+D_{\mathrm{SID}}(G)\neq D_{\mathrm{slice}}(E)
+$$
+
+in general.
+
+Where:
+- $\mathcal D_{\mathrm{shared}}$: Shared generative and
+  reconstruction kernel.
+- $D_{\mathrm{SID}}(G)$: Geometric path completion.
+- $D_{\mathrm{slice}}(E)$: MFE/PED engine-state flow.
+- $G$: Typed RDG relational construction.
+- $E$: Complete bipolar MFE state.
+
+**Required distinction:**
+
+1. SID generates structural geometry and completed paths.
+2. PED generates power, evaluation, and dynamic flow.
+3. The shared kernel supports construction, translation,
+   and reverse reconstruction across both representations.
+4. Shared generative origin does not imply type identity.
+5. Projection differences do not automatically constitute
+   mathematical contradictions.
+6. A valid typed correspondence does not independently
+   establish lossless reconstruction.
+
+**Typed correspondence:**
+
+$$
+J\subseteq\mathrm{Path}_D(G)
+\times\mathrm{Trans}_{\Phi}(E)
+$$
+
+A valid correspondence must preserve:
+- Source and target orientation.
+- Generator sequence.
+- Path and transition composition.
+- Required variables and parameters.
+- Construction history.
+- Admissibility constraints.
+- Reconstruction-essential information.
+
+**Structural round-trip criterion:**
+
+For an original construction $c$ and reconstruction
+$\widehat c$, test:
+
+$$
+RS(c)\cong RS(\widehat c)
+$$
+
+$$
+RDGA(c)\cong RDGA(\widehat c)
+$$
+
+where:
+- $RS$: Relational skeleton extraction.
+- $RDGA$: Algebraic carrier construction.
+- $\cong$: Declared structural equivalence.
+
+These tests establish structural recovery only when
+the equivalence relation and reconstruction procedure
+are explicitly defined and verified.
+
+**Stronger reconstruction criteria:**
+
+Distinguish:
+1. Structural recovery.
+2. Algebraic equation recovery.
+3. Dynamic trajectory equivalence.
+4. Exact symbolic construction recovery.
+5. Empirical or physical equivalence.
+
+Passing one criterion does not automatically establish
+the others.
+
+**Complete reconstruction safeguard:**
+
+Do not evaluate recoverability from the MFE state alone
+when the declared reconstruction object includes SID,
+RDGA carriers, constraints, and construction history.
+
+Likewise, do not use unrestricted copies of the original
+equations or history to manufacture exact recovery.
+
+**Governing principle:**
+
+One shared generative kernel may support multiple typed
+projections. Verify their correspondence and independent
+reverse reconstruction without collapsing their distinct
+mathematical semantics.
+
 #### 2. Reconstruction Sufficiency Test
 
 Let:
