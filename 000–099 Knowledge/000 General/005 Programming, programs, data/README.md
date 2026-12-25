@@ -39,16 +39,15 @@ Contains computer architecture, hardware, computing history, automata, networkin
 
 **Directory policy:** Maintain these collections separately and use reciprocal links rather than relocating or duplicating documents.
 
+### Directory Organization
 
-## Directory Organization
-
-Three related collections are maintained separately within the Domain-papers repository. Each serves a distinct purpose while providing cross-references to the others.
+Three related collections are maintained independently, with distinct scopes and reciprocal navigation.
 
 ### Primary Programming Collection
 
-[000–099 Knowledge/005 Programming](https://github.com/JDRedding/Domain-papers/tree/f6d052dbce9df640048aa3f7e538148107e06739/000%E2%80%93099%20Knowledge/005%20Programming)
+[000–099 Knowledge/005 Programming](https://github.com/JDRedding/Domain-papers/tree/main/000%E2%80%93099%20Knowledge/005%20Programming)
 
-The authoritative navigation and research index for programming-related materials.
+The authoritative navigation and research index for programming-related material.
 
 **Coverage:**
 - Programming languages and implementations
@@ -62,29 +61,24 @@ The authoritative navigation and research index for programming-related material
 - Artificial intelligence and machine learning
 - Graphics and media programming
 
-**Related directories:**
-- [General Programming Reference](https://github.com/JDRedding/Domain-papers/tree/f6d052dbce9df640048aa3f7e538148107e06739/000%E2%80%93099%20Knowledge/000%20General/005%20Programming,%20programs,%20data)
-- [Computing and Architecture](https://github.com/JDRedding/Domain-papers/tree/f6d052dbce9df640048aa3f7e538148107e06739/000%E2%80%93099%20Knowledge/000%20General/004%20Computing)
-
 ### General Programming Reference
 
-[000–099 Knowledge/000 General/005 Programming, programs, data](https://github.com/JDRedding/Domain-papers/tree/f6d052dbce9df640048aa3f7e538148107e06739/000%E2%80%93099%20Knowledge/000%20General/005%20Programming,%20programs,%20data)
+[000–099 Knowledge/000 General/005 Programming, programs, data](https://github.com/JDRedding/Domain-papers/tree/main/000%E2%80%93099%20Knowledge/000%20General/005%20Programming%2C%20programs%2C%20data)
 
-An independent general-reference collection focused on foundational programming concepts, examples, and specifications.
+An independent general-reference collection containing:
 
-**Coverage:**
 - Programming fundamentals
 - Relational declaration specifications
 - BASIC programming examples
 - Quadratic analysis implementations
 
-This directory remains independent while directing readers to the [Primary Programming Collection](https://github.com/JDRedding/Domain-papers/tree/f6d052dbce9df640048aa3f7e538148107e06739/000%E2%80%93099%20Knowledge/005%20Programming) for comprehensive navigation and research.
+This directory preserves its specialized materials while directing readers to the Primary Programming Collection for broader research and navigation.
 
 ### Computing and Architecture
 
-[000–099 Knowledge/000 General/004 Computing](https://github.com/JDRedding/Domain-papers/tree/f6d052dbce9df640048aa3f7e538148107e06739/000%E2%80%93099%20Knowledge/000%20General/004%20Computing)
+[000–099 Knowledge/000 General/004 Computing](https://github.com/JDRedding/Domain-papers/tree/main/000%E2%80%93099%20Knowledge/000%20General/004%20Computing)
 
-A complementary collection covering computing systems, hardware, architecture, and historical developments.
+A complementary collection focused on computing systems, architecture, and their historical development.
 
 **Coverage:**
 - Computing history
@@ -96,20 +90,15 @@ A complementary collection covering computing systems, hardware, architecture, a
 - APIs and interfaces
 - Historical and experimental computing systems
 
-**Related directories:**
-- [Primary Programming Collection](https://github.com/JDRedding/Domain-papers/tree/f6d052dbce9df640048aa3f7e538148107e06739/000%E2%80%93099%20Knowledge/005%20Programming)
-- [General Programming Reference](https://github.com/JDRedding/Domain-papers/tree/f6d052dbce9df640048aa3f7e538148107e06739/000%E2%80%93099%20Knowledge/000%20General/005%20Programming,%20programs,%20data)
-
 ### Directory Policy
 
 1. **Preserve independence:** Maintain all three collections as separate directories.
-2. **Establish authority:** Use `005 Programming` as the primary programming navigation and research index.
-3. **Maintain reciprocal navigation:** Include cross-references in each directory's README.
-4. **Avoid duplication:** Link to existing materials rather than copying or relocating them.
-5. **Preserve classification:** Retain each directory's original organizational scope and historical context.
-6. **Support cross-domain research:** Allow related subjects to connect through hyperlinks without merging their classifications.
+2. **Establish authority:** Use `005 Programming` as the primary programming research and navigation index.
+3. **Maintain specialization:** Preserve reference materials and architectural research within their respective directories.
+4. **Enable reciprocal navigation:** Cross-link all three directories through their README files.
+5. **Avoid duplication:** Reference existing materials rather than copying or relocating them unnecessarily.
 
-**Principle:** Separate classification, shared navigation, and reciprocal references.
+**Principle:** Separate collections, distinct responsibilities, unified navigation.
 
 ## 2. Local Document Index
 
