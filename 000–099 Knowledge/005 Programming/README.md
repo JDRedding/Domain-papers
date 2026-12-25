@@ -101,7 +101,7 @@ This directory remains independent and redirects readers to the primary Programm
 
 ### Computing and Architecture
 
-../000%20General/004%20Computing/
+p../000%20General/004%20Computing/](https://github.com/JDRedding/Domain-papers/tree/main/000%E2%80%93099%20Knowledge/000%20General/004%20Computing)
 
 `000–099 Knowledge/000 General/004 Computing/`
 
