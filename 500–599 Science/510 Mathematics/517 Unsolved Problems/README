@@ -1,0 +1,15 @@
+Unsolved mathematical problems concern statements or constructions without generally accepted resolutions. 
+They range from elementary integer sequences to complex geometric, analytic, computational, and quantum systems.
+
+Fundamental types:
+Conjecture: Statement awaiting proof or counterexample.
+Open problem: Question without an accepted resolution.
+Theorem: Statement established by proof.
+Partial result: Proof under restricted conditions.
+Computational verification: Finite testing of cases.
+Formal verification: Machine checking of a formal statement and proof.
+Existence: Whether an object satisfying given conditions exists.
+Construction: A procedure generating such an object.
+Uniqueness: Whether the object is determined up to specified equivalence.
+Regularity: Whether a solution maintains required smoothness.
+Admissibility: Whether an object satisfies defined constraints.
