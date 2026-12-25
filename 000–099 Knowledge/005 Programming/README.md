@@ -67,15 +67,15 @@ Standard Folders at the tenths level.
 
 ## 2. Directory Organization
 
-Three related collections are maintained separately.
+Three related collections are maintained separately within the Domain-papers repository. Each serves a distinct purpose while providing cross-references to the others.
 
 ### Primary Programming Collection
 
-`000–099 Knowledge/005 Programming/`
+[000–099 Knowledge/005 Programming](https://github.com/JDRedding/Domain-papers/tree/f6d052dbce9df640048aa3f7e538148107e06739/000%E2%80%93099%20Knowledge/005%20Programming)
 
-This is the authoritative navigation and research index for programming-related material.
+The authoritative navigation and research index for programming-related materials.
 
-It contains:
+**Coverage:**
 - Programming languages and implementations
 - Generative functions and reconstruction
 - Compiler architecture
@@ -84,26 +84,34 @@ It contains:
 - Operating systems and utilities
 - Data structures and information organization
 - Security and privacy
-- AI and machine learning
+- Artificial intelligence and machine learning
 - Graphics and media programming
+
+**Related directories:**
+- [General Programming Reference](https://github.com/JDRedding/Domain-papers/tree/f6d052dbce9df640048aa3f7e538148107e06739/000%E2%80%93099%20Knowledge/000%20General/005%20Programming,%20programs,%20data)
+- [Computing and Architecture](https://github.com/JDRedding/Domain-papers/tree/f6d052dbce9df640048aa3f7e538148107e06739/000%E2%80%93099%20Knowledge/000%20General/004%20Computing)
 
 ### General Programming Reference
 
-005 Programming, programs, data
+[000–099 Knowledge/000 General/005 Programming, programs, data](https://github.com/JDRedding/Domain-papers/tree/f6d052dbce9df640048aa3f7e538148107e06739/000%E2%80%93099%20Knowledge/000%20General/005%20Programming,%20programs,%20data)
 
-A separate general-reference collection containing:
+An independent general-reference collection focused on foundational programming concepts, examples, and specifications.
+
+**Coverage:**
 - Programming fundamentals
 - Relational declaration specifications
 - BASIC programming examples
 - Quadratic analysis implementations
 
-This directory remains independent and redirects readers to the primary Programming collection for the broader index.
+This directory remains independent while directing readers to the [Primary Programming Collection](https://github.com/JDRedding/Domain-papers/tree/f6d052dbce9df640048aa3f7e538148107e06739/000%E2%80%93099%20Knowledge/005%20Programming) for comprehensive navigation and research.
 
 ### Computing and Architecture
 
-`000–099 Knowledge/000 General/004 Computing/`
+[000–099 Knowledge/000 General/004 Computing](https://github.com/JDRedding/Domain-papers/tree/f6d052dbce9df640048aa3f7e538148107e06739/000%E2%80%93099%20Knowledge/000%20General/004%20Computing)
 
-A complementary collection concerning:
+A complementary collection covering computing systems, hardware, architecture, and historical developments.
+
+**Coverage:**
 - Computing history
 - Hardware and processors
 - Computer architecture
@@ -113,8 +121,20 @@ A complementary collection concerning:
 - APIs and interfaces
 - Historical and experimental computing systems
 
-**Directory policy:** Preserve all three collections. Use reciprocal README links rather than duplication or relocation.
+**Related directories:**
+- [Primary Programming Collection](https://github.com/JDRedding/Domain-papers/tree/f6d052dbce9df640048aa3f7e538148107e06739/000%E2%80%93099%20Knowledge/005%20Programming)
+- [General Programming Reference](https://github.com/JDRedding/Domain-papers/tree/f6d052dbce9df640048aa3f7e538148107e06739/000%E2%80%93099%20Knowledge/000%20General/005%20Programming,%20programs,%20data)
 
+### Directory Policy
+
+1. **Preserve independence:** Maintain all three collections as separate directories.
+2. **Establish authority:** Use `005 Programming` as the primary programming navigation and research index.
+3. **Maintain reciprocal navigation:** Include cross-references in each directory's README.
+4. **Avoid duplication:** Link to existing materials rather than copying or relocating them.
+5. **Preserve classification:** Retain each directory's original organizational scope and historical context.
+6. **Support cross-domain research:** Allow related subjects to connect through hyperlinks without merging their classifications.
+
+**Principle:** Separate classification, shared navigation, and reciprocal references.
 ## 3. Categorized Programming Index
 
 ### 005.1 Programming Fundamentals and Generators
