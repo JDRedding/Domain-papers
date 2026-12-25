@@ -668,8 +668,6 @@ Q(\mathcal G_r,C)\in
 \{\mathrm{admit},\mathrm{hold},\mathrm{reject},\mathrm{seal}\}
 $$
 
-This is a proposed compiler-level admissibility convention, not a physical interaction law.
-
 ### Radiation Composition
 
 The system permits comparison of distinct generators without forcing them into one attenuation model.
