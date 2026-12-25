@@ -33,10 +33,10 @@ Geometry, coordinates, and observational frames are distinguished from the under
 **Note:** 524 is reserved here as a repository-specific research category, not an official Dewey assignment.
 
 ## 3. Categorized Document Index
-
+- `* 520 Astronomy.md` - General reference covering astronomical branches, constants, equations, observational methods, and cosmology.
+  
 ### 520 General Astronomy and Historical Systems
 
-- `* 520 Astronomy.md` - General reference covering astronomical branches, constants, equations, observational methods, and cosmology.
 - `520 Taqī al-Dīn's system.md` - Historical astronomical systems, mathematical constructions, and observational methods.
 
 ### 523.01 Historical Models and Astrophysical Events
