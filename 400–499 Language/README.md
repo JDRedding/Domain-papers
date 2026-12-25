@@ -7,6 +7,22 @@
 
 The 400–499 Language collection catalogs linguistic structures, historical developments, writing systems, semantic relationships, and interpretive traditions without assuming that similar representations necessarily share identical meanings or origins.
 
+The collection supports complementary approaches.
+
+**Historical:** Recover linguistic forms, terminology, transmission, and change.
+
+**Structural:** Identify phonological, morphological, syntactic, and semantic relationships.
+
+**Comparative:** Examine language families, contact, divergence, and intelligibility.
+
+**Semiotic:** Investigate signs, meanings, referents, and interpretive conventions.
+
+**Computational:** Model linguistic structures through formal grammars, algorithms, and statistical methods.
+
+**Relational:** Investigate how distinctions, conventions, and interactions generate or stabilize linguistic patterns.
+
+Formal similarity, historical descent, mutual intelligibility, and semantic equivalence are distinct relationships.
+
 ## 1. Introduction
 
 Language is a system of signs, sounds, symbols, structures, and conventions through which meaning is constructed, communicated, preserved, and interpreted.
@@ -498,21 +514,3 @@ No automatic reclassification is implied.
   -> Manuscript transmission
   -> Cultural history
 ```
-
-## 12. Research Interpretation
-
-The collection supports complementary approaches.
-
-**Historical:** Recover linguistic forms, terminology, transmission, and change.
-
-**Structural:** Identify phonological, morphological, syntactic, and semantic relationships.
-
-**Comparative:** Examine language families, contact, divergence, and intelligibility.
-
-**Semiotic:** Investigate signs, meanings, referents, and interpretive conventions.
-
-**Computational:** Model linguistic structures through formal grammars, algorithms, and statistical methods.
-
-**Relational:** Investigate how distinctions, conventions, and interactions generate or stabilize linguistic patterns.
-
-Formal similarity, historical descent, mutual intelligibility, and semantic equivalence are distinct relationships.
