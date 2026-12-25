@@ -1,0 +1,103 @@
+
+MILLENNIUM PRIZE PROBLEMS
+Established: Clay Mathematics Institute, 2000.
+Original problems: 7.
+Prize allocation: USD 1,000,000 per problem.
+Official classifications: 1 solved, 3 active, 3 unsolved.
+Recent proof claims require separate mathematical and institutional assessment.
+
+.1 Riemann Hypothesis
+Field: Analytic Number Theory.
+Type: Spectral zeros, prime distribution.
+Status: Active (Clay classification).
+zeta(s) = sum(n=1..infinity) 1/n^s, Re(s)>1
+RH: zeta(s)=0 and s nontrivial => Re(s)=1/2
+Variables:
+s = sigma+it in C
+sigma = real component
+t = imaginary component
+n in N+ = positive integer
+Fundamental: Analytic continuation of zeta(s) and the relationship between its zeros and prime distribution.
+
+.2 P versus NP
+Field: Computational Complexity.
+Type: Decision, verification, construction.
+Status: Unsolved.
+P ?= NP
+P = problems decidable in polynomial time.
+NP = problems with polynomial-time verifiable yes-certificates.
+Variables:
+n = input length
+T(n) = algorithmic running time
+k = fixed nonnegative integer exponent
+Polynomial bound: T(n)=O(n^k)
+Fundamental: Efficient verification does not establish efficient solution.
+
+.3 Navier-Stokes Existence and Smoothness
+Field: Partial Differential Equations, Fluid Dynamics.
+Type: Evolution, existence, regularity.
+Status: Active (Clay classification).
+du/dt+(u.grad)u = -grad(p)+nu*Delta(u)+f
+div(u)=0
+Variables:
+u(x,t) in R^3 = velocity field
+x in R^3 = spatial coordinate
+t>=0 = time
+p = pressure divided by density
+nu>0 = kinematic viscosity
+f = external force per unit mass
+Delta = Laplacian
+Fundamental: Global existence and smoothness, or breakdown, under the precise three-dimensional prize conditions.
+
+.4 Birch and Swinnerton-Dyer Conjecture
+Field: Arithmetic Geometry.
+Type: Algebraic-analytic correspondence.
+Status: Active (Clay classification).
+rank(E(Q)) ?= ord_(s=1)L(E,s)
+Variables:
+E = elliptic curve over Q
+E(Q) = group of rational points
+rank = rank of its free abelian part
+L(E,s) = associated L-function
+ord_(s=1) = order of vanishing at s=1
+Fundamental: Relates rational-point structure to analytic behavior. The refined leading-coefficient formula is an additional issue.
+
+.5 Hodge Conjecture
+Field: Algebraic Geometry, Topology.
+Type: Cohomological representation.
+Status: Unsolved.
+H^(2p)(X,Q) intersect H^(p,p)(X)
+  ?= span_Q{[Z] : Z algebraic cycle of codimension p}
+Variables:
+X = smooth complex projective variety
+p = nonnegative integer
+H^(2p)(X,Q) = rational cohomology
+H^(p,p)(X) = Hodge component
+[Z] = cohomology class of an algebraic cycle
+Fundamental: Whether rational Hodge classes arise from algebraic cycles.
+
+.6 Yang-Mills Existence and Mass Gap
+Field: Quantum Field Theory, Gauge Theory.
+Type: Quantum construction, spectral gap.
+Status: Unsolved.
+F_mu,nu = partial_mu A_nu-partial_nu A_mu+[A_mu,A_nu]
+D^mu F_mu,nu = 0
+Delta = E_1-E_0 > 0
+Variables:
+A_mu = gauge connection
+F_mu,nu = field strength
+D_mu = gauge-covariant derivative
+E_0 = vacuum energy
+E_1 = bottom of nonvacuum excitation spectrum
+Delta = mass/energy gap in appropriate units
+Fundamental: Rigorous nontrivial four-dimensional quantum Yang-Mills construction with positive mass gap. Classical field equations alone do not establish the quantum result.
+
+.7 Poincare Conjecture
+Field: Geometric Topology.
+Type: Classification.
+Status: Solved by Grigori Perelman.
+M^3 homeomorphic to S^3
+Assumptions:
+M^3 = closed, connected, simply connected 3-manifold
+S^3 = three-dimensional sphere
+Fundamental: Ricci flow and geometrization.
