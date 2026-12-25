@@ -1,0 +1,34 @@
+GEOMETRY AND COMBINATORICS
+
+.1 Hadamard Matrix Conjecture
+Type: Discrete matrix construction.
+H in {-1,+1}^(n x n)
+H*H^T=nI
+n=4k, k>=1
+Variables:
+H = square sign matrix
+H^T = transpose
+I = identity matrix
+Open: Existence for every positive order divisible by 4.
+
+.2 Happy Ending Problem
+Type: Discrete geometry.
+ES(m) = minimum N such that every N-point set
+in general position in R^2 contains m points
+forming a convex m-gon.
+m>=3
+General position = no three points collinear.
+Open: Exact ES(m) for general m.
+
+.3 Perfect Cuboid
+Type: Integer geometry.
+a^2+b^2=d_1^2
+a^2+c^2=d_2^2
+b^2+c^2=d_3^2
+a^2+b^2+c^2=D^2
+a,b,c,d_1,d_2,d_3,D in N+
+Variables:
+a,b,c = edges
+d_1,d_2,d_3 = face diagonals
+D = space diagonal
+Open: Existence of a positive-integer solution.
