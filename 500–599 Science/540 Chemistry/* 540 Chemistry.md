@@ -4,6 +4,21 @@
 Chemistry is the branch of science that studies the composition, structure, properties, and changes of matter. It explores how substances interact, combine, and transform under various conditions. Chemistry plays a fundamental role in understanding the world around us and is often referred to as the **“central science”** because it connects physics, biology, geology, and environmental science.
 Chemistry is a dynamic and practical science that affects nearly every aspect of our lives, from technology and industry to health and the environment.
 
+## Chemistry Classifications (540)
+
+| Decimal | Classification |
+|---|---|
+| 540 | Chemistry and Allied Sciences |
+| 541 | Physical and Theoretical Chemistry |
+| 542 | Chemical Techniques, Procedures, and Equipment |
+| 543 | Analytical Chemistry |
+| 544 | Unassigned (formerly Qualitative Analysis) |
+| 545 | Unassigned (formerly Quantitative Analysis) |
+| 546 | Inorganic Chemistry |
+| 547 | Organic Chemistry |
+| 548 | Crystallography |
+| 549 | Mineralogy |
+
 ## Key Areas of Chemistry
 
 - **Organic Chemistry** — Focuses on compounds primarily containing carbon.  
