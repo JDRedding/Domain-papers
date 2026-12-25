@@ -89,7 +89,7 @@ It contains:
 
 ### General Programming Reference
 
-[005 Programming, programs, data](../000%20General/005%20Programming%2C%20programs%2C%neral/005 Programming, programs, data/`
+005 Programming, programs, data
 
 A separate general-reference collection containing:
 - Programming fundamentals
@@ -100,8 +100,6 @@ A separate general-reference collection containing:
 This directory remains independent and redirects readers to the primary Programming collection for the broader index.
 
 ### Computing and Architecture
-
-p../000%20General/004%20Computing/](https://github.com/JDRedding/Domain-papers/tree/main/000%E2%80%93099%20Knowledge/000%20General/004%20Computing)
 
 `000–099 Knowledge/000 General/004 Computing/`
 
