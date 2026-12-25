@@ -642,7 +642,7 @@ Construction
 
 These connections identify technological and scientific relationships, not automatic equivalences between different systems.
 
-## 11. Classification Audit
+## 11. Classifications
 
 | Existing Directory | State | Cross-link |
 |---|---|---|
