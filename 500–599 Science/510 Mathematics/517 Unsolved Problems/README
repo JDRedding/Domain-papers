@@ -1,4 +1,10 @@
 RESEARCH PRINCIPLE
+Open mathematical problems reveal limits in proof,
+construction, representation, computation, and dynamics.
+Systematic investigation begins with exact definitions,
+explicit assumptions, known results, and unresolved
+conditions before introducing new interpretations.
+
 
 Distinction -> Relation -> Dynamics -> Structure
 -> Geometry -> Representation -> Verification
@@ -21,3 +27,17 @@ Construction: A procedure generating such an object.
 Uniqueness: Whether the object is determined up to specified equivalence.
 Regularity: Whether a solution maintains required smoothness.
 Admissibility: Whether an object satisfies defined constraints.
+
+REFERENCES
+
+Clay Mathematics Institute:
+https://www.claymath.org/millennium-problems/
+
+Official Millennium Problem Descriptions:
+https://www.claymath.org/library/monographs/MPPc.pdf
+
+Wolfram MathWorld, Unsolved Problems:
+https://mathworld.wolfram.com/UnsolvedProblems.html
+
+Wikipedia, List of Unsolved Problems:
+https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics
