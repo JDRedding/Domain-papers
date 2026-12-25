@@ -199,11 +199,11 @@ PHASE 7: RDG-MFE-Q Mathematical Reconstruction
 For $R\subseteq A\times B$:
 
 $$
-\operatorname{dom}(R)=(R\cdot R^{\mathrm T})\cap I_A
+{dom}(R)=(R\cdot R^{\mathrm T})\cap I_A
 $$
 
 $$
-\operatorname{cod}(R)=(R^{\mathrm T}\cdot R)\cap I_B
+{cod}(R)=(R^{\mathrm T}\cdot R)\cap I_B
 $$
 
 For $R\subseteq A\times B$ and $S\subseteq B\times C$:
@@ -297,7 +297,7 @@ $$
 $$
 
 $$
-\Phi(R\cdot S)=\operatorname{Elim}_y(I_R+I_S)
+\Phi(R\cdot S)={Elim}_y(I_R+I_S)
 $$
 
 The elimination expression requires compatible intermediate variables and an appropriate algebraic setting. Algebraic elimination may recover only the closure of a projection, so exact set equivalence must be checked.
