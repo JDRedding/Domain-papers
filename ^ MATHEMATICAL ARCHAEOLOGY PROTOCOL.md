@@ -134,14 +134,14 @@ Separate demonstrated results from hypotheses.
 
 **Mathematical foundations:**
 - [Mathematical Archaeology](https://github.com/JDRedding/Domain-papers/blob/main/_%20Mathematical%20Archaeology.md)
-- https://github.com/JDRedding/Domain-papers/blob/main/%2A%20515%20RELATIONAL%20MATHEMATICS.md
-- [Equations (SID)](https://ng/Domain-papers/blob/main/%2A%20Equations%20%28SID%29.md
-- https://github.com/JDRedding/Domain-papers/blob/main/%2A%20Equations%20%28PED%2C%20Q%29.md)
+- [Relational Mathematics](https://github.com/JDRedding/Domain-papers/blob/main/%2A%20515%20RELATIONAL%20MATHEMATICS.md)
+- [Equations (SID)](https://ng/Domain-papers/blob/main/%2A%20Equations%20%28SID%29.md)
+- [Equations (PED, Q)](https://github.com/JDRedding/Domain-papers/blob/main/%2A%20Equations%20%28PED%2C%20Q%29.md)
 
 **Framework specifications:**
 - [RDGA](https://github.com/JDRedding/RDG-MFE-Q/blob/main/docs/rdg/RDGA-%20Relational%20Dynamic%20Geometry%20Algebra.md)
 - [RDG-SID-MFE-PED Master Specification](https://github.com/JDRedding/RDG-MFE-Q/blob/main/docs/rdg/RDG%20%E2%86%92%20SID%20%E2%86%92%20MFE%20%E2%86%92%20PED%20MASTER%20SPECIF.txt)
-- https://github.com/JDRedding/RDG-MFE-Q/blob/main/docs/rdg/SID%20SPECIFICATION%20%28STRUCTURE%20%E2%80%93%20INTE.txt
+- [SID Specification](https://github.com/JDRedding/RDG-MFE-Q/blob/main/docs/rdg/SID%20SPECIFICATION%20%28STRUCTURE%20%E2%80%93%20INTE.txt)
 - [MFE-PED Specification](https://github.com/JDRedding/RDG-MFE-Q/blob/main/docs/mfe/MFE%E2%80%93PED%20SPECIFICATION.txt)
 
 The specifications govern distinct construction layers. The master specification defines RDG-SID-MFE-PED without Q or Gamma; the equation specifications extend the processing workflow. Do not silently merge their scopes or identify differently typed operations.
