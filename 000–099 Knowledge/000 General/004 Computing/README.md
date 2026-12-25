@@ -477,8 +477,7 @@ Relational computing
 | Classification | State | Cross-links |
 |---|---|---|
 | 004 | Computing |  |
-| 004.1 | Historical computing |  |
-| 004.1 | Microcomputers and hardware | |
+| 004.1 | Historical microcomputers and hardware | |
 | 004.2 | System design and experimental computing | Cross-reference 005 |
 | 004.2 | Automata and process algebra | Cross-reference 511/005 |
 | 004.3 | Architecture, APIs and interfaces |  |
