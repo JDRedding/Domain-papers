@@ -71,7 +71,7 @@ Three related collections are maintained separately within the Domain-papers rep
 
 ### Primary Programming Collection
 
-[000–099 Knowledge/005 Programming](https://github.com/JDRedding/Domain-papers/tree/f6d052dbce9df640048aa3f7e538148107e06739/000%E2%80%93099%20Knowledge/005%20Programming)
+https://github.com/JDRedding/Domain-papers/tree/000%E2%80%93099%20Knowledge/005%20Programming
 
 The authoritative navigation and research index for programming-related materials.
 
@@ -88,14 +88,10 @@ The authoritative navigation and research index for programming-related material
 - Graphics and media programming
 
 **Related directories:**
-- [General Programming Reference](https://github.com/JDRedding/Domain-papers/tree/f6d052dbce9df640048aa3f7e538148107e06739/000%E2%80%93099%20Knowledge/000%20General/005%20Programming,%20programs,%20data)
-- [Computing and Architecture](https://github.com/JDRedding/Domain-papers/tree/f6d052dbce9df640048aa3f7e538148107e06739/000%E2%80%93099%20Knowledge/000%20General/004%20Computing)
+- https://github.com/JDRedding/Domain-papers/tree/000%E2%80%93099%20Knowledge/000%20General/005%20Programming,%20programs,%20data
+- [Computing and Architecture](https://github.com/JDRedding/Domain-papers/tree/000%E2%80%93099%20Knowledge/000%20General/Programming Reference
 
-### General Programming Reference
-
-[000–099 Knowledge/000 General/005 Programming, programs, data](https://github.com/JDRedding/Domain-papers/tree/f6d052dbce9df640048aa3f7e538148107e06739/000%E2%80%93099%20Knowledge/000%20General/005%20Programming,%20programs,%20data)
-
-An independent general-reference collection focused on foundational programming concepts, examples, and specifications.
+[000–099 Knowledge/000 General/005 Programming, programs, data](https://github.com/JDRedding/Domain-papers/tree/000%E2%80%93099%20Knowledge/000%20General/005%20Programming,%20programs,%20ndational programming concepts, examples, and specifications.
 
 **Coverage:**
 - Programming fundamentals
@@ -103,13 +99,15 @@ An independent general-reference collection focused on foundational programming 
 - BASIC programming examples
 - Quadratic analysis implementations
 
-This directory remains independent while directing readers to the [Primary Programming Collection](https://github.com/JDRedding/Domain-papers/tree/f6d052dbce9df640048aa3f7e538148107e06739/000%E2%80%93099%20Knowledge/005%20Programming) for comprehensive navigation and research.
+This directory remains independent while directing readers to the [Primary Programming Collection](https://github.com/JDRedding/Domain-papers/tree/000%E2amming for comprehensive navigation and research.
+
+**Related directories:**
+- https://github.com/JDRedding/Domain-papers/tree/000%E2%80%93099%20Knowledge/005%20Programming
+- [Computing and Architecture](https://github.com/JDRedding/93099%20Knowledge/000%20General/004%20Computing
 
 ### Computing and Architecture
 
-[000–099 Knowledge/000 General/004 Computing](https://github.com/JDRedding/Domain-papers/tree/f6d052dbce9df640048aa3f7e538148107e06739/000%E2%80%93099%20Knowledge/000%20General/004%20Computing)
-
-A complementary collection covering computing systems, hardware, architecture, and historical developments.
+[000–099 Knowledge/000 General/004 Computing](https://github.com/JDRedding/Domain-papers/tree/000%E2%80%93099%20Knowledge/000%20General/004%20 computing systems, hardware, architecture, and historical developments.
 
 **Coverage:**
 - Computing history
@@ -122,8 +120,8 @@ A complementary collection covering computing systems, hardware, architecture, a
 - Historical and experimental computing systems
 
 **Related directories:**
-- [Primary Programming Collection](https://github.com/JDRedding/Domain-papers/tree/f6d052dbce9df640048aa3f7e538148107e06739/000%E2%80%93099%20Knowledge/005%20Programming)
-- [General Programming Reference](https://github.com/JDRedding/Domain-papers/tree/f6d052dbce9df640048aa3f7e538148107e06739/000%E2%80%93099%20Knowledge/000%20General/005%20Programming,%20programs,%20data)
+- https://github.com/JDRedding/Domain-papers/tree/000%E2%80%93099%20Knowledge/005%20Programming
+- https://github.com/JDRedding/Domain-papers/tree/000%E2%80%93099%20Knowledge/000%20General/005%20Programming,%20programs,%20data
 
 ### Directory Policy
 
@@ -132,9 +130,10 @@ A complementary collection covering computing systems, hardware, architecture, a
 3. **Maintain reciprocal navigation:** Include cross-references in each directory's README.
 4. **Avoid duplication:** Link to existing materials rather than copying or relocating them.
 5. **Preserve classification:** Retain each directory's original organizational scope and historical context.
-6. **Support cross-domain research:** Allow related subjects to connect through hyperlinks without merging their classifications.
+6. **Support cross-domain research:** Connect related subjects through hyperlinks without merging their classifications.
 
 **Principle:** Separate classification, shared navigation, and reciprocal references.
+
 ## 3. Categorized Programming Index
 
 ### 005.1 Programming Fundamentals and Generators
