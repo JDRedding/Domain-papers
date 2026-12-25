@@ -445,7 +445,7 @@ Computational linguistics
 
 ## 10. Classifications
 
-| Existing Directory | State | Crods-link |
+| Existing Directory | State | Cross-link |
 |---|---|---|
 | 400 Language | General language  |  |
 | 410 Linguistics | Appropriate  |  |
