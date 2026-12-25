@@ -81,15 +81,6 @@ A complementary collection concerning:
 
 ### 005.1 Programming Fundamentals and Generators
 
-Representative documents:
-- `005 Vibe Coder vs Software Engineer.md`
-- `005.1 Bun.sh`
-- `005.1 Editable Scratchpad Bookmarklet.md`
-- `005.1 FUNCTIONS (Generators)`
-- `005.1 PROGRAMMING (general)`
-- `005.1 Meta-Object Facility Reflective Architecture Specification.md`
-- `005.1 Semantic Guarantees (Mechanical).md`
-
 Subdirectories:
 - `005.1 Browser Cartridge Console/`
 - `005.1 Programming-Languages/`
@@ -104,13 +95,6 @@ Research themes:
 
 ### 005.1 Reconstruction and Relational Exchange
 
-Representative documents:
-- `005.1 RECONSTRUCTION - TYPE-ERASURE MODEL`
-- `005.1 RECOVERABLE SLICE — TRIPLE FORM`
-- `005.1 Typed Relational Exchange and Reconstruction (TRER)`
-- `005.7 TRER Exchange Object (TEO)`
-- `005.7 IPFS-IPLD FORMALIZATION`
-
 Research themes:
 - Typed relational exchange
 - Intermediate representations
@@ -123,14 +107,6 @@ Research themes:
 TRER and TEO form a related research cluster and should maintain reciprocal references.
 
 ### 005.13 Programming Languages and Verification
-
-Representative documents:
-- `005.13 Brainfuck Abstract Machine Formal Semantics.md`
-- `005.13 Brainfuck Abstract Machine Formal Semantics.png`
-- `005.13 PROGRAMMING LANGUAGE TIER LIST c.2026`
-- `005.13 Programming language hierarchy`
-- `005.13 Spreadsheet Compilers.md`
-- `005.13 Zero Ontology System Compiler (ZOS).md`
 
 Subdirectory:
 - `005.13 Verification/`
@@ -164,13 +140,6 @@ Original artifacts should be preserved independently of modern translations.
 
 ### 005.265 COBOL and Structured Data
 
-Representative documents:
-- `005.265 COBOL CSV Text File Integration.cobol`
-- `005.265 COBOL OCCURS table definition.cobol`
-- `005.265 COBOL Reading CSV.cobol`
-- `005.265 COBOL Write CSV.cobol`
-- `005.265 COBOL and Spreadsheets.md`
-
 Research themes:
 - Structured records
 - Tables and arrays
@@ -180,10 +149,6 @@ Research themes:
 - Data transformation
 
 ### 005.3 Programs, Logs, and Bootloaders
-
-Representative documents:
-- `005.3 BOOTLOADER FUNDAMENTALS`
-- `005.369 Flowcharts in Spreadsheets.md`
 
 Subdirectory:
 - `005.3 Logs/`
@@ -197,15 +162,6 @@ Research themes:
 - Diagnostics
 
 ### 005.4 Operating Systems and Utilities
-
-Representative documents:
-- `005.4 LINUX CHEATSHEET`
-- `005.4 Snapshot Reproducibilty.md`
-- `005.4 Windows 3.1 Program Manager`
-- `005.43 BASH PARAMETER EXPANSION`
-- `005.43 FILE SYSTEMS — Data`
-- `005.43 XTree (1985).md`
-- `005.45 Compilers: Principles, Techniques, and Tools (book)`
 
 Supporting artifacts:
 - Atari graphics worksheets
@@ -221,11 +177,6 @@ Research themes:
 
 ### 005.52 Spreadsheet Software
 
-Representative documents:
-- `005.52 EXCEL CTRL SHORTCUTS (Windows`
-- `005.52 Gantt Chart.md`
-- `005.52 Pyspread.md`
-
 Research themes:
 - Spreadsheet programming
 - Data processing
@@ -235,14 +186,6 @@ Research themes:
 - Lightweight automation
 
 ### 005.7 Data Structures and Information Organization
-
-Representative documents:
-- `005.72 CTAN TEX-ARCHIVE`
-- `005.72 IBM Lotus Notes.md`
-- `005.73 DATA STRUCTURES, ADVANCED - MIT 6.851.md`
-- `005.74 Account Cabinet.md`
-- `005.74 Information Optimizer.md`
-- `005.74 eBay and PayPal Spreadsheets.md`
 
 Subdirectory:
 - `005.74 Information Organization/`
@@ -258,12 +201,6 @@ Research themes:
 
 ### 005.8 Security and Privacy
 
-Representative documents:
-- `005.8 OPTIMUS ZERO-TRUST SECURITY FRAMEWORK`
-- `005.8 PERSONAL ICE SYSTEM.md`
-- `005.8 Sigma protocol (Σ-protocol).md`
-- `005.82 Fully Homomorphic Encryption (FHE) AI PRIVACY NOTES`
-
 Research themes:
 - Zero-trust security
 - Authentication
@@ -273,13 +210,6 @@ Research themes:
 - Information protection
 
 ### 006.3 Artificial Intelligence
-
-Representative documents:
-- `006.3 AI-enabled threat unknowns.md`
-- `006.3 Artificial neuron, complex_projection.py`
-- `006.3 Artificial neuron, single.md`
-- `006.3 Machine Learning Algorithms (smartphone).md`
-- `006.35 Large Language Model Foundations.md`
 
 Research themes:
 - Artificial neural networks
@@ -292,12 +222,6 @@ Research themes:
 These files remain in the primary programming collection while retaining cross-references to DDC 006.
 
 ### 006.6 Graphics and 006.7 Media
-
-Representative artifacts:
-- `006.6 Spindex's For All Ages Computer Tools graphics sheet.png`
-- `006.6 advgraph.bas`
-- `006.6 advgraph.py`
-- `006.7 YouTube Shorts to Standard Video Conversion.md`
 
 Research themes:
 - Computer graphics
