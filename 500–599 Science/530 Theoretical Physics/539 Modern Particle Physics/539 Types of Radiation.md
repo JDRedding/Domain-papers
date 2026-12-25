@@ -1,9 +1,7 @@
 # Types of Radiation
 **Classification:** 530 Physics / 539 Modern Physics  
 
-The *Types of Radiation* artifact can be represented as a family of typed, interaction-dependent generators.
-
-Structure preserves structural invariants, relational couplings, and reconstruction machinery. Power preserves influence parameters, evaluated consequences, and the shared dynamic kernel. Q-faqctor constrains admissible generation, comparison, and reconstruction.
+The *Types of Radiation* artifact can be represented as a family of typed, interaction-dependent generators. Structure preserves structural invariants, relational couplings, and reconstruction machinery. Power preserves influence parameters, evaluated consequences, and the shared dynamic kernel. Q-factor constrains admissible generation, comparison, and reconstruction.
 
 ***Equations***
 ```text
