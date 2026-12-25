@@ -35,6 +35,17 @@ FUNDAMENTAL RULES
 9. Keep reconstruction, interpretation, and verification
     separate.
 
+Complete the conventional model, including keeping unknown 
+coefficients symbolic. Compile those equations into RDGA using 
+typed relational generators, retaining equations and 
+constraints rather than just dependency arrows. Generate SID.S,
+SID.I, and SID.D from that algebraic construction. Derive 
+PED.Power, PED.Evaluation, and PED.D-slice from the same dynamics,
+not an independently chosen potential. Construct the typed 
+SID/PED correspondence and run the reverse reconstruction against 
+the original equations. Apply Q and Gamma where their specified 
+semantics permit, retaining precise residuals elsewhere.
+
 PHASE 1: ARTIFACT IDENTIFICATION
 
 - Identify artifact type, title, author, provenance,
