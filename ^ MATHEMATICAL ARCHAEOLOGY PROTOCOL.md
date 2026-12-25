@@ -122,7 +122,7 @@ Separate demonstrated results from hypotheses.
 PHASE 7: RDG-MFE-Q Mathematical Reconstruction
 Use the generators in in the RELATIONAL MATHEMATICS (https://github.com/JDRedding/Domain-papers/blob/main/*%20515%20RELATIONAL%20MATHEMATICS.md) 
 to generate the Mathematical Reconstruction into the 
-RDG-MFE-Q. 
+RDG-MFE-Q. Use this article here https://github.com/JDRedding/RDG-MFE-Q/blob/main/docs/rdg/RDGA-%20Relational%20Dynamic%20Geometry%20Algebra.md for further assistance.
 
 A. Translate conventional equations into SID/PED.
 B. Identify structural invariants and couplings.
