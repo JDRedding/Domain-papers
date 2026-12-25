@@ -437,7 +437,7 @@ Relational computing
   -> Reconstruction
 ```
 
-## 12. Classification Audit
+## 12. Classifications
 
 | Classification | State | Cros-links |
 |---|---|---|
