@@ -27,9 +27,9 @@ Specification -> Types -> Generators -> Construction -> Execution -> Observation
 
 # 005 Computer Programming, Programs & Data
 
-### Classifications
+### Organization of Folders
 
-| Number | Custom Heading |
+| Number | Custom Folders |
 |---|---|
 | 005.0 | General Programming & Software Engineering |
 | 005.1 | Programming Fundamentals, Languages & Semantics |
@@ -44,7 +44,7 @@ Specification -> Types -> Generators -> Construction -> Execution -> Observation
 
 Standard headings at the tenths level.
 
-| Number | DDC Heading |
+| Number | Standard Folders |
 |---|---|
 | 005 | Computer Programming, Programs & Data |
 | 005.0 | General Works (standard subdivisions) |
@@ -58,11 +58,11 @@ Standard headings at the tenths level.
 | 005.8 | Computer Security |
 | 005.9 | Unassigned |
 
-- Custom headings describe the actual repository collection.
-- Standard headings preserve standard library classification.
+- Custom Folders describe the actual repository collection.
+- Standard Folders preserve standard library classification.
 - Custom 005.6 (Graphics & Multimedia) corresponds more closely to 006.
 - Custom 005.9 (AI & Machine Learning) corresponds to 006.3.
-- The two Custom/Standard indexes are organizational schemes classifications.
+- The two Custom/Standard Folder indexes are organizational schemes classifications.
 
 ## 2. Directory Organization
 
