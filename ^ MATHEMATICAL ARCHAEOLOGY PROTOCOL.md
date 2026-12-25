@@ -981,6 +981,354 @@ Equality and residual tests
 
 RDGA algebraic construction and verification operate across the relevant typed representations. This diagram is a reconstruction workflow, not an assertion that every stage is invertible.
 
+### 7.9.1 Reconstruction Sufficiency and Invariant Preservation Mandate
+
+**Mandatory rule:** Evaluate recoverability from the complete
+generative construction, not from an isolated projection,
+coordinate count, or reduced state.
+
+This requirement applies to every artifact type:
+equations, proofs, code, diagrams, physical systems,
+historical constructions, logical systems, and documents.
+
+#### 1. Complete Reconstruction Object
+
+Define:
+
+$$
+\mathcal C_{\mathrm{rec}}=(G,I_R,E,K,H,\mathcal R)
+$$
+
+where:
+- $G$: Typed RDG/SID relational construction.
+- $I_R$: RDGA algebraic or constraint carrier.
+- $E$: Complete MFE/PED state, where applicable.
+- $K$: Domains, parameters, assumptions, and constraints.
+- $H$: Required generator history, orientation, ordering,
+  dependencies, and construction provenance.
+- $\mathcal R$: Residual and discarded-information register.
+
+These components have distinct types and must not be
+silently identified or substituted for one another.
+
+**Information-preservation rule:**
+
+Do not assume that any individual projection contains
+all information required for reconstruction.
+
+#### 2. Reconstruction Sufficiency Test
+
+Let:
+
+$$
+\pi:\mathcal C\rightarrow\mathcal P
+$$
+
+be a typed projection from original constructions
+to a representation space.
+
+Define the reconstruction data:
+
+$$
+D_c=(\pi(c),K,H,\mathcal R)
+$$
+
+A projection is reconstruction-sufficient for a declared
+class of constructions only if a decoder exists:
+
+$$
+\mathcal D_{\mathrm{rec}}(D_c)=c
+$$
+
+for every admissible construction $c$ in that class.
+
+For reconstruction up to a declared equivalence relation
+$\sim$, require:
+
+$$
+\mathcal D_{\mathrm{rec}}(D_c)\sim c
+$$
+
+**Required tests:**
+- Declare the equality or equivalence criterion.
+- Identify every preserved variable and relation.
+- Identify every discarded distinction.
+- Determine whether retained information distinguishes
+  constructions that must remain distinguishable.
+- Construct and execute the reverse mapping.
+- Compare recovered and original constructions.
+- Preserve counterexamples and unresolved fibers.
+
+**Non-circularity safeguard:**
+
+$K$, $H$, and $\mathcal R$ must not contain an unrestricted
+copy of the original construction merely to force recovery.
+
+All retained information must have a declared provenance,
+type, preservation rule, and reconstruction purpose.
+
+#### 3. Invariant Extraction and Preservation
+
+For every candidate invariant $I$:
+
+$$
+I:\mathcal C\rightarrow\mathcal V
+$$
+
+test whether evolution $F_t$ preserves it:
+
+$$
+I(F_t(c))=I(c)
+$$
+
+For a projection or transformation $\Gamma$, test whether
+a corresponding reduced invariant $\bar I$ exists:
+
+$$
+\bar I(\Gamma(c))=I(c)
+$$
+
+Do not infer preservation from terminology, framework
+design goals, or structural similarity.
+
+**Classify each invariant:**
+- EXACT: Preserved symbolically.
+- CONDITIONAL: Preserved under declared assumptions.
+- APPROXIMATE: Preserved within explicit error bounds.
+- BROKEN: A counterexample demonstrates failure.
+- UNRESOLVED: Preservation has not been established.
+
+Distinguish:
+- Structural invariants.
+- Algebraic invariants.
+- Dynamic invariants.
+- Conservation and balance laws.
+- Geometric and topological invariants.
+- Temporal and historical invariants.
+- Admissibility-dependent invariants.
+
+A conservation law and a balance equation are not
+automatically interchangeable.
+
+#### 4. Projection-Fiber Test
+
+For a projection $\pi$, define:
+
+$$
+\pi^{-1}(p)=\{c\in\mathcal C:\pi(c)=p\}
+$$
+
+For any quantity $V(c)$ to define a single-valued
+quantity on the projected state, require:
+
+$$
+\pi(c_1)=\pi(c_2)
+\Rightarrow V(c_1)=V(c_2)
+$$
+
+for all admissible $c_1,c_2$.
+
+If this fails:
+1. Record the conflicting constructions.
+2. Identify the lost distinctions.
+3. Determine the minimal additional information needed.
+4. Extend the representation only when justified.
+5. Retest single-valuedness and reverse reconstruction.
+
+Do not declare the entire framework nonrecoverable
+because one candidate projection fails.
+
+#### 5. Dynamic Correspondence and Closure
+
+For a physical, mathematical, or computational evolution
+generator $F_{\mathrm{dyn}}$, and valuation $h$, test whether
+a reduced generator $\Phi$ exists satisfying:
+
+$$
+Dh(x)F_{\mathrm{dyn}}(x,u)
+=\Phi(h(x),u)
+$$
+
+where differentiability and compatible types are declared.
+
+For discrete or non-differentiable systems, use the
+corresponding transition relation instead.
+
+**Required tests:**
+- Source and target compatibility.
+- Generator composition.
+- Transition orientation.
+- State and parameter preservation.
+- Closure under repeated evolution.
+- Feedback compatibility.
+- Correspondence of intermediate states.
+- Reverse reconstruction of required dynamics.
+
+Do not require a full cycle when the artifact only
+requires a valid partial transition.
+
+#### 6. Joint Admissibility
+
+Admissibility must be evaluated across all applicable
+construction layers.
+
+Define:
+
+$$
+B_{\mathrm{joint}}
+=B_{\mathrm{source}}
+\cap B_{\mathrm{structural}}
+\cap B_{\mathrm{dynamic}}
+\cap B_{\mathrm{reconstruction}}
+$$
+
+All sets must be represented in a compatible common
+state space or related through explicitly typed pullbacks.
+
+Where applicable, include:
+- Source-domain constraints.
+- Structural closure constraints.
+- MFE bipolar activation constraints.
+- PED evolution constraints.
+- Physical or computational constraints.
+- Q admissibility.
+- Reconstruction-information preservation.
+
+**Q safeguard:**
+
+A Q projection is reconstruction-compatible only if it
+preserves the distinctions required by the declared
+reverse-reconstruction criterion.
+
+Test:
+
+$$
+\mathcal D_{\mathrm{rec}}(\Pi_Q(p),K,H,\mathcal R)\sim c
+$$
+
+when the projection is intended to preserve the original
+construction.
+
+If Q correction changes the construction, record the
+new construction and its relation to the original.
+Do not claim exact recovery of the original by default.
+
+#### 7. Gamma Preservation Test
+
+For any Gamma transformation, declare:
+- Source and target spaces.
+- Transformation semantics.
+- Generator or reduction rule.
+- Preserved invariants.
+- Discarded information.
+- Recovery information.
+- Approximation bounds, if applicable.
+
+For coarse-graining, test:
+
+$$
+\Gamma(F_t(x))=\bar F_t(\Gamma(x))
+$$
+
+or an explicitly bounded approximation.
+
+Invariant preservation does not automatically establish
+dynamic equivalence or lossless reconstruction.
+
+A Gamma map may preserve selected invariants while
+discarding information required for exact recovery.
+
+#### 8. Alternative Valuations and Generator Equivalence
+
+When multiple valuations or representations exist,
+test whether they are connected by a typed invertible
+transformation:
+
+$$
+h_2=A\circ h_1
+$$
+
+with:
+
+$$
+A^{-1}\circ A=\mathrm{id}
+$$
+
+on the declared admissible domain.
+
+Test whether $A$ preserves:
+- Generator composition.
+- Structural relations.
+- Dynamic evolution.
+- Bipolar coupling, where applicable.
+- Invariants and constraints.
+- Reconstruction information.
+
+Do not assume that alternative valuations are equivalent
+merely because they produce similar outputs.
+
+#### 9. Information-Loss Certificate
+
+Every noninvertible or unresolved projection must record:
+
+```text
+Source construction:
+Projection or transformation:
+Source and target types:
+Preserved information:
+Discarded distinctions:
+Preserved invariants:
+Broken invariants:
+Projection fibers:
+Required reconstruction data:
+Candidate decoder:
+Reverse-reconstruction test:
+Counterexamples:
+Residuals:
+Execution status:
+Mathematical status:
+```
+
+Do not classify a construction as NONRECOVERABLE until
+information loss has been demonstrated under the complete
+declared reconstruction object and equivalence criterion.
+
+#### 10. Mandatory Completion Gate
+
+Before declaring a translation COMPLETE:
+
+- [ ] Construct the conventional mathematical model.
+- [ ] Execute applicable relational generators.
+- [ ] Generate SID.S, SID.I, and SID.D.
+- [ ] Generate the complete applicable MFE/PED construction.
+- [ ] Preserve independent counter-MF semantics.
+- [ ] Test SID/PED correspondence.
+- [ ] Extract and verify candidate invariants.
+- [ ] Test projection fibers and single-valuedness.
+- [ ] Test dynamic closure and generator compatibility.
+- [ ] Apply Gamma where defined.
+- [ ] Apply Q where defined.
+- [ ] Test joint admissibility.
+- [ ] Execute reverse reconstruction.
+- [ ] Verify symbolic equality or declared equivalence.
+- [ ] Account for discarded and residual information.
+- [ ] Complete the execution ledger and certificate.
+
+If any required executable stage remains unattempted,
+continue execution.
+
+If a dependency blocks the stage, record BLOCKED and
+continue all independent stages.
+
+If practical limits interrupt execution, record
+EXECUTION INCOMPLETE and preserve a continuation checkpoint.
+
+**Governing principle:**
+
+Preserve the construction, not merely its projection.
+Test information sufficiency before declaring loss.
+Verify reconstruction before claiming equivalence.
+
 ### 7.10 Verification and Reconstruction Certificate
 
 **Verification categories:**
