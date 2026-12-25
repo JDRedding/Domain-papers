@@ -470,6 +470,10 @@ Relational computing
 
 ## 12. Classifications
 
+| Classification | Main | Link |
+|---|---|---|
+| 005 | Programming | Primary separate collection |
+
 | Classification | State | Cross-links |
 |---|---|---|
 | 004 | Computing |  |
@@ -477,15 +481,14 @@ Relational computing
 | 004.1 | Microcomputers and hardware | |
 | 004.2 | System design and experimental computing | Cross-reference 005 |
 | 004.2 | Automata and process algebra | Cross-reference 511/005 |
-| 004.3 | Computer architecture |  |
-| 004.3 | APIs and interfaces |  |
+| 004.3 | Architecture, APIs and interfaces |  |
 | 004.6 | Networking | |
-| 004.6 | DNS and networking |  |
-| 004.6 | Internet systems |  |
 | 004.7 | Data storage and file formats |  |
 
-| Classification | Main | Link |
-| 005 | Programming | Primary separate collection |
+| 004.6 | Networking | |
+|---|---|---|
+|  | DNS and networking |  |
+|  | Internet systems |  |
 
 1. Preserve 004 Computing as an independent subject collection.
 2. Maintain reciprocal links with both 005 Programming directories.
