@@ -119,7 +119,9 @@ Investigate:
 
 Separate demonstrated results from hypotheses.
 
-PHASE 7: RDG-MFE-Q TRANSLATION
+PHASE 7: RDG-MFE-Q Mathematical Reconstruction
+Use the RELATIONAL MATHEMATICS (https://github.com/JDRedding/Domain-papers/blob/main/*%20515%20RELATIONAL%20MATHEMATICS.md) to translate the
+Mathematical Reconstruction into the RDG-MFE-Q. 
 
 A. Translate conventional equations into SID/PED.
 B. Identify structural invariants and couplings.
@@ -131,8 +133,7 @@ G. Examine residuals and projection differences.
 H. Apply Gamma coarse-graining where defined.
 I. Test reverse reconstruction.
 
-Treat SID/PED as generative compilation layers, 
-not merely descriptive labels.
+Treat SID/PED as generative compilation layers, not merely descriptive labels.
 
 Require:
 Original -> Decomposition -> Reconstruction
