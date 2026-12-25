@@ -1,0 +1,52 @@
+NUMBER THEORY AND DISCRETE DYNAMICS
+
+.1 Twin Prime Conjecture
+Type: Prime distribution.
+p and p+2 prime for infinitely many p.
+p in P = prime number.
+Open: Infinitude of prime pairs separated by exactly 2.
+
+.2 Goldbach Conjecture
+Type: Additive number theory.
+2n=p+q, n>=2, p,q in P.
+Open: Every even integer greater than 2 is the sum of two primes.
+
+.3 Odd Perfect Numbers
+Type: Divisor arithmetic.
+sigma(n)=2n, n odd, n>1.
+sigma(n)=sum of positive divisors of n.
+Open: Existence of any odd perfect number.
+
+.4 Collatz Conjecture
+Type: Discrete dynamical system.
+C(n) = n/2    if n even
+C(n) = 3n+1   if n odd
+n in N+
+Conjecture: For every n>0, some k>=0 satisfies C^k(n)=1.
+C^k = k-fold iteration.
+Fundamental: Simple local rules with unresolved universal long-term behavior.
+
+.5 Lehmer's Totient Problem
+Type: Divisibility.
+phi(n) divides n-1, n>1.
+phi(n) = Euler totient function.
+Open: Whether any composite n satisfies this condition.
+
+.6 196 Palindrome Problem
+Type: Iterative arithmetic.
+R(n)=n+rev_10(n)
+n_0=196
+n_(k+1)=R(n_k)
+rev_10 = reversal of decimal digits.
+Open: Whether any iterate is a decimal palindrome.
+
+.7 Legendre's Conjecture
+Type: Prime intervals.
+For every n>=1, exists prime p:
+n^2 < p < (n+1)^2.
+
+.8 Erdos-Straus Conjecture
+Type: Diophantine equations.
+4/n=1/x+1/y+1/z
+n>=2; x,y,z in N+.
+Open: Existence of a positive-integer solution for every n.
