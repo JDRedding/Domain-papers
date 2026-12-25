@@ -25,7 +25,7 @@ The collection distinguishes:
 
 Specification -> Types -> Generators -> Construction -> Execution -> Observation -> Verification -> Reconstruction
 
-# 005 Computer Programming, Programs & Data
+> 005 Computer Programming, Programs & Data
 
 ### Organization of Folders
 
