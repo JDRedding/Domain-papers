@@ -223,10 +223,10 @@ $$
 Reflexive-transitive closure:
 
 $$
-R^*=\operatorname{Id}_X\cup R^+
+R^*={Id}_X\cup R^+
 $$
 
-Where $\operatorname{Id}_X$ is the identity relation on $X$.
+Where ${Id}_X$ is the identity relation on $X$.
 
 ## 7. Information Theory
 
