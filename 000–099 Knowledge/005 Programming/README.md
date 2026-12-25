@@ -25,6 +25,45 @@ The collection distinguishes:
 
 Specification -> Types -> Generators -> Construction -> Execution -> Observation -> Verification -> Reconstruction
 
+# 005 Computer Programming, Programs & Data
+
+### Classifications
+
+| Number | Custom Heading |
+|---|---|
+| 005.0 | General Programming & Software Engineering |
+| 005.1 | Programming Fundamentals, Languages & Semantics |
+| 005.2 | Historical Programming Languages & Coding Systems |
+| 005.3 | Systems Programming, Bootloaders & Program Design |
+| 005.4 | Operating Systems, File Systems & Development Tools |
+| 005.5 | Spreadsheets, Compilers & Application Software |
+| 005.6 | Computer Graphics & Multimedia Programming |
+| 005.7 | Data Structures, Information Systems & Exchange |
+| 005.8 | Computer Security, Cryptography & Privacy |
+| 005.9 | Artificial Intelligence & Machine Learning |
+
+Standard headings at the tenths level.
+
+| Number | DDC Heading |
+|---|---|
+| 005 | Computer Programming, Programs & Data |
+| 005.0 | General Works (standard subdivisions) |
+| 005.1 | Programming |
+| 005.2 | Programming for Specific Types of Computers and Systems |
+| 005.3 | Programs |
+| 005.4 | Systems Programming and Programs |
+| 005.5 | General-Purpose Application Programs |
+| 005.6 | Special-Purpose Application Programs |
+| 005.7 | Data in Computer Systems |
+| 005.8 | Computer Security |
+| 005.9 | Unassigned |
+
+- Custom headings describe the actual repository collection.
+- Standard headings preserve standard library classification.
+- Custom 005.6 (Graphics & Multimedia) corresponds more closely to 006.
+- Custom 005.9 (AI & Machine Learning) corresponds to 006.3.
+- The two Custom/Standard indexes are organizational schemes classifications.
+
 ## 2. Directory Organization
 
 Three related collections are maintained separately.
