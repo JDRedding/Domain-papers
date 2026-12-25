@@ -20,7 +20,7 @@ Radiation and material states jointly participate in interactions that generate 
 The central recoverable structure is interaction-dependent state transformation. Exponential attenuation is one restricted mathematical projection of that broader process.
 
 ### Residual
-The diagram compresses energy dependence, scattering, secondary production, detector response, material evolution, and geometry into simplified penetration trajectories.
+The diagrams compresses energy dependence, scattering, secondary production, detector response, material evolution, and geometry into simplified penetration trajectories.
 
 ## 1. Inventory
 
