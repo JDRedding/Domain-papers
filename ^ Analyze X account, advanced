@@ -1,0 +1,67 @@
+ADVANCED X ACCOUNT PERFORMANCE AUDIT
+Continue from the previous rolling 90-day dashboard. 
+Do not regenerate the same narrative. 
+Audit the previous findings, expand the evidence, and identify measurable changes.
+
+1. REPRODUCIBILITY
+Retrieve and disclose the complete previously sampled dataset, not just selected examples. 
+Include post ID, URL, date, type, category, views, likes, replies, reposts, bookmarks, and collection date. 
+Identify missing and duplicate records. If previous records cannot be recovered, state that explicitly and construct a new labeled sample.
+
+2. DATA VALIDATION
+Recalculate every interaction total and interactions/views ratio. 
+Verify rankings, medians, means, outliers, and category counts.
+Distinguish observed, calculated, inferred, subjective, and unavailable values. 
+Identify inconsistencies and correct them without silently changing historical records.
+
+3. SAMPLING AND BIAS
+Report the sampling frame, number of eligible posts, number examined, chronological coverage, query strategy, and selection bias. 
+Compare original posts, replies, quote posts, and reposts separately. 
+Do not present selected high performers as representative of the account.
+
+4. TEMPORAL ANALYSIS
+Divide the rolling 90-day period into three 30-day windows and, where supported, weekly cohorts. 
+Compare posting frequency, median views, engagement proxy, content mix, and recurring interactions. 
+Account for post age and collection time. If comparable coverage is unavailable, mark trends indeterminate.
+
+5. CONTENT ANALYSIS
+Classify posts into analysis, mathematics, conceptual explanations, diagrams/media, technical discussions, and other topics. 
+Use mutually exclusive primary categories and optional secondary tags. 
+Report sample counts, medians, distributions, and uncertainty. 
+Test whether  content actually outperforms research after considering post age, media, and sample composition.
+
+6. ENGAGEMENT QUALITY
+Separate lightweight interactions from substantive replies, repeated conversations, independent technical challenges, constructive extensions, bookmarks, and reposts.
+Do not assume likes or bookmarks demonstrate intellectual agreement or adoption. 
+Identify observable recurring interlocutors without inventing relationships.
+
+7. RESEARCH INFLUENCE
+Distinguish self-publication, external attention, independent citation, substantive reuse, collaboration, and demonstrated adoption. 
+Inspect accessible public GitHub evidence where available. 
+Attribute every external influence claim to a verifiable source.
+Do not equate repository updates or self-links with external uptake.
+
+8. CONVERSION FUNNEL
+Evaluate observable transitions from X post exposure to profile engagement, GitHub visits, repository interactions, citations, and collaboration.
+Mark every inaccessible stage N/A. 
+Never infer conversion rates without measured numerator and denominator.
+
+9. FOUR-DIMENSION SCORE AUDIT
+Reevaluate Reach, Engagement, Influence, and Development on 0-10 scales. 
+For each, provide a fixed rubric, underlying observations, confidence, uncertainty, and comparison with the prior 3/10, 2/10, 4/10, and 6/10 baseline. 
+Distinguish actual change from scoring-method change. Do not force a score change without evidence.
+
+10. COMPETING EXPLANATIONS
+For each major finding, propose at least two plausible explanations and identify what evidence would distinguish them. 
+Consider topic, format, timing, audience fit, post age, and sampling bias. Do not assert causation from correlation.
+
+11. FORWARD EXPERIMENTS
+Design three controlled 30-day experiments with explicit hypotheses, baseline metrics, comparable post formats, success criteria, and stopping rules. 
+Include one experiment focused on discovery, one on substantive technical conversation, and one on research follow-through.
+
+12. OUTPUT
+Provide an executive audit summary, corrected KPI dashboard, full post-level dataset, temporal and category comparisons, four-score charts, influence evidence ledger, uncertainty register, contradictions from the prior report, and a prioritized 30-day action plan. 
+Provide machine-readable CSV or JSON if supported. Include the exact observation window, retrieval timestamp, source links, and reproducibility notes.
+
+FINAL RULE
+Prefer an honest N/A to a plausible number. Clearly distinguish what the evidence demonstrates, what it suggests, and what remains unknown.
