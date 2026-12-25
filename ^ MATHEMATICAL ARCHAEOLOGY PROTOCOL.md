@@ -135,7 +135,7 @@ Separate demonstrated results from hypotheses.
 **Mathematical foundations:**
 - [Mathematical Archaeology](https://github.com/JDRedding/Domain-papers/blob/main/_%20Mathematical%20Archaeology.md)
 - [Relational Mathematics](https://github.com/JDRedding/Domain-papers/blob/main/%2A%20515%20RELATIONAL%20MATHEMATICS.md)
-- [Equations (SID)](https://ng/Domain-papers/blob/main/%2A%20Equations%20%28SID%29.md)
+- [Equations (SID)](https://github.com/JDRedding/Domain-papers/blob/main/%2A%20Equations%20%28SID%29.md)
 - [Equations (PED, Q)](https://github.com/JDRedding/Domain-papers/blob/main/%2A%20Equations%20%28PED%2C%20Q%29.md)
 
 **Framework specifications:**
