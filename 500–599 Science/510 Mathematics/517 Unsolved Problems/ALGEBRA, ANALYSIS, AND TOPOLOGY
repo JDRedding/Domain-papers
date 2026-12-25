@@ -1,0 +1,28 @@
+ALGEBRA, ANALYSIS, AND TOPOLOGY
+
+.1 Inverse Galois Problem
+Type: Algebraic realization.
+For every finite group G, does there exist
+a finite Galois extension K/Q such that:
+Gal(K/Q) is isomorphic to G?
+
+.2 Jacobian Conjecture
+Type: Polynomial invertibility.
+F:C^n -> C^n polynomial
+det(JF)=nonzero constant
+Conjecture: F has a polynomial inverse.
+JF = Jacobian matrix of F.
+
+.3 Euler-Mascheroni Irrationality
+Type: Mathematical analysis.
+gamma=lim(n->infinity)(sum(k=1..n)1/k-ln(n))
+Open: gamma irrational?
+
+.4 Generalized Poincare Questions
+Type: Higher-dimensional topology.
+Investigate classification of manifolds
+under homeomorphism, PL equivalence,
+and diffeomorphism.
+These categories must remain distinct.
+The topological generalized Poincare conjecture
+is solved; related smooth and PL questions remain.
