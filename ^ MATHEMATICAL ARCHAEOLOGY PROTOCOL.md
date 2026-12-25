@@ -479,6 +479,111 @@ $$
 - Collapse/recovery indicators may influence closure and morphism selection.
 - Feedback rules require explicit typing and admissibility conditions.
 
+### 7.5.1 Bipolar State Preservation and Generative Completeness
+
+**Mandatory rule:** MFE is a complete bipolar generative
+construction, not a two-coordinate state with optional
+counter-coordinates.
+
+The canonical state is:
+
+$$
+E=(M,F_e,\bar M,\bar F)
+$$
+
+where:
+- $M$: Momentum generator.
+- $F_e$: Flux generator.
+- $\bar M$: Counter-momentum generator.
+- $\bar F$: Counter-flux generator.
+
+All four coordinates must be independently constructed,
+typed, retained, and evolved according to their declared
+generative semantics.
+
+**Prohibited shortcuts:**
+1. Do not initialize counter-MF coordinates to zero by default.
+2. Do not treat counter-MF as unused or decorative coordinates.
+3. Do not automatically define counter-MF as negative parts
+   of momentum and flux.
+4. Do not identify counter-MF with numerical negation unless
+   explicitly required by the canonical construction.
+5. Do not replace bipolar generation with a positive/negative
+   decomposition without proving equivalence.
+6. Do not discard counter-MF during projection or reconstruction.
+7. Do not infer MFE information loss merely from comparing
+   physical and engine coordinate counts.
+8. Do not substitute a convenient physical observable mapping
+   for the specified MFE generative construction.
+
+**Required generative construction:**
+
+$$
+E_{t+1}=
+\Phi_{\mathrm{MFE}}
+(M_t,F_{e,t},\bar M_t,\bar F_t;K)
+$$
+
+Each coordinate requires a declared update generator:
+
+$$
+M_{t+1}=\Phi_M(E_t;K)
+$$
+
+$$
+F_{e,t+1}=\Phi_F(E_t;K)
+$$
+
+$$
+\bar M_{t+1}=\Phi_{\bar M}(E_t;K)
+$$
+
+$$
+\bar F_{t+1}=\Phi_{\bar F}(E_t;K)
+$$
+
+**Counter-MF construction requirements:**
+- Identify the physical or mathematical distinctions
+  generating counter-momentum and counter-flux.
+- Extract counter-MF dependencies from the source equations.
+- Preserve coupling between primary and counter generators.
+- Determine whether counter-MF represents opposition,
+  recovery, compensation, feedback, or another declared role.
+- Preserve threshold activation and switching conditions.
+- Retain independent counter-MF states and their histories.
+- Preserve residuals when a counter-generator is undefined.
+
+**Bipolar completeness test:**
+
+A translation is incomplete unless all four MFE coordinates
+have defined types, source relationships, construction rules,
+and evolution equations, or explicitly recorded residuals.
+
+**Reconstruction test:**
+
+Do not classify a translation as nonrecoverable until:
+1. All four MFE generators have been executed.
+2. Their couplings and histories have been retained.
+3. The complete bipolar state has been tested.
+4. SID/PED correspondence has been constructed.
+5. The shared reconstruction kernel has been executed.
+6. Information loss has been demonstrated rather than
+   inferred from coordinate counts.
+
+**Classification:**
+- COMPLETE: All four generators constructed and tested.
+- CONDITIONAL: Construction requires declared assumptions.
+- INCOMPLETE: One or more generators remain undefined.
+- NONRECOVERABLE: Information loss demonstrated after
+  complete generative reconstruction testing.
+- UNRESOLVED: Available evidence cannot determine recovery.
+
+**Governing principle:**
+
+Counter-MF is generative structure, not discarded residue.
+A failed reduced projection is not evidence that the
+complete MFE construction is nonrecoverable.
+
 ### 7.6 SID.D and PED.D-slice Correspondence Test
 
 **Objective:** Determine whether geometric path completion and engine-state flow represent compatible aspects of a shared generative construction.
