@@ -1,0 +1,21 @@
+WORKFLOW
+
+Artifact -> Catalog -> Compare -> Cross-reference
+         -> Extract structure -> Interpret -> Argue
+
+For each problem record:
+ID: Unique identifier.
+Field: Mathematical discipline.
+Type: Existence, uniqueness, regularity, etc.
+Domain: Sets and spaces involved.
+Variables: Symbols, types, and ranges.
+Statement: Exact proposition or question.
+Assumptions: Required hypotheses.
+Relations: Equations and constraints.
+Dynamics: Evolution or generating rules, if present.
+Invariants: Quantities preserved under operations.
+Known: Established theorems and special cases.
+Residual: Conditions not yet resolved.
+Verification: Computational, formal, or analytic evidence.
+Status: Open, claimed, active, or solved.
+Sources: Primary statements and dated references.
