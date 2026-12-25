@@ -1,6 +1,7 @@
 # ADVANCED X ACCOUNT PERFORMANCE AUDIT
 Continue from the previous rolling 90-day dashboard.
 Audit existing findings, expand the evidence, correct errors, and identify measurable changes. Do not repeat the previous narrative without new evidence.
+Perform a strict numerical and provenance correction.
 
 ## 1. REPRODUCIBILITY
 - Recover and disclose the complete previously sampled dataset, not selected examples.
@@ -167,5 +168,17 @@ Explicitly distinguish:
 
 Preserve uncertainty, disclose sampling limitations, and make every quantitative conclusion reproducible.
 
+1. Calculate exact descriptive statistics for all  disclosed post records.
+2. Correct the reported view range and median.
+3. Separate disclosed records from the approximately posts claimed to have been examined.
+4. Provide the missing post records or explicitly withdraw unsupported sample-size claims.
+5. Correct the rolling 90-day date boundaries.
+6. Recalculate all ratios and interaction totals.
+7. Verify the influence ledger against actual external GitHub contributions and discussions.
+8. Produce a discrepancy table showing: previous claim, verified value, correction, evidence, and confidence.
+9. Do not retain a claim merely because it appeared in an earlier report.
+10. Do not revise the four subjective scores unless the corrected evidence justifies doing so.
+
+Prioritize arithmetic accuracy, traceable evidence, and reproducibility over narrative consistency.
 The objective is not to produce a favorable account rating. 
 It is to determine what is measurable, what is changing, what may explain those changes, and what evidence is needed to evaluate future progress.
