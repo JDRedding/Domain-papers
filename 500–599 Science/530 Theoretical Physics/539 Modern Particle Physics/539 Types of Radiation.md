@@ -698,6 +698,250 @@ $$
 \boldsymbol{\Omega}\cdot\nabla\psi_r+\Sigma_{t,r}\psi_r=\sum_s\mathcal K_{r\leftarrow s}[\psi_s]+q_r
 $$
 
-Here $\mathcal K_{r\leftarrow s}$ represents production or redistribution into radiation species $r$ from species $s$.
+Here $\mathcal K_{r\leftarrow s}$ represents production or redistribution into radiation species $r$ from species $s$. This supplies a general multispecies transport structure rather than asserting that every radiation type obeys the same scalar attenuation equation.
 
-This supplies a general multispecies transport structure rather than asserting that every radiation type obeys the same scalar attenuation equation.
+## Appendix: Formal Construction 
+
+RDGMFEQ SID/PED projection represents radiation physics as a family of typed, interactions.
+
+- **SID:** Preserves structural invariants, species identity, and relational couplings.
+- **PED:** Preserves influence parameters, evaluated states, and dynamic consequences.
+- **D:** Provides the shared reconstruction kernel.
+- **Q:** Controls admissibility, composition, and equivalence.
+- **Residuals:** Preserve unresolved or excluded physical structure.
+- **Reverse transpilation:** Tests reconstruction against the source model.
+
+**Central result:** Exponential attenuation is one projection of broader radiation-matter transport, not a universal for all radiation species. The framework supports decomposition, comparison, admissible generative composition, and reverse reconstruction without erasing source assumptions, interaction mechanisms, or unresolved residuals.
+
+### Overview
+
+This appendix represents five radiation species (α, β, γ, X, n) as typed, interaction-dependent generators within RDGMFEQ SID/PED. Rather than imposing a universal shielding hierarchy, it preserves species-specific equations, relational invariants, dynamic mechanisms, admissibility constraints, and reverse reconstruction.
+
+**Objective:** Preserve source physics while enabling decomposition, comparison, generative composition, and mathematically equivalent reconstruction.
+
+### Architecture
+
+- **SID (Structure, Interaction, Dynamic):** Extracts species identity, physical properties, invariants, relational couplings, operators, and reconstruction dependencies.
+- **PED (Power, Evaluation, Dynamic):** Extracts influence parameters, evaluated states, dynamic relationships, and the shared reconstruction kernel.
+- **Q (Quality/Admissibility):** Chooses, filters, holds, rejects, or seals transformations according to explicit constraints.
+
+For each radiation species $r$:
+
+$$
+D_{\mathrm{SID},r}=D_{\mathrm{PED},r}=D_r
+$$
+
+The common typed generator interface is:
+
+$$
+\mathcal G_r:(R_s,M_s,C)\mapsto(R_s',M_s',O)
+$$
+
+| Symbol | Type | Definition |
+|---|---|---|
+| $r$ | RadiationSpecies | α, β, γ, X, n |
+| $R_s,R_s'$ | RadiationState | Initial/resulting radiation states |
+| $M_s,M_s'$ | MaterialState | Initial/resulting material states |
+| $C$ | ConstraintSet | Physical, mathematical, boundary constraints |
+| $O$ | Observable | Measurable interaction outcome |
+| $\mathcal G_r$ | Generator | Species-dependent state transformation |
+| $D_r$ | DynamicKernel | Shared SID/PED reconstruction machinery |
+| $Q$ | AdmissibilityController | Transformation selection and validation |
+| $\mathcal R$ | Reconstructor | Reverse-transpilation operator |
+| $F_r$ | SourceModel | Original species-specific equation/model |
+| $\varepsilon_r$ | Residual | Reconstruction difference where defined |
+
+```text
+Q STATES
+ADMIT  : Satisfies current constraints.
+HOLD   : Required conditions unresolved.
+REJECT : Violates specified constraints.
+SEAL   : Reconstruction equivalence established.
+```
+
+Q evaluates species identity, dimensions, conservation, boundary conditions, energy dependence, operator compatibility, and observable equivalence. A shared generator interface does not imply identical governing equations.
+
+### Species-Specific Structures
+
+| Species | Governing Equation | Additional Requirements |
+|---|---|---|
+| α | $dE/dx=-S_\alpha(E,m)$ | Stopping power, finite range |
+| β | $dE/dx=-(S_{\mathrm{collision}}+S_{\mathrm{radiative}})$ | Scattering, bremsstrahlung |
+| γ | $dI/dx=-\mu_\gamma I$ | Constant coefficient, uncollided beam |
+| X | $I_X(x)=\int I_0(E)e^{-\mu_X(E,m)x}\,dE$ | Spectral dependence, beam hardening |
+| n | $\boldsymbol{\Omega}\cdot\nabla\psi_n+\Sigma_{t,n}\psi_n=\mathcal K_n[\psi_n]+q_n$ | Scattering, moderation, absorption, secondary production |
+
+**Variables and types**
+
+| Symbol | Type | Definition |
+|---|---|---|
+| $E,E_0$ | Energy | Current/initial radiation energy |
+| $m$ | Material | Interaction medium |
+| $x$ | Length | Traversed depth |
+| $I,I_0$ | Intensity | Transmitted/initial intensity |
+| $S_r$ | Energy/Length | Species-dependent stopping power |
+| $\mu_r$ | InverseLength | Linear attenuation coefficient |
+| $\psi_r$ | AngularFlux | Species-dependent angular flux |
+| $\Sigma_{t,r}$ | InverseLength | Total macroscopic interaction coefficient |
+| $\boldsymbol{\Omega}$ | UnitVector | Propagation direction |
+| $\mathcal K_r$ | TransportOperator | Scattering/redistribution |
+| $q_r$ | SourceTerm | Primary/secondary radiation production |
+
+**Physical distinctions:**
+- α and β require charged-particle stopping and transport, not universal exponential attenuation.
+- γ and X are photons distinguished conventionally by production mechanism, not fundamentally different transport laws.
+- Neutron moderation redistributes energy; moderation, absorption, and removal are distinct processes.
+
+### Invariants
+
+For homogeneous material, constant $\mu>0$, and uncollided-beam intensity:
+
+$$
+\frac{dI}{dx}=-\mu I
+$$
+
+$$
+I(x)=I_0e^{-\mu x}
+$$
+
+**Transmission:**
+
+$$
+T(x)=\frac{I(x)}{I_0}=e^{-\mu x}
+$$
+
+**Multiplicative composition:**
+
+$$
+T(x+y)=T(x)T(y)
+$$
+
+**Half-value layer:**
+
+$$
+x_{1/2}=\frac{\ln 2}{\mu}
+$$
+
+**Sequential homogeneous layers:**
+
+$$
+T_{\mathrm{total}}=\exp\left(-\sum_{j=1}^{N}\mu_jx_j\right)
+$$
+
+**Spatially varying attenuation:**
+
+$$
+T(x)=\exp\left(-\int_0^x\mu(s)\,ds\right)
+$$
+
+These relations are exact within their stated assumptions, not universal across radiation species, energy distributions, or measurement geometries.
+
+### Accounting
+
+| Residual | Extension |
+|---|---|
+| Energy-dependent attenuation | Spectral transport |
+| Scattering redistribution | Angular/energy-dependent kernels |
+| Secondary radiation | Coupled production/source terms |
+| Detector response | Measurement-response operators |
+| Material-state evolution | State-dependent interaction coefficients |
+| Geometry/boundaries | Spatial/angular boundary conditions |
+| Coupled species | Multispecies transport operators |
+
+Residuals represent excluded or unresolved structure, not necessarily negligible effects. Q assigns HOLD when required constraints, operators, or measurements remain unresolved.
+
+### Multispecies Composition
+
+The generalized stationary multispecies transport equation is:
+
+$$
+\boldsymbol{\Omega}\cdot\nabla\psi_r+\Sigma_{t,r}\psi_r=\sum_s\mathcal K_{r\leftarrow s}[\psi_s]+q_r
+$$
+
+Where:
+- $\psi_r$: Angular flux of species $r$.
+- $\Sigma_{t,r}$: Total macroscopic interaction coefficient.
+- $\mathcal K_{r\leftarrow s}$: Redistribution/production into species $r$ from species $s$.
+- $q_r$: External or independently specified source term.
+
+Energy and angular dependencies are implicit in the compact notation.
+
+**Permitted interaction examples:**
+- β energy loss producing bremsstrahlung photons.
+- Neutron interactions producing secondary radiation.
+- Photon interactions generating charged particles.
+- Scattering redistributing energy and direction.
+
+The common generator interface permits physically admissible coupling without forcing all species into the scalar attenuation equation.
+
+### Admissibility
+
+Reverse-transpilation requires:
+
+$$
+F_r\equiv_C\mathcal R(\mathrm{SID}_r,\mathrm{PED}_r,Q)
+$$
+
+Where $\equiv_C$ denotes equivalence under retained constraints $C$.
+
+For directly comparable expressions:
+
+$$
+\varepsilon_r=F_r-\mathcal R(\mathrm{SID}_r,\mathrm{PED}_r,Q)
+$$
+
+Exact reconstruction requires:
+
+$$
+\varepsilon_r=0
+$$
+
+For different mathematical representations, an explicit comparison map must establish equivalence.
+
+```text
+SOURCE PHYSICS
+      |
+      v
+Typed Source Equations
+      |
+      v
+RDGA Canonical Representation
+      |
+      +--> SID(S,I,D) --+
+      |                 |
+      +--> PED(P,E,D) --+
+                        |
+                        v
+                   Q Evaluation
+                        |
+             +----------+----------+
+             |          |          |
+           ADMIT       HOLD      REJECT
+             |
+             v
+      Generative Composition
+             |
+             v
+      Reverse Reconstruction
+             |
+             v
+      Equivalence Evaluation
+             |
+          +--+--+
+          |     |
+        EXACT RESIDUAL
+          |     |
+         SEAL Return Q
+```
+
+SEAL requires demonstrated reconstruction equivalence, not merely structural resemblance.
+
+### Significance
+
+**1. Q preserves admissibility boundaries.**
+
+A shared typed interface does not establish identical mathematical behavior. Q prevents incompatible species, operators, or assumptions from being silently combined. Only validated reconstruction equivalence permits SEAL.
+
+**2. Residual accounting defines reconstruction limits.**
+
+Residuals identify mechanisms omitted from the selected representation. Shielding calculations, detector modeling, and neutron moderation require appropriate transport, geometry, material, and measurement conditions. Canonical equations establish structural machinery, not complete application-specific calculations.
