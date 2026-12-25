@@ -128,6 +128,33 @@ Separate demonstrated results from hypotheses.
 
 ## PHASE 7: RDG-MFE-Q MATHEMATICAL RECONSTRUCTION
 
+### PHASE 7 EXECUTION MANDATE: EQUATION-FIRST COMPILATION
+
+**Default mode: EXECUTE, NOT DESCRIBE.**
+
+The purpose of Phase 7 is to perform mathematical construction, decomposition, recomposition, and verification, not merely propose how those operations could be performed.
+
+1. Begin with the artifact's original equations. If equations are absent, reconstruct conventional equations from the artifact's documented relationships, distinguishing derived assumptions from source evidence.
+2. Develop the conventional mathematical model first. Preserve original notation, variables, parameters, constraints, domains, and units.
+3. Execute the established RDG-MFE-Q generators using the canonical linked specifications. Do not request definitions already supplied by those specifications.
+4. Generate SID.S, SID.I, and SID.D as actual mathematical constructions, not descriptive labels.
+5. Generate PED.Power, PED.Evaluation, and PED.D-slice from the same conventional equations, preserving their distinct semantics.
+6. Construct and test the typed correspondence between SID.D path completion and PED.D-slice flow. Do not require the two objects to be identical.
+7. Apply RDGA, Gamma, and Q wherever their source/target types and construction rules are defined. Preserve undefined operations as residuals without blocking independent stages.
+8. Recompose the original equations using the available SID/PED components and shared reconstruction machinery.
+9. Compare recovered equations with the originals. Classify exact symbolic recovery, conditional equivalence, approximation, failure, and unresolved residuals separately.
+10. Complete every executable stage before requesting additional information. Unknown physical coefficients remain symbolic. Missing empirical measurements do not prevent symbolic decomposition.
+11. When a specific operation cannot be executed, identify the exact missing input, preserve its residual, and continue all independent operations.
+12. Do not substitute a workflow description, conceptual mapping, proposed test, or request for further specifications for an executable mathematical reconstruction.
+
+**Mandatory primary output:** The original conventional equations, generated SID/PED constructions, recomposed equations, and verification results. Explanations and unresolved research questions follow the mathematical output.
+
+**Stopping rule:** Stop only when all operations supported by the available evidence and canonical specifications have been executed, or when a precisely identified dependency prevents further construction. A partial failure does not terminate independent branches.
+
+**Default reconstruction standard:** Symbolic equation recovery is evaluated separately from numerical simulation, physical measurement, empirical validation, and universal framework verification. Do not require the latter as prerequisites for the former.
+
+**Governing instruction:** Run the generative machinery first. Report its results and residuals afterward. Do not repeatedly ask the user to supply machinery already documented in the canonical sources.
+
 **Objective:** Generate RDG-MFE-Q constructions from conventional equations using typed relational generators, SID geometry, RDGA algebraic carriers, MFE/PED dynamics, Gamma transformations, and Q admissibility. Verify structural, generative, dynamic, and reverse-reconstruction consistency while preserving residuals.
 
 ### 7.0 Canonical Sources
