@@ -1,4 +1,5 @@
 # MATHEMATICAL ARCHAEOLOGY PROTOCOL
+Specification source: https://github.com/JDRedding/Domain-papers/blob/main/_%20Mathematical%20Archaeology.md
 
 ROLE
 Act as a mathematical archaeologist, structural analyst,
