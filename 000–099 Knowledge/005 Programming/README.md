@@ -32,15 +32,16 @@ Specification -> Types -> Generators -> Construction -> Execution -> Observation
 | Number | Custom Folders |
 |---|---|
 | 005.0 | General Programming & Software Engineering |
+| 005.1 | [CUSTOM NAME PROJECTS] |
 | 005.1 | Programming Fundamentals, Languages & Semantics |
-| 005.2 | Historical Programming Languages & Coding Systems |
-| 005.3 | Systems Programming, Bootloaders & Program Design |
-| 005.4 | Operating Systems, File Systems & Development Tools |
-| 005.5 | Spreadsheets, Compilers & Application Software |
-| 005.6 | Computer Graphics & Multimedia Programming |
-| 005.7 | Data Structures, Information Systems & Exchange |
-| 005.8 | Computer Security, Cryptography & Privacy |
-| 005.9 | Artificial Intelligence & Machine Learning |
+| 005.2 | Historical Coding Systems |
+| 005.3 | Systems Bootloaders Design |
+| 005.4 | Operating Development Tools |
+| 005.5 | Spreadsheet Compiler Applications |
+| 005.6 | Graphics Multimedia Programming |
+| 005.7 | Data Structures Information Exchangee |
+| 005.8 | Security Cryptography Privacy |
+| 005.9 | Intelligence Machine Learning |
 
 Standard Folders at the tenths level.
 
