@@ -5,6 +5,14 @@
 **Domain:** Religion, Theology, Comparative Religion, and Religious History
 **Type:** Master Directory Index / Living Document
 
+Research 
+- Historical
+- Theological
+- Philosophical
+- Structural
+- Comparative
+- Relational
+
 ## 1. Introduction
 - Purpose and scope of the collection
 - Religion as a historical, philosophical, cultural, and theological subject
@@ -155,15 +163,7 @@ Comparative religion
   -> Symbolic systems
   -> Historical relationships
 
-## 9. Classification Audit
-- Preserve existing directory names
-- Distinguish repository labels from official DDC headings
-- Cross-reference philosophy, logic, history, and archaeology
-- Verify precise decimal subdivisions
-- Preserve historical terminology and provenance
-- Avoid conflating religious belief with historical demonstration
-
-## 10. Cross-Disciplinary Index
+## 9. Cross-Disciplinary Index
 - 100 Philosophy
 - 160 Logic
 - 200 Religion
@@ -172,11 +172,3 @@ Comparative religion
 - 510 Mathematics
 - 900 History
 - 930 Ancient history and archaeology
-
-## 11. Research Interpretation
-- Historical
-- Theological
-- Philosophical
-- Structural
-- Comparative
-- Relational
