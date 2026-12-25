@@ -126,15 +126,25 @@ Investigate:
 
 Separate demonstrated results from hypotheses.
 
-PHASE 7: RDG-MFE-Q Mathematical Reconstruction
-
 ## PHASE 7: RDG-MFE-Q MATHEMATICAL RECONSTRUCTION
 
-**Objective:** Generate RDG-MFE-Q constructions from conventional mathematical equations using relational generators, SID/PED compilation, Q admissibility, RDGA, MFE, and Gamma. Verify reconstruction and preserve residuals.
+**Objective:** Generate RDG-MFE-Q constructions from conventional equations using typed relational generators, SID geometry, RDGA algebraic carriers, MFE/PED dynamics, Gamma transformations, and Q admissibility. Verify structural, generative, dynamic, and reverse-reconstruction consistency while preserving residuals.
 
-**Sources:**
-- [Relational Mathematics](https://github.com/JDRedding/Domain-papers/blob/main/*%20515%20RELATIONAL%20MATHEMATICS.md)
-- [RDGA: Relational Dynamic Geometry Algebra](https://github.com/JDRedding/RDG-MFE-Q/blob/main/docs/rdg/RDGA-%20Relational%20Dynamic%20Geometry%20Algebra.md)
+### 7.0 Canonical Sources
+
+**Mathematical foundations:**
+- [Mathematical Archaeology](https://github.com/JDRedding/Domain-papers/blob/main/_%20Mathematical%20Archaeology.md)
+- https://github.com/JDRedding/Domain-papers/blob/main/%2A%20515%20RELATIONAL%20MATHEMATICS.md
+- [Equations (SID)](https://ng/Domain-papers/blob/main/%2A%20Equations%20%28SID%29.md
+- https://github.com/JDRedding/Domain-papers/blob/main/%2A%20Equations%20%28PED%2C%20Q%29.md)
+
+**Framework specifications:**
+- [RDGA](https://github.com/JDRedding/RDG-MFE-Q/blob/main/docs/rdg/RDGA-%20Relational%20Dynamic%20Geometry%20Algebra.md)
+- [RDG-SID-MFE-PED Master Specification](https://github.com/JDRedding/RDG-MFE-Q/blob/main/docs/rdg/RDG%20%E2%86%92%20SID%20%E2%86%92%20MFE%20%E2%86%92%20PED%20MASTER%20SPECIF.txt)
+- https://github.com/JDRedding/RDG-MFE-Q/blob/main/docs/rdg/SID%20SPECIFICATION%20%28STRUCTURE%20%E2%80%93%20INTE.txt
+- [MFE-PED Specification](https://github.com/JDRedding/RDG-MFE-Q/blob/main/docs/mfe/MFE%E2%80%93PED%20SPECIFICATION.txt)
+
+The specifications govern distinct construction layers. The master specification defines RDG-SID-MFE-PED without Q or Gamma; the equation specifications extend the processing workflow. Do not silently merge their scopes or identify differently typed operations.
 
 ### 7.1 Types, Variables, and Fundamentals
 
@@ -143,67 +153,129 @@ PHASE 7: RDG-MFE-Q Mathematical Reconstruction
 | RDG | Framework | Relational Dynamic Geometry |
 | RDGA | Algebra | Relational Dynamic Geometry Algebra |
 | SID | Generative triad | Structure, Interaction, Dynamics |
-| PED | Generative triad | Power, Evaluation, Dynamics |
-| Q | Controller | Admissibility, filtering, holding, sealing |
-| D | Shared kernel | SID/PED reconstruction component |
-| MFE | Dynamic engine | Momentum-flux and field evolution |
-| $\Gamma$ | Generator | Coarse-graining and relational horizon transformation |
-| $A,B,C$ | Sets/types | Domains and codomains |
+| PED | Generative triad | Power, Evaluation, Dynamic-slice |
+| MFE | Dynamic engine | Momentum-Flux Engine |
+| Q | Controller | Admissibility, filtering, projection, holding, sealing |
+| $\Gamma$ | Transformation | State update, recomputation, or coarse-graining under declared semantics |
+| $G$ | RDG object | Directed relational geometry |
+| $\mathrm{Obj}$ | Set | Nodes and mathematical expressions |
+| $\mathrm{Rel}$ | Relation | Directed edges between nodes |
+| $S(G)$ | Sub-RDG | Structural skeleton |
+| $I(G)$ | Sub-RDG | Operational interaction closure |
+| $D(G)$ | Sub-RDG | Inferred transitions and path completion |
+| $\mathrm{Rel}_S$ | Relation | Structural and definitional edges |
+| $\mathrm{Rel}_I$ | Relation | Operational and interaction edges |
+| $\mathrm{Rel}_D$ | Relation | Completed dynamic paths |
+| $E$ | MFE state | Bipolar momentum-flux configuration |
+| $M,F_e$ | State coordinates | Momentum and engine flux |
+| $\bar M,\bar F$ | State coordinates | Counter-momentum and counter-flux |
+| $D_{\mathrm{MFE}}$ | State space | Allowable MFE configurations |
+| $P(E)$ | Functional | PED radial power |
+| $V(E)$ | Functional | PED evaluation potential |
+| $\operatorname{Eval}(E)$ | Functional | Equivalent notation for PED evaluation |
+| $\nabla V(E)$ | Gradient | Derivative of evaluation potential where differentiable |
+| $D_{\mathrm{slice}}(E)$ | Dynamic construction | PED local engine flow |
+| $\Phi_{\mathrm{flow}}$ | Generator | MFE/PED state evolution |
+| $F_{\mathrm{eq}}$ | Constraint | Equation balance |
+| $\sigma(G)$ | Structural signal | Structural pressure |
+| $\rho(G)$ | Structural signal | Relational tension |
+| $\theta_M,\theta_F$ | Parameters | Momentum and flux thresholds |
+| $\lambda_P,\lambda_E$ | Parameters | Power and evaluation coupling coefficients |
+| $A,B,C$ | Sets/types | Relational domains and codomains |
 | $R,S$ | Relations | Typed relational constructions |
-| $R^{\mathrm T}$ | Converse | Reversal of relational orientation |
-| $I_A$ | Identity | Identity relation on $A$ |
+| $R^{\mathrm T}$ | Converse | Reversed relational orientation |
+| $I_A$ | Identity relation | Diagonal relation on $A$ |
 | $\cdot$ | Composition | Left-to-right relational composition |
 | $\otimes$ | Kronecker | Parallel relational product |
-| $\pitchfork$ | Strict fork | Shared-domain output construction |
-| $\curlyvee$ | Strict join | Shared-codomain input construction |
-| $\Phi$ | Carrier generator | Relation-to-algebraic-carrier construction |
-| $I_R$ | Algebraic carrier | Ideal or constraint system representing $R$ |
-| $\pi$ | Projection | Extraction of a specified relational representation |
-| $F$ | Evolution generator | State-transition or differential dynamics |
-| $x$ | State | Collection of dynamic variables |
-| $u$ | Input | External excitation or control |
-| $\lambda$ | Parameters | Model coefficients and constraints |
-| $K$ | Constraints | Admissibility and reconstruction conditions |
+| $\pitchfork$ | Strict fork | Shared-domain output generator |
+| $\curlyvee$ | Strict join | Shared-codomain input generator |
+| $\Phi_{\mathrm{car}}$ | Generator | Relation-to-algebraic-carrier construction |
+| $I_R$ | Algebraic carrier | Ideal or constraint representation of $R$ |
+| $\pi_{SID},\pi_{PED}$ | Projections | Structural and dynamic representations |
+| $\mathcal C$ | Construction space | Original relational constructions |
+| $\mathcal S,\mathcal P$ | Representation spaces | SID and PED representations |
+| $\mathcal D_{\mathrm{rec}}$ | Reconstruction | Shared-kernel reconstruction procedure |
+| $c,\widehat c$ | Constructions | Original and reconstructed objects |
+| $J$ | Correspondence relation | SID path to PED transition relation |
+| $h$ | Typed mapping | RDG-node valuation into MFE states |
+| $B_Q$ | Set/manifold | Q-admissible states |
+| $T_Q$ | Predicate | Admissibility membership test |
+| $\Pi_Q$ | Projection | Correction into admissible states |
+| $K$ | Constraint set | Assumptions and reconstruction conditions |
+| $x,u,\lambda$ | State/input/parameters | Conventional dynamic-system variables |
+| $F_{\mathrm{dyn}}$ | Generator | Conventional state evolution |
+
+**Canonical notation equivalence:**
+
+$$
+V(E)\equiv\operatorname{Eval}(E)
+$$
+
+Both denote the PED evaluation potential. Neither denotes equation balance or engine flow.
 
 **Fundamentals:**
-1. Generators precede fixed-operator interpretation.
-2. RDG is the broader framework; RDGA is its algebraic representation.
-3. SID and PED are distinct generative constructions with a shared reconstruction kernel.
-4. Different projections are not automatically contradictions.
-5. Shared generative origin does not guarantee equivalence.
-6. Types, orientations, and admissibility conditions must be explicit.
-7. Exact reconstruction requires preservation of all necessary information.
-8. Unresolved differences and residuals must not be silently discarded.
+1. Observe and extract before interpreting.
+2. Generators precede fixed-operator representations.
+3. RDG is the framework; RDGA is an algebraic representation.
+4. SID generates geometry; MFE carries bipolar dynamics.
+5. PED is internal to MFE and generates power, evaluation, and dynamic flow.
+6. Q is external to SID/PED and governs admissibility.
+7. Gamma operations require explicit source, target, and transformation semantics.
+8. SID.D and PED.D-slice are distinct typed constructions.
+9. Shared reconstruction does not imply identical representations.
+10. Projection differences are not automatically contradictions.
+11. Exact reconstruction requires demonstrated information preservation.
+12. Unresolved constructions, rejected states, and residuals must be retained.
 
 ### 7.2 Input and Semantic Grounding
 
-- [ ] Preserve original equations, notation, and terminology.
-- [ ] Identify objects, types, variables, constants, parameters, and units.
-- [ ] Establish domains, codomains, boundaries, and assumptions.
-- [ ] Distinguish primitives, generators, projections, and derived constructions.
+- [ ] Preserve original equations, notation, terminology, and provenance.
+- [ ] Identify objects, types, variables, parameters, constants, and units.
+- [ ] Declare domains, codomains, orientations, boundaries, and assumptions.
+- [ ] Distinguish primitives, generators, intermediate states, and projections.
 - [ ] Establish generative semantics before fixed-operator evaluation.
-- [ ] Declare composition orientation and projection conventions.
-- [ ] Record inaccessible, incomplete, or ambiguous information.
+- [ ] Separate equation balance from engine dynamics.
+- [ ] Record inaccessible, incomplete, ambiguous, and contradictory information.
+- [ ] Preserve construction history required for reverse reconstruction.
+
+**Equation geometry:**
+
+$$
+G=(\mathrm{Obj},\mathrm{Rel}),\qquad
+\mathrm{Rel}\subseteq\mathrm{Obj}\times\mathrm{Obj}
+$$
+
+**Equation balance:**
+
+$$
+F_{\mathrm{eq}}(x)=0
+$$
+
+**Solution set:**
+
+$$
+\mathcal S(R)=\{x\mid f(x)=0\ \forall f\in I_R\}
+$$
+
+The equation balance is a constraint on the relational construction, not a PED coordinate.
 
 ### 7.3 Relational Generator Selection
 
 - [ ] Identify applicable domain, codomain, converse, composition, Kronecker, fork, and join generators.
-- [ ] Define each generator's input/output types and construction rules.
-- [ ] Execute generators to produce relational structures.
+- [ ] Declare input/output types and composition orientation.
+- [ ] Execute generators under explicit construction rules.
 - [ ] Record generated distinctions, dependencies, constraints, and closures.
-- [ ] Preserve generator sequence and information required for reverse reconstruction.
-- [ ] Reject unsupported generator substitutions.
-
-**Core relational constructions:**
+- [ ] Preserve generator sequence and intermediate representations.
+- [ ] Reject unsupported substitutions or ill-typed compositions.
 
 For $R\subseteq A\times B$:
 
 $$
-{dom}(R)=(R\cdot R^{\mathrm T})\cap I_A
+\operatorname{dom}(R)=(R\cdot R^{\mathrm T})\cap I_A
 $$
 
 $$
-{cod}(R)=(R^{\mathrm T}\cdot R)\cap I_B
+\operatorname{cod}(R)=(R^{\mathrm T}\cdot R)\cap I_B
 $$
 
 For $R\subseteq A\times B$ and $S\subseteq B\times C$:
@@ -230,198 +302,513 @@ $$
 (a,c)(R\curlyvee S)b\iff aRb\land cSb
 $$
 
-All expressions require compatible types and declared composition semantics.
+These are typed relational generators. Their use does not establish physical dynamics or projection equivalence without additional construction and verification.
 
-### 7.4 SID/PED Generative Compilation
+### 7.4 SID Geometric Construction
 
-- [ ] Generate SID structural invariants, interactions, and closure relations.
-- [ ] Generate PED influences, evaluations, and dynamic relationships.
-- [ ] Preserve distinct SID/PED projection semantics.
-- [ ] Identify the shared reconstruction kernel.
-- [ ] Record information preserved and discarded by each projection.
-- [ ] Test whether complementary projections can be recomposed.
-
-**Shared kernel:**
+- [ ] Construct SID.S from invariant and definitional edges.
+- [ ] Construct SID.I from operational links and dependencies.
+- [ ] Construct SID.D from inferred transitions and path completion.
+- [ ] Apply the declared structural, interaction, and dynamic rules.
+- [ ] Verify nesting, minimality, monotonicity, and idempotence.
+- [ ] Preserve paths, orientations, and closure dependencies.
 
 $$
-SID.D=PED.D
-$$
-
-**Candidate projection and reconstruction:**
-
-$$
-\pi_{SID}:\mathcal{C}\rightarrow\mathcal{S}
+\mathrm{SID}(G)=(S(G),I(G),D(G))
 $$
 
 $$
-\pi_{PED}:\mathcal{C}\rightarrow\mathcal{P}
+S(G)\subseteq I(G)\subseteq D(G)\subseteq G
 $$
 
 $$
-\widehat{c}=\mathcal{D}(\pi_{SID}(c),\pi_{PED}(c))
+D(G)=(\mathrm{Obj}(G),\mathrm{Rel}_D)
 $$
 
-Where:
-- $\mathcal{C}$: relational construction space.
-- $\mathcal{S}$: SID representation space.
-- $\mathcal{P}$: PED representation space.
-- $c$: original construction.
-- $\mathcal{D}$: shared-kernel reconstruction procedure.
-- $\widehat{c}$: reconstructed construction.
+$$
+\mathrm{Rel}_D\subseteq\mathrm{Rel}(G)
+$$
 
-Exact reconstruction requires $\widehat{c}=c$ under declared equality criteria.
+**SID.D axioms:**
+- D1: $I(G)\subseteq D(G)\subseteq G$.
+- D2: $D(G)$ is closed under declared dynamic rules.
+- D3: $D(G)$ is minimal among constructions satisfying D1-D2.
 
-### 7.5 RDGA Algebraic Construction
+**Consistency:**
+
+$$
+G\subseteq H\Rightarrow D(G)\subseteq D(H)
+$$
+
+$$
+D(D(G))=D(G)
+$$
+
+**Operator ordering and extensivity:**
+
+The source specifications also describe SID operators as extensive, idempotent, and monotone. Because the nested layers are sub-RDGs of $G$, the applicable order and operator domain must be declared before verifying extensivity.
+
+- [ ] Declare operator domains and codomains.
+- [ ] Declare the partial order used to compare constructions.
+- [ ] Distinguish extraction from closure generation.
+- [ ] Determine whether each operation is extensive, contractive, or closure-preserving.
+- [ ] Verify nesting, monotonicity, idempotence, and minimality separately.
+- [ ] Preserve unresolved ordering differences without silently modifying the axioms.
+
+For ordinary sub-RDG inclusion, an extraction satisfying $D(G)\subseteq G$ is contractive relative to $G$. Extensivity requires a compatible declared order, restricted domain, or different construction semantics.
+
+No contradiction or equivalence may be asserted before these conventions are established.
+
+### 7.5 MFE/PED Generative Construction
+
+- [ ] Define the MFE state and allowable domain.
+- [ ] Generate PED.Power, PED.Evaluation, and PED.Dynamic-slice.
+- [ ] Define update rules and parameter dependencies.
+- [ ] Preserve bipolar state structure.
+- [ ] Identify SID-to-MFE and MFE-to-SID coupling.
+- [ ] Distinguish engine flow from equation balance and SID path completion.
+- [ ] Record optional versus required engine constructions.
+
+**MFE state:**
+
+$$
+E(t)=(M(t),F_e(t),\bar M(t),\bar F(t))
+$$
+
+$$
+D_{\mathrm{MFE}}\subseteq\mathbb R^4
+$$
+
+**PED construction:**
+
+$$
+\mathrm{PED}(E)=(P(E),V(E),D_{\mathrm{slice}}(E))
+$$
+
+**Power:**
+
+$$
+P(E)=\frac12(M^2+F_e^2)
+$$
+
+**Evaluation:**
+
+$$
+V(E)=\operatorname{Eval}(E)=V(M,F_e,\bar M,\bar F)
+$$
+
+**Dynamic-slice:**
+
+$$
+D_{\mathrm{slice}}(E)=\Phi_{\mathrm{flow}}(E)
+$$
+
+**Optional gradient form:**
+
+$$
+D_{\mathrm{slice}}(E)=\nabla P(E)-\nabla V(E)
+$$
+
+This form requires compatible differentiable domains and declared gradient semantics. A flow direction, discrete update, and state displacement must not be identified without specifying their relationship.
+
+**Optional analytic criticality:**
+
+When $V$ is differentiable, stationary points may be investigated through:
+
+$$
+\nabla V(E)=0
+$$
+
+This is not a mandatory PED construction axiom. A stationary point does not independently establish equation balance, stability, physical equilibrium, Q admissibility, or exact reconstruction.
+
+**PED.D-slice axioms:**
+- D1: $D_{\mathrm{slice}}(E)\in D_{\mathrm{MFE}}$ under the declared state-valued convention.
+- D2: The dynamic-slice respects bipolar structure.
+- D3: The dynamic-slice is modulated by $P(E)$ and $V(E)$.
+
+**SID-to-MFE coupling:**
+
+$$
+\theta_M=\theta_M^0+\alpha_\sigma\sigma(G)
+$$
+
+$$
+\theta_F=\theta_F^0+\beta_\rho\rho(G)
+$$
+
+**MFE-to-SID feedback:**
+- Engine wave states may influence SID dynamics.
+- Collapse/recovery indicators may influence closure and morphism selection.
+- Feedback rules require explicit typing and admissibility conditions.
+
+### 7.6 SID.D and PED.D-slice Correspondence Test
+
+**Objective:** Determine whether geometric path completion and engine-state flow represent compatible aspects of a shared generative construction.
+
+**Do not assume:**
+
+$$
+D(G)=D_{\mathrm{slice}}(E)
+$$
+
+These objects have different types and construction semantics.
+
+Define:
+
+$$
+\operatorname{Path}_D(G)=\text{completed SID paths}
+$$
+
+$$
+\operatorname{Trans}_\Phi(E)=\text{MFE transitions generated by }\Phi_{\mathrm{flow}}
+$$
+
+**Typed correspondence:**
+
+$$
+J\subseteq\operatorname{Path}_D(G)\times\operatorname{Trans}_\Phi(E)
+$$
+
+**Node valuation:**
+
+$$
+h:\mathrm{Obj}(G)\rightarrow D_{\mathrm{MFE}}
+$$
+
+For a completed path $p:a\leadsto b$, require an associated engine transition $\tau$ whose endpoints satisfy:
+
+$$
+\operatorname{src}(\tau)=h(a)
+$$
+
+$$
+\operatorname{tgt}(\tau)=h(b)
+$$
+
+**Required tests:**
+- [ ] Define $J$, $h$, and their input/output types.
+- [ ] Preserve path orientation and transition direction.
+- [ ] Verify source and target correspondence.
+- [ ] Test composition of consecutive paths and transitions.
+- [ ] Preserve generator sequence and intermediate states.
+- [ ] Verify admissibility under declared constraints.
+- [ ] Test whether correspondence is total, partial, injective, or many-to-one.
+- [ ] Identify information lost in either projection.
+- [ ] Test reverse reconstruction through the shared kernel.
+- [ ] Record unmatched paths, unmatched transitions, and residuals.
+
+**Composition test:**
+
+For composable paths $p_1:a\leadsto b$ and $p_2:b\leadsto c$, test whether:
+
+$$
+J(p_1,\tau_1)\land J(p_2,\tau_2)
+\Rightarrow J(p_1\cdot p_2,\tau_1\circ\tau_2)
+$$
+
+under compatible transition types and declared composition orientation.
+
+**Correspondence classification:**
+- Exact: Typed transitions and reconstruction preserve all required information.
+- Structural: Selected relations and invariants are preserved.
+- Approximate: Correspondence holds within stated bounds.
+- Failed: Required conditions are contradicted.
+- Unresolved: Evidence or construction rules are insufficient.
+
+**Correspondence versus reconstruction:**
+
+A valid correspondence establishes that selected geometric paths and engine transitions satisfy $J$. It does not automatically establish lossless reconstruction.
+
+$$
+J(p,\tau)\not\Rightarrow\widehat c=c
+$$
+
+Additional requirements:
+- [ ] Verify preservation of all information required by the original construction.
+- [ ] Determine whether the correspondence is injective, surjective, bijective, or partial under declared types.
+- [ ] Preserve generator history, parameters, orientations, and constraints.
+- [ ] Record information discarded by either projection.
+- [ ] Test the shared reconstruction kernel independently.
+- [ ] Distinguish structural correspondence from exact reconstruction.
+
+The shared D kernel is a reconstruction requirement, not an assertion that SID.D and PED.D-slice are identical.
+
+### 7.7 RDGA Algebraic Construction
 
 - [ ] Construct typed relational expressions and algebraic carriers.
 - [ ] Apply composition, intersection, union, projection, and elimination where justified.
-- [ ] Generate polynomial, differential, or state-space constraints as appropriate.
+- [ ] Generate polynomial, differential, or state-space constraints.
 - [ ] Preserve inequalities and non-polynomial conditions separately.
 - [ ] Verify carrier semantics and type compatibility.
 - [ ] Record noninvertible transformations and information loss.
 
-**Carrier construction:**
+**Carrier generator:**
 
 $$
-\Phi:R\mapsto I_R
+\Phi_{\mathrm{car}}:R\mapsto I_R
 $$
 
 For polynomially representable relations:
 
 $$
-\Phi(R\cap S)=I_R+I_S
+\Phi_{\mathrm{car}}(R\cap S)=I_R+I_S
 $$
 
 $$
-\Phi(R\cup S)=I_R\cap I_S
+\Phi_{\mathrm{car}}(R\cup S)=I_R\cap I_S
 $$
 
 $$
-\Phi(R\cdot S)={Elim}_y(I_R+I_S)
+\Phi_{\mathrm{car}}(R\cdot S)=\operatorname{Elim}_y(I_R+I_S)
 $$
 
-The elimination expression requires compatible intermediate variables and an appropriate algebraic setting. Algebraic elimination may recover only the closure of a projection, so exact set equivalence must be checked.
+These identities require compatible algebraic settings and appropriate carrier semantics. Elimination may yield the algebraic closure of a projection rather than exact set equivalence.
 
-### 7.6 Q Admissibility
+### 7.8 Gamma Transformation and Q Admissibility
 
-- [ ] Define admissibility predicates, constraints, and boundaries.
-- [ ] Test existence, dimensionality, non-degeneracy, and compatibility.
-- [ ] Verify mathematical, structural, and physical consistency separately.
-- [ ] Classify admitted, held, rejected, and unresolved constructions.
-- [ ] Distinguish projection differences from genuine contradictions.
-- [ ] Preserve rejected candidates and reasons for rejection.
+#### Gamma
 
-**Candidate admissibility representation:**
+- [ ] Declare whether Gamma performs state update, recomputation, coarse-graining, or horizon transformation.
+- [ ] Define its source, target, parameters, and construction rules.
+- [ ] Preserve generator history and declared invariants.
+- [ ] Record discarded information and projection residuals.
+- [ ] Test reduced evolution only when a coarse-graining map is defined.
 
-$$
-Q(c,K)\in\{\mathrm{admit},\mathrm{hold},\mathrm{reject}\}
-$$
-
-This is a simplified decision representation; full Q semantics include sealing and transition governance.
-
-### 7.7 RDG and MFE Construction
-
-- [ ] Construct RDG relational geometry from generated relations.
-- [ ] Construct MFE field and dynamic representations.
-- [ ] Define state variables, parameters, inputs, and evolution rules.
-- [ ] Generate coupling, feedback, and transition relationships.
-- [ ] Test whether generated dynamics reproduce the conventional equations.
-- [ ] Identify emergent geometry and persistent structures where demonstrated.
-
-**Candidate state evolution:**
+**State update candidate:**
 
 $$
-\frac{dx}{dt}=F(x,u,\lambda)
+E'=\Gamma(E)
 $$
 
-Where:
-- $x$: dynamic state.
-- $u$: external input.
-- $\lambda$: model parameters.
-- $F$: evolution generator.
-
-The specific MFE construction must be derived rather than assumed from this general form.
-
-### 7.8 Gamma and Projection Residuals
-
-- [ ] Define Gamma's source, target, and construction rules.
-- [ ] Specify preserved invariants and discarded information.
-- [ ] Apply coarse-graining only when its transformation is defined.
-- [ ] Compare SID, PED, RDG, and MFE projections.
-- [ ] Record approximation bounds, residuals, and ambiguities.
-- [ ] Mark undefined or unverified Gamma operations.
-
-**Candidate coarse-graining consistency:**
+**Coarse-graining consistency target:**
 
 $$
-\Gamma(F_t(x))=\bar{F}_t(\Gamma(x))
+\Gamma(F_t(x))=\bar F_t(\Gamma(x))
 $$
 
-Where:
-- $F_t$: original evolution over duration $t$.
-- $\bar{F}_t$: reduced evolution.
-- $\Gamma$: coarse-graining transformation.
+This equality is a verification target, not an assumed identity. Gamma update and coarse-graining operations must be distinguished whenever their types or semantics differ.
 
-This equality is a verification target, not an assumed identity.
+#### Q
+
+Q is external to SID and PED. It tests the result of evolution rather than generating the underlying geometry or flow.
+
+**Controller configuration:**
+
+$$
+Q_{\mathrm{cfg}}=(B_Q,T_Q,\Pi_Q)
+$$
+
+$$
+B_Q\subseteq D_{\mathrm{MFE}}
+$$
+
+$$
+T_Q:D_{\mathrm{MFE}}\rightarrow\{0,1\}
+$$
+
+$$
+\Pi_Q:D_{\mathrm{MFE}}\rightarrow B_Q
+$$
+
+**Membership:**
+
+$$
+T_Q(E')=1\iff E'\in B_Q
+$$
+
+**Correction:**
+
+$$
+Q(E')=
+\begin{cases}
+E'&T_Q(E')=1,\\
+\Pi_Q(E')&T_Q(E')=0.
+\end{cases}
+$$
+
+- [ ] Declare the admissible manifold independently of PED.
+- [ ] Test domain, branch, sign, reality, boundary, and physical constraints.
+- [ ] Distinguish acceptance, rejection, projection, holding, and sealing.
+- [ ] Record rejected candidates and projection residuals.
+- [ ] Verify that correction preserves required reconstruction information.
+- [ ] Treat undefined projections as unresolved rather than silently repaired.
+
+**Coherence interval:**
+
+$$
+L_Q=\sup\{\Delta t:T_Q(E(t))=1\text{ throughout the interval}\}
+$$
+
+The interval convention, initial state, and evolution rule must be declared.
 
 ### 7.9 Reverse Reconstruction
 
-- [ ] Recompose generated components through the shared D kernel.
-- [ ] Recover original equations, variables, parameters, and constraints.
-- [ ] Compare original and reconstructed expressions.
-- [ ] Verify exact equality where claimed.
-- [ ] Otherwise classify structural equivalence, approximation, or failure.
-- [ ] Record missing information and reconstruction residuals.
+**Objective:** Recover the original mathematical construction from generated representations and determine whether information was preserved.
 
-**Required test:**
+**Candidate projections:**
+
+$$
+\pi_{SID}:\mathcal C\rightarrow\mathcal S
+$$
+
+$$
+\pi_{PED}:\mathcal C\rightarrow\mathcal P
+$$
+
+**Shared-kernel reconstruction:**
+
+$$
+\widehat c=\mathcal D_{\mathrm{rec}}(\pi_{SID}(c),\pi_{PED}(c),K)
+$$
+
+**Exact reconstruction target:**
+
+$$
+\widehat c=c
+$$
+
+**Required tests:**
+- [ ] Recover original equations and balance constraints.
+- [ ] Recover variables, parameters, units, and domains.
+- [ ] Recover structural, operational, and inferred relations.
+- [ ] Recover generator sequence and admissibility conditions.
+- [ ] Verify SID.D/PED.D-slice correspondence.
+- [ ] Recover required MFE state and coupling relationships.
+- [ ] Compare original and reconstructed expressions.
+- [ ] Test exact equality under declared criteria.
+- [ ] Otherwise classify structural equivalence, approximation, failure, or unresolved status.
+- [ ] Preserve all reconstruction residuals.
+
+**Exact reconstruction safeguard:**
+
+Verification requires:
+1. Typed SID/PED correspondence.
+2. Preservation of required variables and parameters.
+3. Preservation of generator sequence and constraints.
+4. Recovery of original equations and relationships.
+5. Equality under declared reconstruction criteria.
+6. Explicit accounting for residuals and information loss.
+
+Passing the correspondence test does not waive the reverse-reconstruction test.
 
 ```text
-Original equations
-        |
-        v
+Original artifact
+      |
+      v
+Conventional equations
+      |
+      v
 Relational generators
-        |
-        v
-SID/PED compilation
-        |
-        v
-RDGA / Q / MFE / Gamma
-        |
-        v
-Shared D reconstruction
-        |
-        v
+      |
+      v
+RDG construction
+      |
+      v
+SID geometry
+      |
+      v
+MFE state and PED dynamics
+      |
+      v
+SID.D <-> PED.D-slice correspondence
+      |
+      v
+Gamma transformation
+      |
+      v
+Q admissibility
+      |
+      v
+Shared-kernel reconstruction
+      |
+      v
 Recovered equations
-        |
-        v
-Exact comparison + residuals
+      |
+      v
+Equality and residual tests
 ```
 
-### 7.10 Verification and Output
+RDGA algebraic construction and verification operate across the relevant typed representations. This diagram is a reconstruction workflow, not an assertion that every stage is invertible.
 
-- [ ] Verify structural consistency.
-- [ ] Verify generative consistency.
-- [ ] Verify reconstruction consistency.
-- [ ] Distinguish formal proof, numerical testing, and empirical validation.
-- [ ] Preserve provenance, assumptions, and failed constructions.
-- [ ] Report each stage as verified, conditional, approximate, failed, or unresolved.
-- [ ] Produce the complete reconstruction record.
+### 7.10 Verification and Reconstruction Certificate
+
+**Verification categories:**
+1. Structural consistency: Types, domains, relations, orientations, and closures.
+2. Generative consistency: Construction rules, dependencies, and admissible outputs.
+3. Dynamic consistency: MFE/PED evolution and coupling.
+4. Correspondence consistency: SID.D versus PED.D-slice.
+5. Reconstruction consistency: Recovery of original equations and constraints.
+6. Physical consistency: Units, conservation laws, boundary conditions, and empirical compatibility where applicable.
+
+**Required reconstruction certificate:**
+
+```text
+Artifact:
+Source:
+Original equations:
+Types and variables:
+Assumptions and constraints:
+Relational generators:
+Generator sequence:
+RDG object:
+SID.S:
+SID.I:
+SID.D:
+MFE state:
+PED.Power:
+PED.Evaluation:
+PED.D-slice:
+SID/MFE coupling:
+D correspondence relation:
+Correspondence test:
+RDGA carrier:
+Gamma transformation:
+Q manifold:
+Q test:
+Q projection:
+Shared reconstruction kernel:
+Recovered equations:
+Equality criterion:
+Preserved invariants:
+Lost information:
+Residuals:
+Verification method:
+Result:
+  VERIFIED | CONDITIONAL | APPROXIMATE
+  FAILED | UNRESOLVED
+```
+
+**Mandatory rules:**
+1. Relational Mathematics operations are generative constructions.
+2. SID and PED are distinct generative layers, not descriptive labels.
+3. SID.D and PED.D-slice must not be identified without typed correspondence.
+4. Shared generative origin does not guarantee equivalent projections.
+5. Gamma updates and coarse-graining must be explicitly distinguished.
+6. Q admissibility does not replace structural or mathematical consistency.
+7. Exact reconstruction requires demonstrated information preservation.
+8. Every rejected, incomplete, or unresolved construction must retain its residual record.
+9. Formal proof, numerical verification, and empirical validation are separate results.
+10. No exact round-trip, lossless decomposition, or physical equivalence may be claimed without explicit demonstration.
 
 **Required output:**
 
 ```text
-Original
-  -> Generative decomposition
-  -> SID/PED construction
+Artifact evidence
+  -> Conventional reconstruction
+  -> Typed relational generation
+  -> RDG/SID construction
+  -> MFE/PED construction
+  -> D correspondence test
+  -> RDGA algebraic verification
+  -> Gamma transformation
   -> Q admissibility
-  -> RDG/MFE representation
-  -> Gamma (where defined)
-  -> Reverse reconstruction
+  -> Shared-kernel reconstruction
   -> Equivalence verification
   -> Residual report
+  -> Reconstruction certificate
 ```
 
-**Mandatory rule:** Relational Mathematics operations are generators. SID/PED are generative compilation layers, not descriptive labels. No projection equivalence, lossless decomposition, or exact round-trip may be claimed without explicit demonstration.
+**Governing principle:** Construct before representing, preserve distinctions between geometric and dynamic generators, verify correspondence before claiming equivalence, and retain all information necessary to reconstruct the original mathematical artifact.
 
 PHASE 8: INTERPRETATION
 
