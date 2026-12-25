@@ -1,67 +1,171 @@
-ADVANCED X ACCOUNT PERFORMANCE AUDIT
-Continue from the previous rolling 90-day dashboard. 
-Do not regenerate the same narrative. 
-Audit the previous findings, expand the evidence, and identify measurable changes.
+# ADVANCED X ACCOUNT PERFORMANCE AUDIT
+Continue from the previous rolling 90-day dashboard.
+Audit existing findings, expand the evidence, correct errors, and identify measurable changes. Do not repeat the previous narrative without new evidence.
 
-1. REPRODUCIBILITY
-Retrieve and disclose the complete previously sampled dataset, not just selected examples. 
-Include post ID, URL, date, type, category, views, likes, replies, reposts, bookmarks, and collection date. 
-Identify missing and duplicate records. If previous records cannot be recovered, state that explicitly and construct a new labeled sample.
+## 1. REPRODUCIBILITY
+- Recover and disclose the complete previously sampled dataset, not selected examples.
+- Include post ID, URL, date, type, primary category, views, likes, replies, reposts, bookmarks, and collection timestamp.
+- Identify missing, duplicate, inaccessible, and unverifiable records.
+- If previous records cannot be recovered, state this explicitly and construct a separately labeled sample.
+- Never describe a partial dataset as complete.
 
-2. DATA VALIDATION
-Recalculate every interaction total and interactions/views ratio. 
-Verify rankings, medians, means, outliers, and category counts.
-Distinguish observed, calculated, inferred, subjective, and unavailable values. 
-Identify inconsistencies and correct them without silently changing historical records.
+## 2. DATA VALIDATION
+- Recalculate interaction totals as likes + replies + reposts + bookmarks.
+- Calculate interactions/views only when views > 0.
+- Verify rankings, exact medians, means, ranges, outliers, and category counts.
+- Distinguish observed, calculated, inferred, subjective, and unavailable values.
+- Identify discrepancies and document corrections without silently modifying historical records.
+- Report statistics only for datasets whose underlying records are available.
 
-3. SAMPLING AND BIAS
-Report the sampling frame, number of eligible posts, number examined, chronological coverage, query strategy, and selection bias. 
-Compare original posts, replies, quote posts, and reposts separately. 
-Do not present selected high performers as representative of the account.
+## 3. SAMPLING AND BIAS
+- Report the sampling frame, eligible population size if known, examined count, chronological coverage, search queries, and selection criteria.
+- Analyze original posts, replies, quote posts, and reposts separately.
+- Identify chronological, topical, engagement-based, and platform-search biases.
+- Do not treat selected high performers as representative of the account.
+- Report coverage percentages only when the population denominator is known.
 
-4. TEMPORAL ANALYSIS
-Divide the rolling 90-day period into three 30-day windows and, where supported, weekly cohorts. 
-Compare posting frequency, median views, engagement proxy, content mix, and recurring interactions. 
-Account for post age and collection time. If comparable coverage is unavailable, mark trends indeterminate.
+## 4. TEMPORAL ANALYSIS
+- Divide the rolling 90-day observation period into three consecutive 30-day windows, using exact nonoverlapping date boundaries.
+- Add weekly cohorts where coverage supports comparison.
+- Compare posting frequency, median views, engagement proxy, content distribution, and recurring interactions.
+- Account for post age, observation timing, and unequal sampling density.
+- Distinguish changes in observed performance from changes in sampling coverage.
+- Mark unsupported trends as indeterminate.
 
-5. CONTENT ANALYSIS
-Classify posts into analysis, mathematics, conceptual explanations, diagrams/media, technical discussions, and other topics. 
-Use mutually exclusive primary categories and optional secondary tags. 
-Report sample counts, medians, distributions, and uncertainty. 
-Test whether  content actually outperforms research after considering post age, media, and sample composition.
+## 5. CONTENT ANALYSIS
+- Assign mutually exclusive primary categories:
+  historical/technical analysis, mathematics, conceptual explanations, technical discussions, and other.
+- Use optional secondary tags for diagrams, media, GitHub links, historical references, and explanatory formats.
+- Report category sample sizes, medians, distributions, outliers, and uncertainty.
+- Test whether historical technical content outperforms original mathematical research after considering post age, media presence, and sample composition.
+- Separate descriptive associations from causal conclusions.
+- Do not rank categories without sufficient comparable observations.
 
-6. ENGAGEMENT QUALITY
-Separate lightweight interactions from substantive replies, repeated conversations, independent technical challenges, constructive extensions, bookmarks, and reposts.
-Do not assume likes or bookmarks demonstrate intellectual agreement or adoption. 
-Identify observable recurring interlocutors without inventing relationships.
+## 6. ENGAGEMENT QUALITY
+- Separate lightweight reactions from substantive replies, sustained conversations, independent technical challenges, constructive extensions, bookmarks, and reposts.
+- Define observable criteria for substantive engagement.
+- Track recurring public interlocutors and multi-turn exchanges without inventing relationships.
+- Do not interpret likes, bookmarks, or reposts as proof of agreement, understanding, or adoption.
+- Distinguish interaction quantity from interaction quality.
 
-7. RESEARCH INFLUENCE
-Distinguish self-publication, external attention, independent citation, substantive reuse, collaboration, and demonstrated adoption. 
-Inspect accessible public GitHub evidence where available. 
-Attribute every external influence claim to a verifiable source.
-Do not equate repository updates or self-links with external uptake.
+## 7. RESEARCH INFLUENCE
+- Distinguish six evidence levels:
+  1. Self-publication
+  2. External attention
+  3. Independent citation
+  4. Substantive reuse
+  5. Collaboration
+  6. Demonstrated adoption
+- Inspect accessible public GitHub evidence, including issues, pull requests, forks, contributions, citations, and independent implementations.
+- Maintain an evidence ledger with source links, dates, participants, observed activity, and confidence.
+- Distinguish contributions to repositories from adoption of the underlying mathematical framework.
+- Do not equate self-links, repository updates, stars, or forks with demonstrated intellectual influence.
+- Mark unverified external influence as unknown, not nonexistent.
 
-8. CONVERSION FUNNEL
-Evaluate observable transitions from X post exposure to profile engagement, GitHub visits, repository interactions, citations, and collaboration.
-Mark every inaccessible stage N/A. 
-Never infer conversion rates without measured numerator and denominator.
+## 8. CONVERSION FUNNEL
+- Evaluate observable transitions:
+  X exposure -> profile engagement -> GitHub visits -> repository interactions -> independent citations -> collaboration/adoption.
+- Report measured counts and conversion rates only where valid data exists.
+- Mark inaccessible stages N/A.
+- Never calculate conversion rates without measured numerators and denominators.
+- Distinguish correlation, referral evidence, and verified conversion.
 
-9. FOUR-DIMENSION SCORE AUDIT
-Reevaluate Reach, Engagement, Influence, and Development on 0-10 scales. 
-For each, provide a fixed rubric, underlying observations, confidence, uncertainty, and comparison with the prior 3/10, 2/10, 4/10, and 6/10 baseline. 
-Distinguish actual change from scoring-method change. Do not force a score change without evidence.
+## 9. FOUR-DIMENSION SCORE AUDIT
+Reevaluate four dimensions on fixed 0-10 scales:
 
-10. COMPETING EXPLANATIONS
-For each major finding, propose at least two plausible explanations and identify what evidence would distinguish them. 
-Consider topic, format, timing, audience fit, post age, and sampling bias. Do not assert causation from correlation.
+- Reach: How widely the work is encountered.
+- Engagement: How frequently and substantively readers interact.
+- Influence: Whether ideas generate independent discussion, reuse, collaboration, or adoption.
+- Development: Whether research, documentation, and associated discussions progress over time.
 
-11. FORWARD EXPERIMENTS
-Design three controlled 30-day experiments with explicit hypotheses, baseline metrics, comparable post formats, success criteria, and stopping rules. 
-Include one experiment focused on discovery, one on substantive technical conversation, and one on research follow-through.
+Example baseline:
+- Reach: /10
+- Engagement: /10
+- Influence: /10
+- Development: /10
 
-12. OUTPUT
-Provide an executive audit summary, corrected KPI dashboard, full post-level dataset, temporal and category comparisons, four-score charts, influence evidence ledger, uncertainty register, contradictions from the prior report, and a prioritized 30-day action plan. 
-Provide machine-readable CSV or JSON if supported. Include the exact observation window, retrieval timestamp, source links, and reproducibility notes.
+For each dimension:
+- Define the scoring rubric and evidence thresholds.
+- Identify supporting observations and missing evidence.
+- Report confidence and uncertainty.
+- Compare against the previous baseline using consistent criteria.
+- Separate genuine performance changes from sampling or scoring-method changes.
+- Do not force score changes without sufficient evidence.
+- Label all scores as provisional, nonstandardized assessments.
 
-FINAL RULE
-Prefer an honest N/A to a plausible number. Clearly distinguish what the evidence demonstrates, what it suggests, and what remains unknown.
+## 10. COMPETING EXPLANATIONS
+- For each major finding, propose at least two plausible competing explanations.
+- Consider topic, presentation format, timing, audience fit, post age, external amplification, and sampling bias.
+- Specify the observations or experiments that could distinguish the explanations.
+- Identify confounding variables.
+- Do not infer causation from correlation.
+
+## 11. FORWARD EXPERIMENTS
+Design three measurable 30-day experiments:
+
+1. Discovery: Improve exposure to original research.
+2. Technical conversation: Increase substantive, sustained exchanges.
+3. Research follow-through: Measure independent investigation, reuse, or documented interest.
+
+For each experiment provide:
+- Hypothesis and competing explanation
+- Baseline observations
+- Intervention and comparison condition
+- Comparable post formats and observation windows
+- Primary and secondary metrics
+- Sample size and feasibility limitations
+- Success criteria and stopping rules
+- Potential confounders
+- Evidence required to accept, reject, or leave the hypothesis unresolved
+
+Do not promise statistically significant findings from small samples.
+
+## 12. OUTPUT REQUIREMENTS
+Produce the following in order:
+
+1. Executive audit summary
+2. Exact observation window and retrieval timestamp
+3. Data provenance and sampling methodology
+4. Corrected KPI dashboard
+5. Complete recoverable post-level dataset
+6. Statistical validation and discrepancy log
+7. Temporal cohort comparisons
+8. Content-category performance analysis
+9. Engagement-quality assessment
+10. Research influence evidence ledger
+11. Conversion funnel with unavailable stages identified
+12. Four-dimension score table and charts
+13. Competing explanations and uncertainty register
+14. Corrections and contradictions from the previous report
+15. Three controlled experiments
+16. Prioritized 30-day action plan
+17. Missing-data requirements and reproducibility notes
+
+VISUALIZATION REQUIREMENTS
+- KPI cards with sample coverage.
+- Four-score bar chart and radar chart using identical 0-10 scales.
+- Temporal charts only where comparable coverage exists.
+- Category distributions with sample counts.
+- Top-post rankings by views, total interactions, and interactions/views.
+- Clearly label observed, calculated, subjective, and unavailable information.
+
+DATA EXPORT
+- Provide machine-readable CSV or JSON when supported.
+- Include all recoverable records, not merely top performers.
+- Preserve post IDs as strings to avoid precision loss.
+- Include source URLs, observation dates, collection timestamps, category definitions, and calculation methods.
+- Use N/A or null for missing values, never zero unless zero was observed.
+
+## FINAL EVIDENCE STANDARD
+Prefer an honest N/A to a plausible but unsupported number.
+
+Explicitly distinguish:
+- DEMONSTRATED: Directly supported by verifiable evidence.
+- SUGGESTED: Consistent with observations but not established.
+- UNKNOWN: Insufficient or inaccessible evidence.
+- CONTRADICTED: Inconsistent with verified observations.
+
+Preserve uncertainty, disclose sampling limitations, and make every quantitative conclusion reproducible.
+
+The objective is not to produce a favorable account rating. 
+It is to determine what is measurable, what is changing, what may explain those changes, and what evidence is needed to evaluate future progress.
