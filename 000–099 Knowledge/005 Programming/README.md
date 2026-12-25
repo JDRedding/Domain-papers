@@ -27,7 +27,7 @@ Specification -> Types -> Generators -> Construction -> Execution -> Observation
 
 > 005 Computer Programming, Programs & Data
 
-### Organization of Folders
+### Folders Organization 
 
 | Number | Custom Folders |
 |---|---|
@@ -42,7 +42,7 @@ Specification -> Types -> Generators -> Construction -> Execution -> Observation
 | 005.8 | Computer Security, Cryptography & Privacy |
 | 005.9 | Artificial Intelligence & Machine Learning |
 
-Standard headings at the tenths level.
+Standard Folders at the tenths level.
 
 | Number | Standard Folders |
 |---|---|
