@@ -28,29 +28,60 @@ Distinction -> Representation -> Architecture -> Computation -> State Transition
 
 ### Primary Programming Collection
 
-[../../005 Programming/](https://github.com/JDRedding/Domain-papers/tree/main/000%E2%80%93099%20Knowledge/005%20Programming)
+[000–099 Knowledge/005 Programming](https://github.com/JDRedding/Domain-papers/tree/main/000%E2%80%93099%20Knowledge/005%20Programming)
 
-`000–099 Knowledge/005 Programming/`
+The authoritative navigation and research index for programming-related material.
 
-This is the primary repository location for:
-- Programming languages
-- Software development
-- Compiler construction
+**Coverage:**
+- Programming languages and implementations
+- Generative functions and reconstruction
+- Compiler architecture
 - Formal semantics and verification
-- Generative programming
-- Typed relational exchange
-- Reconstruction research
-- Data structures and software security
+- Historical programming artifacts
+- Operating systems and utilities
+- Data structures and information organization
+- Security and privacy
+- Artificial intelligence and machine learning
+- Graphics and media programming
 
 ### General Programming Reference
 
-../005%20Programming%2C%20programs%2C%20data/
+[000–099 Knowledge/000 General/005 Programming, programs, data](https://github.com/JDRedding/Domain-papers/tree/main/000%E2%80%93099%20Knowledge/000%20General/005%20Programming%2C%20programs%2C%20data)
 
-`000–099 Knowledge/000 General/005 Programming, programs, data/`
+An independent general-reference collection containing:
 
-Contains introductory programming material, relational declaration specifications, and example programs.
+- Programming fundamentals
+- Relational declaration specifications
+- BASIC programming examples
+- Quadratic analysis implementations
 
-**Directory policy:** Maintain 004 Computing and both 005 Programming collections separately. Use reciprocal links rather than duplicating or relocating documents.
+This directory preserves its specialized materials while directing readers to the Primary Programming Collection for broader research and navigation.
+
+### Computing and Architecture
+
+[000–099 Knowledge/000 General/004 Computing](https://github.com/JDRedding/Domain-papers/tree/main/000%E2%80%93099%20Knowledge/000%20General/004%20Computing)
+
+A complementary collection focused on computing systems, architecture, and their historical development.
+
+**Coverage:**
+- Computing history
+- Hardware and processors
+- Computer architecture
+- System design
+- Automata and process algebra
+- Networking and protocols
+- APIs and interfaces
+- Historical and experimental computing systems
+
+### Directory Policy
+
+1. **Preserve independence:** Maintain all three collections as separate directories.
+2. **Establish authority:** Use `005 Programming` as the primary programming research and navigation index.
+3. **Maintain specialization:** Preserve reference materials and architectural research within their respective directories.
+4. **Enable reciprocal navigation:** Cross-link all three directories through their README files.
+5. **Avoid duplication:** Reference existing materials rather than copying or relocating them unnecessarily.
+
+**Principle:** Separate collections, distinct responsibilities, unified navigation.
 
 ## 3. Categorized Document Index
 
