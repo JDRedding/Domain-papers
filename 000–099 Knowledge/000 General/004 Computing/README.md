@@ -24,7 +24,7 @@ The collection distinguishes:
 
 Distinction -> Representation -> Architecture -> Computation -> State Transition -> Output -> Interpretation
 
-## 2. Related Collections
+## 2. Computing Collections
 
 ### Primary Programming Collection
 
