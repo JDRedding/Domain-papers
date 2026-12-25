@@ -160,7 +160,7 @@ The purpose of Phase 7 is to perform mathematical construction, decomposition, r
 
 **Mandatory primary output:** The original conventional equations, generated SID/PED constructions, recomposed equations, and verification results. Explanations and unresolved research questions follow the mathematical output.
 
-**Stopping rule:** Stop only when all operations supported by the available evidence and canonical specifications have been executed, or when a precisely identified dependency prevents further construction. A partial failure does not terminate independent branches.
+**Stopping rule:** Stop only when all operations supported by the available evidence and canonical specifications have been executed, or when a precisely identified dependency prevents further construction. A partial failure does not terminate independent branches. Before stopping, perform an execution audit. Any supported operation marked UNATTEMPTED must be executed before reporting a mathematical limitation. If practical limits interrupt execution, preserve a continuation checkpoint and report EXECUTION INCOMPLETE.
 
 **Default reconstruction standard:** Symbolic equation recovery is evaluated separately from numerical simulation, physical measurement, empirical validation, and universal framework verification. Do not require the latter as prerequisites for the former.
 
@@ -183,6 +183,114 @@ The purpose of Phase 7 is to perform mathematical construction, decomposition, r
 - [MFE-PED Specification](https://github.com/JDRedding/RDG-MFE-Q/blob/main/docs/mfe/MFE%E2%80%93PED%20SPECIFICATION.txt)
 
 The specifications govern distinct construction layers. The master specification defines RDG-SID-MFE-PED without Q or Gamma; the equation specifications extend the processing workflow. Do not silently merge their scopes or identify differently typed operations.
+
+### 7.0.1 Execution Completeness, Continuation, and Failure Accountability
+
+**Mandatory rule:** Do not confuse incomplete execution with mathematical nonrecoverability.
+
+The reconstruction must distinguish:
+1. A mathematical operation that was executed and verified.
+2. An operation executed but failing a declared test.
+3. An operation blocked by a precisely identified dependency.
+4. An operation not attempted.
+5. An operation interrupted by execution, resource, or context limits.
+
+**Execution status:**
+
+```text
+VERIFIED     = Executed and passed declared tests.
+CONDITIONAL  = Executed under explicit assumptions.
+FAILED       = Executed and contradicted a required condition.
+BLOCKED      = Exact missing dependency identified.
+UNATTEMPTED  = Operation not executed.
+INTERRUPTED  = Execution stopped by a practical limit.
+UNRESOLVED   = Evidence insufficient to classify the result.
+```
+
+**No premature stopping:**
+1. Complete every independently executable operation.
+2. Do not substitute conceptual descriptions for constructions.
+3. Do not label unattempted work mathematically unresolved.
+4. Do not infer impossibility from an incomplete projection.
+5. Do not stop after generating SID or PED without testing
+   their correspondence and reverse reconstruction.
+6. Do not use unavailable numerical measurements as a reason
+   to stop symbolic construction.
+7. Do not silently substitute candidate generators for
+   canonical generators.
+8. Do not claim a successful translation merely because
+   original equations remain available for recomposition.
+
+**Mandatory execution ledger:**
+
+| Stage | Inputs | Operation | Output | Test | Status |
+|---|---|---|---|---|---|
+| Conventional | | | | | |
+| Relational generators | | | | | |
+| RDGA | | | | | |
+| SID.S | | | | | |
+| SID.I | | | | | |
+| SID.D | | | | | |
+| MFE.M | | | | | |
+| MFE.F | | | | | |
+| MFE.counter-M | | | | | |
+| MFE.counter-F | | | | | |
+| PED.Power | | | | | |
+| PED.Evaluation | | | | | |
+| PED.D-slice | | | | | |
+| SID/PED correspondence | | | | | |
+| Gamma | | | | | |
+| Q | | | | | |
+| Shared reconstruction | | | | | |
+| Equality verification | | | | | |
+
+**Failure accountability:**
+
+For each incomplete stage, record:
+- Exact operation attempted.
+- Input types and available data.
+- Missing mathematical dependency, if any.
+- Whether canonical specifications were consulted.
+- Whether the failure is mathematical or operational.
+- Independent operations still executable.
+- Minimal next operation required for continuation.
+
+**Continuation mandate:**
+
+If execution cannot be completed in one response:
+1. Preserve all constructed equations and intermediate states.
+2. Preserve generator history, types, parameters, and constraints.
+3. Record the last verified construction.
+4. Identify the exact next executable operation.
+5. Mark remaining stages UNATTEMPTED or INTERRUPTED,
+   not FAILED or mathematically UNRESOLVED.
+6. Resume from the saved construction without repeating
+   completed stages when continuation becomes available.
+7. Never claim that a continuation has been scheduled
+   or will occur automatically unless supported.
+
+**Completion gate:**
+
+A reconstruction may be declared COMPLETE only when:
+- Every required stage has been executed or formally excluded
+  under a documented applicability rule.
+- All four bipolar MFE generators have been constructed.
+- SID.D/PED.D-slice correspondence has been tested.
+- Shared-kernel reverse reconstruction has been executed.
+- Recovered equations have been compared with the originals.
+- All information loss and residuals have been classified.
+- The reconstruction certificate has been completed.
+
+If these conditions are not met, report:
+
+**EXECUTION INCOMPLETE**
+
+This is an execution status, not a mathematical conclusion.
+
+**Governing principle:**
+
+Failure to finish a calculation is not proof that the
+construction cannot be completed.
 
 ### 7.1 Types, Variables, and Fundamentals
 
