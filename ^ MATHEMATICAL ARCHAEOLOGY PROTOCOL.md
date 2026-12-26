@@ -756,8 +756,7 @@ When a metric is needed for a particular construction:
 3. Verify compatibility with the relational generators.
 4. Preserve metric-dependent assumptions and residuals.
 
-A missing metric for an optional representation does
-not invalidate the underlying relational construction.
+A missing metric for an optional representation does not invalidate the underlying relational construction.
 
 #### 4. Gradient Representation Safeguard
 
@@ -830,6 +829,109 @@ Do not require coordinate identity, geometric identity, or identical representat
 The generative construction determines which representations are admissible.
 
 Do not make an optional representation a prerequisite for the generator that produces it.
+
+### 7.5.3 Phase, Lead-Lag, and Temporal Coupling
+
+**Applicability:** Execute when the artifact contains
+temporal ordering, cyclic dynamics, oscillation, delayed
+feedback, synchronization, or phase-dependent transitions.
+
+**Mandatory rule:** Recover temporal relationships from
+the source dynamics before introducing phase coordinates.
+
+#### 1. Temporal Generators
+
+Identify:
+- State transitions and their ordering.
+- Lead-lag relationships.
+- Delays and response times.
+- Cyclic or recurrent trajectories.
+- Feedback and memory dependencies.
+- Synchronization and phase locking.
+- Phase-dependent thresholds and closure.
+
+#### 2. Phase Construction
+
+For justified cyclic dynamics, define:
+
+$$
+\phi_i(t)\in S^1
+$$
+
+$$
+\Delta\phi_{ij}(t)=
+\operatorname{wrap}(\phi_i(t)-\phi_j(t))
+$$
+
+where:
+- phi_i: Phase of generator i.
+- S^1: Cyclic phase domain.
+- Delta phi_ij: Relative phase.
+- wrap: Reduction modulo 2*pi.
+
+Phase coordinates must be generated or justified
+from the source dynamics, not assumed universally.
+
+#### 3. Lead-Lag Construction
+
+For source-defined signals x_i and x_j:
+
+$$
+C_{ij}(\tau)=
+\mathbb E[x_i(t)x_j(t+\tau)]
+$$
+
+where:
+- C_ij: Lagged correlation.
+- tau: Temporal displacement.
+- E: Expectation under a declared sampling model.
+
+A correlation peak may identify an observed lag but
+does not independently establish causal direction.
+
+#### 4. Generative Coupling
+
+For phase-bearing generators:
+
+$$
+\dot\phi_i=
+\omega_i+
+\sum_j K_{ij}H_{ij}(\phi_j-\phi_i)
+$$
+
+where:
+- omega_i: Intrinsic phase rate.
+- K_ij: Coupling coefficient.
+- H_ij: Phase-response interaction function.
+
+This is an optional candidate representation, not a universal MFE evolution equation.
+
+#### 5. SID-MFE-PED Integration
+
+- SID records temporal relational paths and closures.
+- MFE generates complete bipolar state evolution.
+- PED evaluates power, potential, and dynamic flow.
+- Phase relationships are derived from these dynamics.
+- Lead-lag relationships constrain temporal correspondence.
+- Gamma may transform temporal resolution or horizon.
+- Q evaluates phase-dependent admissibility where defined.
+
+Do not introduce an independent phase engine that replaces the canonical MFE/PED generators.
+
+#### 6. Verification
+
+- Preserve transition ordering and orientation.
+- Test phase continuity where applicable.
+- Test synchronization and desynchronization.
+- Verify lead-lag consistency with source trajectories.
+- Preserve delayed-feedback histories.
+- Test phase-dependent SID/PED correspondence.
+- Test reverse reconstruction of temporal information.
+- Record phase ambiguity, aliasing, and residuals.
+
+**Governing principle:**
+
+Temporal relations precede phase representations. Phase is generated where cyclic structure permits it. Lead-lag is relational ordering, not automatically geometric angle or causal influence.
 
 ### 7.6 SID.D and PED.D-slice Correspondence Test
 
