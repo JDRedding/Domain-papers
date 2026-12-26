@@ -1,5 +1,12 @@
 # Prime-Product Threshold Graph Spectra
-## Mathematical Archaeology, Relational Reconstruction, and Spectral Evolution
+
+The prime-product inequality generates a discrete family of threshold graphs whose adjacency, degree structure, relational composition, and Laplacian spectra can be reconstructed exactly for a fixed finite prime vertex set.
+
+The $M=6$ example yields $G(6)=K_2\cup K_1$ with Laplacian spectrum $\{0,0,2\}$. Increasing the threshold produces discrete edge-activation and spectral transitions at products of distinct primes.
+
+Conditional SID, Gamma, and Q constructions provide additional relational interpretations while preserving the original graph-generating rule.
+
+**The inequality is the generator; the graph is the construction; the spectrum is its projection.**
 
 ## 1. Artifact and Provenance
 
@@ -520,16 +527,6 @@ Prime-product inequality
           v
     Spectral projection
 ```
-
-## Conclusion
-
-The prime-product inequality generates a discrete family of threshold graphs whose adjacency, degree structure, relational composition, and Laplacian spectra can be reconstructed exactly for a fixed finite prime vertex set.
-
-The $M=6$ example yields $G(6)=K_2\cup K_1$ with Laplacian spectrum $\{0,0,2\}$. Increasing the threshold produces discrete edge-activation and spectral transitions at products of distinct primes.
-
-Conditional SID, Gamma, and Q constructions provide additional relational interpretations while preserving the original graph-generating rule.
-
-**The inequality is the generator; the graph is the construction; the spectrum is its projection.**
 
 ## External articles 
 - [Threshold Graph Spectra - Google Gemini](https://gemini.google.com/share/fb77a8e17ad7e54398c3639ad82b3b9c?skid=683f9fcc-5162-4681-9365-28b48cab4667)
