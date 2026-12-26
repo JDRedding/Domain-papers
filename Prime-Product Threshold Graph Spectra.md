@@ -530,3 +530,7 @@ The $M=6$ example yields $G(6)=K_2\cup K_1$ with Laplacian spectrum $\{0,0,2\}$.
 Conditional SID, Gamma, and Q constructions provide additional relational interpretations while preserving the original graph-generating rule.
 
 **The inequality is the generator; the graph is the construction; the spectrum is its projection.**
+
+## External articles 
+- [Threshold Graph Spectra - Google Gemini](https://gemini.google.com/share/fb77a8e17ad7e54398c3639ad82b3b9c?skid=683f9fcc-5162-4681-9365-28b48cab4667)
+- Mike Dupont on X: ["need help understanding this https://t.co/K1iOXByFGx https://t.co/fm7r9wXFzf" / X](https://x.com/introsp3ctor/status/2136617060704686565)
