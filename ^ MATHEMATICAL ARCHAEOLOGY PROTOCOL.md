@@ -692,6 +692,145 @@ Counter-MF is generative structure, not discarded residue.
 A failed reduced projection is not evidence that the
 complete MFE construction is nonrecoverable.
 
+### 7.5.2 SID–MFE–PED Generative Dependency and Metric Safeguard
+
+**Mandatory rule:** Interpret SID, MFE, and PED according to their canonical generative architecture before imposing external geometric, coordinate, gradient, or potential requirements.
+
+#### 1. Canonical Architecture
+
+- RDG is the underlying relational framework.
+- SID generates structural and geometric constructions.
+- MFE is the complete four-coordinate bipolar engine.
+- PED is the internal generative triad of MFE.
+- SID and MFE are coupled through typed relational interfaces.
+- PED.Power, PED.Evaluation, and PED.D-slice are generated
+  within the MFE construction.
+- The shared D kernel supports generative correspondence
+  and reverse reconstruction without identifying SID.D
+  with PED.D-slice.
+
+#### 2. Generative Dependency
+
+Let:
+
+- G: Typed RDG/SID relational construction.
+- E: Complete bipolar MFE state.
+- P(E): PED Power.
+- V(E): PED Evaluation.
+- D_slice(E): PED Dynamic-slice.
+- Phi_MFE: MFE evolution generator.
+- sigma(G): Structural pressure.
+- rho(G): Relational tension.
+- J: Typed SID/MFE correspondence relation.
+
+The canonical dependency is:
+
+    RDG -> SID -> MFE <-> PED
+             ^       |
+             |_______|
+
+This diagram expresses coupling, not a requirement that every stage be invertible or sequentially derived.
+
+PED(E) = (P(E), V(E), D_slice(E))
+
+E = (M, F, M_bar, F_bar)
+
+E(t+1) = Phi_MFE(E(t); P(E), V(E), D_slice(E), K)
+
+SID structural signals may modulate MFE thresholds,
+PED coefficients, and engine gains.
+
+MFE outputs may influence SID dynamics, closure,
+and relational morphism selection.
+
+#### 3. Metric and Coordinate Safeguard
+
+Do not assume that SID geometry requires an externally supplied Euclidean, Riemannian, spacetime, or other metric.
+
+Do not require SID and MFE to share coordinates.
+
+When a metric is needed for a particular construction:
+
+1. Identify whether it is intrinsic, derived, or introduced.
+2. Declare its domain, type, and construction rule.
+3. Verify compatibility with the relational generators.
+4. Preserve metric-dependent assumptions and residuals.
+
+A missing metric for an optional representation does
+not invalidate the underlying relational construction.
+
+#### 4. Gradient Representation Safeguard
+
+The canonical PED dynamic-slice is:
+
+$$
+D_{\mathrm{slice}}(E)=\Phi_{\mathrm{flow}}(E)
+$$
+
+The optional gradient representation is:
+
+$$
+D_{\mathrm{slice}}(E)=\nabla P(E)-\nabla V(E)
+$$
+
+The gradient form is not a prerequisite for PED or MFE.
+
+When using the gradient form:
+
+1. Establish compatible differentiable domains.
+2. Declare the gradient convention or metric.
+3. Verify agreement with the declared MFE dynamics.
+4. Preserve bipolar coupling and counter-generators.
+5. Record any difference as a representation residual.
+
+Failure of the optional gradient representation does
+not establish failure of PED, MFE, or SID.
+
+#### 5. Evaluation Potential Safeguard
+
+PED.Evaluation is internal to MFE.
+
+Do not independently invent a potential to force a desired gradient representation.
+
+Generate or constrain Evaluation using the canonical MFE/PED rules, source dynamics, and declared SID coupling.
+
+If Evaluation is underdetermined, retain symbolic parameters and admissible candidate constructions.
+
+Do not classify underdetermination as impossibility.
+
+#### 6. Typed Correspondence
+
+SID.D and PED.D-slice are distinct constructions.
+
+Require:
+
+$$
+J\subseteq\mathrm{Path}_D(G)
+\times\mathrm{Trans}_{\Phi}(E)
+$$
+
+Verify orientation, composition, generator history, constraints, and reconstruction information.
+
+Do not require coordinate identity, geometric identity, or identical representations.
+
+#### 7. Execution Priority
+
+1. Recover conventional source dynamics.
+2. Generate typed RDG/SID structures.
+3. Construct the complete bipolar MFE engine.
+4. Generate the internal PED triad.
+5. Execute declared SID/MFE coupling.
+6. Test typed SID.D/PED.D-slice correspondence.
+7. Test optional gradient or metric representations only where applicable.
+8. Execute shared-kernel reverse reconstruction.
+9. Classify mathematical failures separately from optional representation failures.
+
+**Governing principle:**
+
+The generative construction determines which representations are admissible.
+
+Do not make an optional representation a prerequisite for the generator that produces it.
+
 ### 7.6 SID.D and PED.D-slice Correspondence Test
 
 **Objective:** Determine whether geometric path completion and engine-state flow represent compatible aspects of a shared generative construction.
