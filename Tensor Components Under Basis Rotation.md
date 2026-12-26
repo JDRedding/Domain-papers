@@ -3,7 +3,7 @@
 **Method:** Conventional reconstruction -> RDGA -> SID -> Generative analysis -> Reverse reconstruction  
 **Result:** Exact conventional symbolic recovery verified; RDGA/SID constructions conditional.
 
-## 1. Artifact and Fundamentals
+## 1. Fundamentals
 
 The artifact illustrates how tensor components change under a 45-degree counterclockwise rotation of an orthonormal Cartesian basis while the underlying linear operator remains unchanged.
 
@@ -75,7 +75,10 @@ c=s=\frac1{\sqrt2}
 $$
 
 $$
-A'=\begin{pmatrix}3/2&-1/2\\-1/2&3/2\end{pmatrix}
+A'=\begin{pmatrix}
+3/2&-1/2\\
+-1/2&3/2
+\end{pmatrix}
 $$
 
 Invariant verification:
