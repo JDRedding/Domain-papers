@@ -105,7 +105,7 @@ R_6^{\mathrm T}=R_6
 $$
 
 $$
-\operatorname{dom}(R_6)=\operatorname{cod}(R_6)=\{(2,2),(3,3)\}
+{dom}(R_6)={cod}(R_6)=\{(2,2),(3,3)\}
 $$
 
 $$
@@ -251,7 +251,7 @@ $$
 Recover the Laplacian:
 
 $$
-\widehat L=\operatorname{diag}(\widehat A\mathbf1)-\widehat A
+\widehat L={diag}(\widehat A\mathbf1)-\widehat A
 $$
 
 $$
@@ -261,7 +261,7 @@ $$
 Recover the spectrum:
 
 $$
-\operatorname{Spec}(\widehat L)=\operatorname{Spec}(L)=\{0,0,2\}
+{Spec}(\widehat L)={Spec}(L)=\{0,0,2\}
 $$
 
 **Verified recovery:**
@@ -281,11 +281,11 @@ $$
 $$
 
 $$
-\operatorname{rank}(L)=1,\qquad \operatorname{nullity}(L)=2
+{rank}(L)=1,\qquad {nullity}(L)=2
 $$
 
 $$
-\operatorname{tr}(L)=\sum_i\lambda_i=2|E|=2
+{tr}(L)=\sum_i\lambda_i=2|E|=2
 $$
 
 $$
