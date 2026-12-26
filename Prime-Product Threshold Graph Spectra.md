@@ -63,7 +63,7 @@ d_p=\sum_{q\in V}A_{pq}
 $$
 
 $$
-D_g=\operatorname{diag}(d_p),\qquad L=D_g-A
+D_g={diag}(d_p),\qquad L=D_g-A
 $$
 
 The Laplacian eigenvalue equation is:
@@ -125,7 +125,7 @@ $$
 Therefore:
 
 $$
-\operatorname{Spec}(L)=\{0,0,2\}
+{Spec}(L)=\{0,0,2\}
 $$
 
 $$
@@ -177,7 +177,7 @@ $$
 Its relational domain and codomain identities are:
 
 $$
-\operatorname{dom}(R_6)=\operatorname{cod}(R_6)
+{dom}(R_6)={cod}(R_6)
 =\{(2,2),(3,3)\}
 $$
 
@@ -312,7 +312,7 @@ M<6          6<=M<10       10<=M<15       M>=15
 The exact Laplacian spectral sequence is:
 
 $$
-\operatorname{Spec}(L_M)=
+{Spec}(L_M)=
 \begin{cases}
 \{0,0,0\},&M<6\\
 \{0,0,2\},&6\le M<10\\
@@ -366,12 +366,12 @@ $$
 $$
 
 $$
-\operatorname{rank}(L)=1,\qquad
-\operatorname{nullity}(L)=2
+{rank}(L)=1,\qquad
+{nullity}(L)=2
 $$
 
 $$
-\operatorname{tr}(L)=\sum_i\lambda_i=2|E|=2
+{tr}(L)=\sum_i\lambda_i=2|E|=2
 $$
 
 $$
@@ -416,7 +416,7 @@ $$
 Recover the Laplacian:
 
 $$
-\widehat L=\operatorname{diag}(\widehat A\mathbf1)-\widehat A
+\widehat L={diag}(\widehat A\mathbf1)-\widehat A
 $$
 
 $$
@@ -426,8 +426,8 @@ $$
 Recover the spectrum:
 
 $$
-\operatorname{Spec}(\widehat L)
-=\operatorname{Spec}(L)
+{Spec}(\widehat L)
+={Spec}(L)
 =\{0,0,2\}
 $$
 
