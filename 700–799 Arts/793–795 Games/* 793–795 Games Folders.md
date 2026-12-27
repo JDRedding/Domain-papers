@@ -1,6 +1,6 @@
 # 793–799 Games, Sports & Recreation
-**DDC Class 700: Arts & Recreation**
-**Repository:** Domain-papers/700–799 Arts/793–795 Games/
+- **DDC Class 700: Arts & Recreation**
+- **Repository:** Domain-papers/700–799 Arts/793–795 Games/
 
 ## Introduction
 The Dewey Decimal Classification (DDC) organizes recreational activities by subject, including amusement, skill, chance, physical competition, and specialized sports.
