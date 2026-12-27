@@ -1,0 +1,133 @@
+TYPES OF LED LIGHTS
+
+BASIC EQUATIONS
+
+P = V * I                  (DC input)
+eta = Phi / P
+E_avg = Phi_received / A
+Energy (Wh) = P * t
+
+Note: Illuminance depends on distribution,
+distance, orientation, and surface geometry.
+
+LED = Light-Emitting Diode
+Type: Semiconductor light source
+Function: Converts electrical energy into light
+Supply: Requires compatible voltage, current,
+        driver, and thermal management.
+
+FUNDAMENTAL VARIABLES
+
+P    = Electrical power (W)
+V    = Voltage (V)
+I    = Current (A)
+Phi  = Luminous flux (lm)
+eta  = Luminous efficacy (lm/W)
+E    = Illuminance (lx)
+A    = Illuminated area (m^2)
+CCT  = Correlated color temperature (K)
+CRI  = Color rendering index
+theta = Beam angle (degrees)
+t    = Operating time (h)
+
+By Geometry:
+- Point/compact: Bulb, COB, filament
+- Linear: Tube, strip, neon flex, corn
+- Planar: Panel
+
+By Light Distribution:
+- Directional: Spotlight, downlight, floodlight
+- Area: Panel, high bay, street light
+- Decorative: Filament, neon flex, strip
+
+By Installation:
+- Recessed: Downlight, panel
+- Track-mounted: Track light
+- Surface/pole-mounted: Floodlight, street light
+- Suspended: High bay
+- Flexible: Strip, neon flex
+
+By Function:
+- General illumination
+- Task illumination
+- Accent illumination
+- Decorative illumination
+- Outdoor illumination
+- Emergency illumination
+
+01. LED BULB
+    Type: General-purpose lamp
+    Use: Residential and commercial lighting
+
+02. LED TUBE LIGHT
+    Type: Linear lamp
+    Use: Offices, garages, and workshops
+
+03. LED PANEL LIGHT
+    Type: Flat-area luminaire
+    Use: Ceilings and uniform area lighting
+
+04. LED DOWNLIGHT
+    Type: Recessed or surface-mounted fixture
+    Use: Downward ceiling illumination
+
+05. LED SPOTLIGHT
+    Type: Directional luminaire
+    Use: Accent, display, and task lighting
+
+06. LED FLOODLIGHT
+    Type: Wide-area directional fixture
+    Use: Outdoor, security, and area lighting
+
+07. LED STRIP LIGHT
+    Type: Flexible linear LED circuit
+    Use: Decorative and indirect lighting
+
+08. LED COB LIGHT
+    Type: Chip-on-Board LED module
+    Use: High-density, concentrated illumination
+
+09. LED HIGH BAY LIGHT
+    Type: High-ceiling luminaire
+    Use: Warehouses, factories, and large halls
+
+10. LED STREET LIGHT
+    Type: Outdoor roadway luminaire
+    Use: Streets, roads, and parking areas
+
+11. LED CORN LIGHT
+    Type: Multidirectional LED replacement lamp
+    Use: Large fixtures and area lighting
+
+12. LED FILAMENT BULB
+    Type: Filament-style LED lamp
+    Use: Decorative and general illumination
+
+13. LED NEON FLEX LIGHT
+    Type: Flexible diffused linear luminaire
+    Use: Signage, outlines, and decoration
+
+14. LED TRACK LIGHT
+    Type: Adjustable track-mounted luminaire
+    Use: Galleries, retail, and accent lighting
+
+15. LED EMERGENCY LIGHT
+    Type: Backup-powered safety luminaire
+    Use: Emergency illumination during outages
+
+Notes
+- COB describes LED packaging technology.
+- Track describes a mounting system.
+- High bay describes an installation application.
+- Filament describes an LED construction style.
+- Emergency describes a backup-lighting function.
+- These 15 categories are not mutually exclusive.
+- Actual performance depends on the complete
+  luminaire, driver, optics, and installation.
+
+
+
+
+
+
+
