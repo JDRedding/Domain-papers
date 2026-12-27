@@ -1,3 +1,9 @@
+Folder prefixes are repository-specific organizational 
+identifiers inspired by DDC. They do not necessarily 
+represent official Dewey Decimal Classification numbers. 
+Official DDC classifications, where applicable, are
+retained separately as metadata.
+
 700–799 Arts/
 └── 793–795 Games/
     ├── 793.000 Catalog & Templates/
