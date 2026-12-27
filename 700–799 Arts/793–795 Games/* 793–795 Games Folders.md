@@ -260,6 +260,5 @@ A filename prefix may retain a more specific historical or official classificati
 - Classification metadata should preserve primary placement, secondary references, and source provenance.
 - Detailed DDC subdivisions should be verified against current official schedules.
 
-## References
+## External Articles
 - [OCLC Dewey Decimal Classification](https://www.oclc.org/en/dewey.html)
-- [Domain-papers Repository](https://github.com/Jelational Wang-tile, original repository reference](https://github.com/JDRedding/Domain-papers/blob/main/700%E2%80%93799%20Arts/793%E2%80%93795%20Games/Relational%20Wang-tile.md)
