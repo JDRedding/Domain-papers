@@ -1,6 +1,7 @@
 700–799 Arts/
 └── 793–795 Games/
-    ├── 793 Games & Amusements/
+    ├── 793.000 Catalog & Templates/
+    ├── 793.1 Games & Amusements/
     ├── 793.7 Puzzles & Mathematical Games/
     ├── 793.9 Tabletop & Role-Playing Games/
     ├── 794.1 Board & Strategy Games/
@@ -8,4 +9,4 @@
     ├── 794.8 Game Design & Mechanics/
     ├── 794.8 Game History & Analysis/
     ├── 795 Card & Chance Games/
-    └── 000 Catalog & Templates/
+    └── README
