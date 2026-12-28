@@ -6,7 +6,6 @@
 The Dewey Decimal Classification (DDC) organizes recreational works by subject and disciplinary treatment.
 
 - 793–795: Indoor games, amusements, skill games, and games of chance.
-- 796–799: Athletics, outdoor sports, aquatic and air sports, equestrian activities, and field sports.
 
 Domain-papers follows standard DDC numbering while allowing descriptive, unnumbered subfolders for specialized research. Relational analysis is treated as a method of investigation, not an independent DDC classification.
 
