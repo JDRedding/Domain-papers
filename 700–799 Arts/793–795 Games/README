@@ -1,37 +1,44 @@
 700 Arts & Recreation/
 └── 790 Recreational & Performing Arts/
-    ├── 793.000 Games Catalog & Templates
+    ├── 793.000 Games Catalog & Templates [Administrative]
     ├── 793 Indoor Games & Amusements/
-    │   ├── 793.2 Party Games/
+    │   ├── 793.2 Parties & Entertaining/
     │   ├── 793.3 Social Dancing/
-    │   ├── 793.7 Puzzles & Non-action Games/
+    │   ├── 793.7 Non-action Games & Puzzles/
     │   │   ├── 793.73 Puzzles/
     │   │   └── 793.74 Mathematical Puzzles/
     │   └── 793.9 Other Indoor Amusements/
-    │       ├── 793.92 Tabletop Battle Games/
-    │       ├── 793.93 Role-Playing & Tactical Games/
-    │       │   ├── 793.93 RPG Rules
-    │       │   ├── 793.93 Game Worlds & Campaigns
-    │       │   ├── 793.93 Wargames & Tactical Systems
-    │       │   └── 793.93 Game Equipment & Mechanics
-    │       └── 793.952 Specialized Game Materials/
+    │       ├── 793.92 Wargames/
+    │       │   └── Tabletop Battle Rules/
+    │       └── 793.93 Adventure & Fantasy Games/
+    │           ├── RPG Rules/
+    │           ├── Game Worlds & Campaigns/
+    │           ├── Character Sheets/
+    │           └── Game Equipment & Mechanics/
     │
     ├── 794 Indoor Games of Skill/
     │   ├── 794.1 Chess/
-    │   ├── 794.2 Checkers & Related Games/
+    │   ├── 794.2 Checkers/
+    │   ├── 794.4 Go/
     │   ├── 794.6 Bowling/
+    │   ├── 794.7 Table Ball Games/
     │   └── 794.8 Electronic & Computer Games/
-    │       ├── 794.8 Video Games & Franchises
-    │       ├── 794.8 Game Engines & Mechanics
-    │       ├── 794.8 Procedural Generation
-    │       ├── 794.8 Game History & Archaeology
-    │       └── 794.8 Relational Game Analysis
+    │       ├── 794.809 Historical Treatment/
+    │       ├── 794.83 Design & Production/
+    │       │   ├── Game Engines & Mechanics/
+    │       │   └── Procedural Generation/
+    │       └── 794.85 Specific Electronic Games/
+    │           ├── Video Games & Franchises/
+    │           └── Relational Game Analysis/
     │
     └── 795 Games of Chance/
         ├── 795.1 Dice Games/
-        ├── 795.3 Card Games/
-        │   ├── 795.3 Card Rules & Strategy
-        │   └── 795.3 Poker & Hand Rankings
-        ├── 795.4 Tile Games/
-        └── 795.8 Other Games of Chance/
-  
+        ├── 795.3 Numbers, Counters & Tile Games/
+        │   ├── 795.32 Dominoes/
+        │   └── 795.34 Mahjong/
+        └── 795.4 Card Games/
+            ├── Card Rules & Strategy/
+            ├── 795.41 Games of Skill/
+            │   └── 795.412 Poker/
+            ├── 795.42 Games of Chance/
+            └── 795.43 Solitaire & Patience/
