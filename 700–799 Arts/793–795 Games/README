@@ -1,5 +1,6 @@
 700 Arts & Recreation/
 └── 790 Recreational & Performing Arts/
+    ├── 
     ├── 793 Indoor Games & Amusements/
     │   ├── 793.2 Party Games/
     │   ├── 793.3 Social Dancing/
@@ -7,41 +8,30 @@
     │   │   ├── 793.73 Puzzles/
     │   │   └── 793.74 Mathematical Puzzles/
     │   └── 793.9 Other Indoor Amusements/
+    │       ├── 793.92 Tabletop Battle Games/
+    │       ├── 793.93 Role-Playing & Tactical Games/
+    │       │   ├── 793.93 RPG Rules
+    │       │   ├── 793.93 Game Worlds & Campaigns
+    │       │   ├── 793.93 Wargames & Tactical Systems
+    │       │   └── 793.93 Game Equipment & Mechanics
+    │       └── 793.952 Specialized Game Materials/
     │
     ├── 794 Indoor Games of Skill/
     │   ├── 794.1 Chess/
     │   ├── 794.2 Checkers & Related Games/
     │   ├── 794.6 Bowling/
     │   └── 794.8 Electronic & Computer Games/
+    │       ├── 794.8 Video Games & Franchises
+    │       ├── 794.8 Game Engines & Mechanics
+    │       ├── 794.8 Procedural Generation
+    │       ├── 794.8 Game History & Archaeology
+    │       └── 794.8 Relational Game Analysis
     │
-    ├── 795 Games of Chance/
-    │   ├── 795.1 Dice Games/
-    │   ├── 795.3 Card Games/
-    │   ├── 795.4 Tile Games/
-    │   └── 795.8 Other Games of Chance/
-    │
-    ├── 796 Athletic & Outdoor Sports & Games/
-    │   ├── 796.3 Ball Games/
-    │   │   ├── 796.32 Basketball/
-    │   │   ├── 796.33 Football/
-    │   │   └── 796.34 Racket Games/
-    │   ├── 796.4 Gymnastics & Weightlifting/
-    │   ├── 796.5 Outdoor Life/
-    │   ├── 796.6 Cycling/
-    │   ├── 796.8 Combat Sports/
-    │   └── 796.9 Ice & Snow Sports/
-    │
-    ├── 797 Aquatic & Air Sports/
-    │   ├── 797.1 Boating/
-    │   ├── 797.2 Swimming & Diving/
-    │   └── 797.5 Air Sports/
-    │
-    ├── 798 Equestrian Sports & Animal Racing/
-    │   ├── 798.2 Horsemanship/
-    │   ├── 798.4 Horse Racing/
-    │   └── 798.8 Other Animal Racing/
-    │
-    └── 799 Fishing, Hunting & Shooting/
-        ├── 799.1 Fishing/
-        ├── 799.2 Hunting/
-        └── 799.3 Shooting/
+    └── 795 Games of Chance/
+        ├── 795.1 Dice Games/
+        ├── 795.3 Card Games/
+        │   ├── 795.3 Card Rules & Strategy
+        │   └── 795.3 Poker & Hand Rankings
+        ├── 795.4 Tile Games/
+        └── 795.8 Other Games of Chance/
+  
