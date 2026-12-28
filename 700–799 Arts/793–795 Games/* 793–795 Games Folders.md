@@ -22,7 +22,7 @@ Domain-papers follows standard DDC numbering while allowing descriptive, unnumbe
 ```text
 700 Arts & Recreation/
 └── 790 Recreational & Performing Arts/
-    ├── 793.000 Games Catalog & Templates/ [Administrative]
+    ├── 793.000 Games Blanks & Templates/ [Administrative]
     ├── 793 Indoor Games & Amusements/
     │   ├── 793.2 Parties & Entertaining/
     │   ├── 793.3 Social Dancing/
@@ -71,7 +71,7 @@ Domain-papers follows standard DDC numbering while allowing descriptive, unnumbe
 
 Numbered folders represent DDC subject categories, subject to verification against the applicable edition. Unnumbered subfolders provide local organization without creating additional DDC numbers.
 
-The `793.000 Games Catalog & Templates` directory is an administrative convention, not an official DDC subject assignment.
+The `793.000 Games Blanks  & Templates` directory is an administrative convention, not an official DDC subject assignment.
 
 ## 793 Indoor Games & Amusements
 | DDC | Classification | Examples |
