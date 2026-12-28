@@ -129,27 +129,6 @@ General software engineering, mathematical algorithms, and theoretical research 
 | 795.42 | Card games of chance | Chance-oriented card games |
 | 795.43 | Solitaire & patience | Solitaire games |
 
-## Mathematical & Relational Game Classification
-| Subject | Alt. DDC | Classification |
-|---|---|---|
-| Wang tiles and tiling theory | 511.5 | 794.83 when applied to electronic-game design |
-| Relational Wang-tile terrain generation | 794.83 | 511.5 |
-| Rubik's Cube solving | 793.74 | 794 |
-| Cellular automata | 003.3 | 511.5 |
-| Procedural computer-game generation | 794.83 | 005, 006 |
-| Mathematical game theory | 519.3 | 794 for relevant recreational applications |
-| Computer-game engines | 794.83 | 005 |
-| Logic puzzles | 793.73 | 511.3 |
-| Historical electronic-game analysis | 794.809 | 794.85 for specific games |
-| Specific electronic-game analysis | 794.85 | 794.83 for design methods |
-| Tabletop wargame systems | 793.92 | 793.93 for adventure-game components |
-| Tabletop role-playing systems | 793.93 | 793.92 for wargame components |
-| Poker rules and strategy | 795.412 | 519 for probability analysis |
-| Card-game probability | 795.4 | 519 |
-| Dice-game probability | 795.1 | 519 |
-
-These are candidate primary classifications based on the subject of each work. Detailed catalog assignments require verification against the applicable DDC schedule.
-
 ## Types, Variables & Fundamentals
 | Symbol | Type | Definition |
 |---|---|---|
