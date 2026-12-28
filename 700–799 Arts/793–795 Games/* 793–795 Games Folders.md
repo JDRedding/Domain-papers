@@ -129,51 +129,8 @@ General software engineering, mathematical algorithms, and theoretical research 
 | 795.42 | Card games of chance | Chance-oriented card games |
 | 795.43 | Solitaire & patience | Solitaire games |
 
-### Relational & Specialized Organization
-- Relational Dice Game Analysis: Probability, sequences, and dice-game dynamics.
-- Card Rules & Strategy: Rules, tactics, and game procedures.
-- Relational Card Game Analysis: Card-game state transitions, probability, and strategic relations.
-
-## 796 Athletic & Outdoor Sports
-| DDC | Classification | Examples |
-|---|---|---|
-| 796 | Athletic & outdoor sports | Physical recreation |
-| 796.3 | Ball games | Basketball, football, baseball |
-| 796.32 | Basketball | Rules, techniques, strategy |
-| 796.33 | Football | Football codes and variants |
-| 796.34 | Racket games | Tennis, badminton |
-| 796.4 | Gymnastics & weightlifting | Gymnastics, strength sports |
-| 796.5 | Outdoor life | Hiking, camping, backpacking |
-| 796.6 | Cycling | Bicycle racing and recreation |
-| 796.8 | Combat sports | Boxing, wrestling, martial arts |
-| 796.9 | Ice & snow sports | Skiing, skating, snowboarding |
-
-## 797 Aquatic & Air Sports
-| DDC | Classification | Examples |
-|---|---|---|
-| 797 | Aquatic & air sports | Water and aerial recreation |
-| 797.1 | Boating | Sailing, rowing, canoeing |
-| 797.2 | Swimming & diving | Competitive and recreational swimming |
-| 797.5 | Air sports | Gliding, parachuting, recreational flying |
-
-## 798 Equestrian Sports & Animal Racing
-| DDC | Classification | Examples |
-|---|---|---|
-| 798 | Equestrian sports & animal racing | Horse sports, animal competition |
-| 798.2 | Horsemanship | Riding and equestrian techniques |
-| 798.4 | Horse racing | Racing methods and competitions |
-| 798.8 | Other animal racing | Animal-based racing activities |
-
-## 799 Fishing, Hunting & Shooting
-| DDC | Classification | Examples |
-|---|---|---|
-| 799 | Fishing, hunting & shooting | Field sports |
-| 799.1 | Fishing | Recreational angling |
-| 799.2 | Hunting | Game hunting and fieldcraft |
-| 799.3 | Shooting | Target shooting and marksmanship |
-
 ## Mathematical & Relational Game Classification
-| Subject | Candidate Primary DDC | Related Classification |
+| Subject | Alt. DDC | Classification |
 |---|---|---|
 | Wang tiles and tiling theory | 511.5 | 794.83 when applied to electronic-game design |
 | Relational Wang-tile terrain generation | 794.83 | 511.5 |
