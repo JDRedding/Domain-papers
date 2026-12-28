@@ -1,14 +1,14 @@
 # 793–799 Games, Sports & Recreation
-- **DDC Class 700: Arts & Recreation**
-- **Repository:** Domain-papers/700–799 Arts/793–795 Games/
+**DDC Class 700: Arts & Recreation**
+**Repository:** Domain-papers/700–799 Arts/793–795 Games/
 
 ## Introduction
-The Dewey Decimal Classification (DDC) organizes recreational activities by subject, including amusement, skill, chance, physical competition, and specialized sports.
+The Dewey Decimal Classification (DDC) organizes recreational works by their primary subject and disciplinary treatment.
 
-- 793–795: Indoor games, amusements, games of skill, and chance.
-- 796–799: Athletics, outdoor recreation, aquatic and air sports, equestrian activities, and field sports.
+- 793–795: Indoor games, amusements, skill games, and games of chance.
+- 796–799: Athletics, outdoor sports, aquatic and air sports, equestrian activities, and field sports.
 
-Domain-papers uses a modified DDC-inspired folder structure. Folder identifiers provide local organizational categories and do not necessarily correspond to official DDC subdivisions.
+Domain-papers follows standard DDC numbering. Repository folders must not redefine established Dewey classifications. Mathematical, computational, historical, and relational treatments may receive separate subject cross-references.
 
 ## Classification Structure
 ```text
@@ -27,63 +27,44 @@ Domain-papers uses a modified DDC-inspired folder structure. Folder identifiers 
 ```text
 700–799 Arts/
   793–795 Games/
-    793.000 Catalog & Templates/
-    793.1 Games & Amusements/
-    793.7 Puzzles & Mathematical Games/
-    793.9 Tabletop & Role-Playing Games/
-    794.1 Board & Strategy Games/
-    794.4 Computer & Video Games/
-    794.7 Game Design & Mechanics/
-    794.9 Game History & Analysis/
-    795.1 Card & Chance Games/
-    README
+    793 Indoor Games & Amusements/
+    794 Indoor Games of Skill/
+    795 Games of Chance/
+    README.md
+  796 Athletic & Outdoor Sports/
+  797 Aquatic & Air Sports/
+  798 Equestrian Sports & Animal Racing/
+  799 Fishing, Hunting & Shooting/
 ```
 
-## Repository Folder Definitions
-| Folder | Primary Content | Examples |
-|---|---|---|
-| 793.000 Catalog & Templates | Catalog records, reusable templates, classification documentation | Game records, tactical templates |
-| 793.1 Games & Amusements | Recreational and social games | Traditional games, amusements |
-| 793.7 Puzzles & Mathematical Games | Logic, mathematical, and mechanical puzzles | Rubik's Cube, Ten Maharajas Problem |
-| 793.9 Tabletop & Role-Playing Games | RPGs, tabletop rules, tactical simulations | D&D, Ogre, historical wargames |
-| 794.1 Board & Strategy Games | Chess, checkers, abstract strategy, board games | Chess, draughts, strategy games |
-| 794.4 Computer & Video Games | Digital games, franchises, electronic gameplay | DOOM, SimCity, Wing Commander |
-| 794.7 Game Design & Mechanics | Rules, engines, procedural systems, generative mechanics | Relational Wang tiles, StatePlay, Mortar |
-| 794.9 Game History & Analysis | Historical, archaeological, mathematical, and comparative game studies | Entombed, Galaga, Phoenix |
-| 795.1 Card & Chance Games | Card games, dice, probability, chance-based games | Poker, Penney's Game |
+More specific folders may be introduced under 793, 794, or 795 only after confirming their official DDC headings.
+
+Catalog records, templates, and classification documentation may remain in the repository README or an unnumbered administrative folder.
 
 ## 793 Indoor Games & Amusements
 | DDC | Classification | Examples |
 |---|---|---|
 | 793 | Indoor games & amusements | Recreational activities |
-| 793.2 | Party games | Social games, group amusements |
+| 793.2 | Party games | Social and group games |
 | 793.3 | Social dancing | Traditional and recreational dances |
 | 793.7 | Games not characterized by action | Puzzles, riddles, brainteasers |
-| 793.73 | Puzzles & puzzle games | Crosswords, logic puzzles |
+| 793.73 | Puzzles | Crosswords, logic puzzles |
 | 793.74 | Mathematical puzzles | Number puzzles, Rubik's Cube |
 
-### Repository Mapping
-- 793.000: Cataloging, classification, and templates.
-- 793.1: General games and amusements.
-- 793.7: Puzzles and mathematical games.
-- 793.9: Tabletop, tactical, and role-playing games.
+Additional tabletop and role-playing classifications require verification against the official DDC schedules.
 
 ## 794 Indoor Games of Skill
 | DDC | Classification | Examples |
 |---|---|---|
 | 794 | Indoor games of skill | Strategic and competitive games |
 | 794.1 | Chess | Openings, tactics, strategy |
-| 794.2 | Checkers | Draughts and variants |
+| 794.2 | Checkers and related games | Draughts and variants |
 | 794.6 | Bowling | Indoor bowling games |
-| 794.8 | Electronic & computer games | Video games, procedural systems |
+| 794.8 | Electronic & computer games | Video games and computer gameplay |
 
-### Repository Mapping
-- 794.1: Board and strategy games.
-- 794.4: Computer and video games.
-- 794.7: Game design, rules, mechanics, and procedural generation.
-- 794.9: Game history, archaeology, and analysis.
+Computer-game mechanics, procedural generation, and historical analysis may remain under 794.8 when the computer game itself is the primary subject.
 
-The 794.4, 794.7, and 794.9 identifiers are local repository categories, not asserted official DDC equivalents of their folder titles.
+General software engineering, mathematical algorithms, and historical research may require different primary classifications.
 
 ## 795 Games of Chance
 | DDC | Classification | Examples |
@@ -94,10 +75,7 @@ The 794.4, 794.7, and 794.9 identifiers are local repository categories, not ass
 | 795.4 | Tile games | Mahjong and related games |
 | 795.8 | Other games of chance | Specialized chance-based games |
 
-### Repository Mapping
-- 795.1: Card, dice, and chance-based games.
-
-The repository's 795.1 folder intentionally combines several related subjects that may have different official DDC numbers.
+Specific subdivisions must be checked before assigning permanent filename prefixes.
 
 ## 796 Athletic & Outdoor Sports
 | DDC | Classification | Examples |
@@ -138,47 +116,46 @@ The repository's 795.1 folder intentionally combines several related subjects th
 | 799.3 | Shooting | Target shooting and marksmanship |
 
 ## Mathematical & Relational Game Classification
-| Subject | Repository Folder | Mathematical or Disciplinary Cross-Reference |
+| Subject | Candidate Primary DDC | Related Classification |
 |---|---|---|
-| Wang tiles and tiling theory | 794.7 | 511.5 Combinatorics |
-| Relational Wang-tile terrain generation | 794.7 | 511.5 Combinatorics |
-| Rubik's Cube solving | 793.7 | 793.74 Mathematical puzzles |
-| Cellular automata | 794.7 | 003.3 Systems modeling |
-| Procedural game generation | 794.7 | 006 Computing |
-| Mathematical game theory | 794.1 or 794.9 | 519.3 Game theory |
-| Game engines and simulations | 794.7 | 005 Software development |
-| Logic puzzles | 793.7 | 511.3 Mathematical logic |
-| Historical video-game analysis | 794.9 | 794.8 Electronic games |
-| Tabletop role-playing systems | 793.9 | 793 Games and amusements |
-| Card probability and game strategy | 795.1 | 519 Probability and applied mathematics |
+| Wang tiles and tiling theory | 511.5 | 794.8 when applied to computer games |
+| Relational Wang-tile terrain generation | 794.8 | 511.5 |
+| Rubik's Cube solving | 793.74 | 794 |
+| Cellular automata | 003.3 | 511.5 |
+| Procedural computer-game generation | 794.8 | 005, 006 |
+| Mathematical game theory | 519.3 | 794 when applied to recreational games |
+| Computer-game engines | 794.8 | 005 |
+| Logic puzzles | 793.73 | 511.3 |
+| Historical video-game analysis | 794.8 | Historical and computational studies |
+| Tabletop role-playing systems | 793 | Specific subdivision to be verified |
+| Card probability and strategy | 795.3 | 519 |
 
-Cross-references are research and indexing aids; detailed official DDC assignments require verification.
+These are subject-based candidate classifications, not individually verified catalog assignments.
 
 ## Types, Variables & Fundamentals
 | Symbol | Type | Definition |
 |---|---|---|
-| DDC | Classification identifier | Dewey Decimal Classification number |
+| DDC | Classification identifier | Official Dewey Decimal Classification number |
 | C | Integer | Main DDC class, e.g., 700 |
 | D | Integer | DDC division, e.g., 790 |
 | S | Integer | DDC section, e.g., 794 |
-| d | Decimal suffix | Increasing classification specificity |
-| F | Repository category | Local subject folder |
+| d | Decimal suffix | More specific DDC subdivision |
 | A | Artifact | Document, game, image, model, or program |
-| P(A) | Classification function | Primary repository category of artifact A |
+| P(A) | Classification function | Primary DDC assignment of artifact A |
 | X(A) | Set of classifications | Secondary subject cross-references |
 | G | Game system | States, actions, rules, transitions, observations |
-| R | Rule set | Constraints on permitted actions and transitions |
+| R | Rule set | Constraints on actions and transitions |
 | Q | State space | Set of admissible game states |
 | U | Action set | Available player or system actions |
 | T | Transition function or kernel | State evolution |
-| O | Observation function | Observable representation of game state |
+| O | Observation function | Observable representation |
 | V | Observation space | Visible or measurable representations |
 | q_t | State | Game state at step t |
 | u_t | Action | Action applied at step t |
 | v_t | Observation | Representation observed at step t |
 
-### General Game-System Model
-Let $Q$ be the admissible state space, $U$ the action space, $R$ the rule set, $T$ the transition function, and $O$ the observation function.
+## General Game-System Model
+Let Q be the state space, U the action space, R the rule set, T the transition function, and O the observation function.
 
 $$
 G=(Q,U,R,T,O)
@@ -212,53 +189,54 @@ $$
 \sum_{q'\in Q}T(q'\mid q,u)=1
 $$
 
-The summation assumes a finite or countable state space. Continuous state spaces require an appropriate probability measure.
+The summation assumes a finite or countable state space. Continuous state spaces require a probability measure.
 
-These equations are general analytical models, not definitions supplied by DDC.
+These equations describe general game systems and are independent of DDC.
 
 ## Classification Principles
-1. **Primary subject:** Assign each artifact one principal repository folder according to its dominant subject and intended use.
-2. **Secondary subjects:** Preserve mathematical, computational, historical, and interdisciplinary cross-references.
-3. **Mathematical structure:** Distinguish the formal construction from its recreational implementation.
-4. **Game implementation:** Classify playable systems by their principal game category.
-5. **Computational systems:** Place game engines, procedural generation, and rule construction under 794.7.
-6. **Historical development:** Place historical and archaeological game studies under 794.9.
-7. **Relational construction:** Distinguish generated states, admissible transitions, and observable geometry.
-8. **Artifact integrity:** Preserve source titles, formats, provenance, and related assets.
-9. **Local classification:** Treat repository-specific folder identifiers separately from official DDC numbers.
-10. **Catalog consistency:** Maintain searchable filenames and cross-references without unnecessary duplication.
+1. **Official numbering:** Use established DDC meanings without redefining them.
+2. **Primary subject:** Assign each artifact according to its dominant subject and disciplinary treatment.
+3. **Secondary subjects:** Preserve mathematical, computational, historical, and interdisciplinary cross-references.
+4. **Mathematical structure:** Distinguish abstract theory from recreational applications.
+5. **Game implementation:** Classify playable systems by their principal subject.
+6. **Computational systems:** Distinguish computer games from general software engineering.
+7. **Historical development:** Preserve provenance, chronology, and changes in game structure.
+8. **Relational construction:** Distinguish generated states, admissible transitions, observations, and rendered geometry.
+9. **Artifact integrity:** Preserve source titles, formats, authorship, and related assets.
+10. **Verification:** Confirm detailed DDC subdivisions before renaming or relocating artifacts.
 
 ## File Naming Convention
 ```text
-<CLASSIFICATION> <TITLE>.<EXTENSION>
+<DDC> <TITLE>.<EXTENSION>
 ```
 
 Where:
-- CLASSIFICATION: Local repository identifier or verified DDC number.
+- DDC: Verified Dewey Decimal Classification number.
 - TITLE: Descriptive artifact title.
 - EXTENSION: File format, such as md, png, jpg, pdf, or ts.
 
 Examples:
 ```text
 793.74 Rubik's Cube solving0.png
-793.93 Ogre.md
-794.4 SimCity 2000 (1993).md
-794.7 Relational Wang-tile.md
-794.9 Galaga, relational.md
-795.1 Card Games - Official Rules.md
+794.1 CHESS FUNDAMENTALS.md
+794.8 SimCity 2000 (1993).md
+794.8 Relational Wang-tile.md
+794.8 Galaga, relational.md
 ```
 
-A filename prefix may retain a more specific historical or official classification than its parent folder. Such exceptions should be documented rather than silently renumbered.
+A filename's DDC prefix must represent its subject classification, not an invented local category.
 
 ## Classification Fundamentals
-- DDC organizes works by subject and disciplinary treatment.
-- Repository folders provide a practical, navigable subject taxonomy.
-- Local repository identifiers do not automatically establish official DDC equivalence.
-- Mathematical objects may support multiple applications without changing their underlying definitions.
-- Mathematical game theory, recreational games, and computational implementations are distinct classification contexts.
+- DDC is a hierarchical subject-classification system.
+- Official numbers retain their established meanings.
+- Repository folders may group works at broader verified DDC levels.
+- More specific classifications should be introduced only after verification.
+- Mathematical theory, recreational games, and computational implementations are distinct classification contexts.
+- A mathematical object may support multiple applications without changing its definition.
 - Relational game systems distinguish state, dynamics, admissibility, observation, and rendering.
-- Classification metadata should preserve primary placement, secondary references, and source provenance.
-- Detailed DDC subdivisions should be verified against current official schedules.
+- Primary classifications and secondary cross-references should remain separately recorded.
+- Classification metadata should preserve subject, provenance, and historical context.
 
-## External Articles
+## External References
 - [OCLC Dewey Decimal Classification](https://www.oclc.org/en/dewey.html)
+- [OCLC DDC 23 Summaries](https://www.oclc.org/content/dam/oclc/dewey/ddc23-summaries.pdf)
