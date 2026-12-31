@@ -1,0 +1,228 @@
+# Resistance Transformer for Transforming Direct Current into Three-Phase Current
+- 621.314 — Electrical transformers and power conversion
+
+## Identification
+*Resistance-based DC-to-three-phase AC converter*. 
+
+A variable resistance is successively connected to three phase conductors while DC source connections are periodically interchanged. The intended output is approximately sinusoidal three-phase current with reduced switching complexity and conversion losses. The symmetric resistance equivalence is verified. A conditional conventional circuit model, typed relational structure and algebraic carrier have been constructed. 
+
+### Structure Inventory
+- **Star/delta resistive network**, DC source, variable resistance, switching connections.
+- **Rotary contact arrangement**, three radial resistance elements, switching sectors, DC supply.
+- Approximately sinusoidal current waveform with marked sample ordinates.
+
+```text
+           DC SOURCE G
+               |
+        SWITCHING SYSTEM
+               |
+         VARIABLE X(t)
+               |
+       +-------+-------+
+       |       |       |
+       R       S       T
+       |       |       |
+      r_R     r_S     r_T
+       |       |       |
+       +-------n-------+
+          STAR NODE
+```
+This is a functional abstraction, not a literal switching topology.
+
+## Types, Variables, and Fundamentals
+
+### Types
+
+| Type | Definition |
+|---|---|
+| Node | Electrical connection point |
+| Branch | Connection between two nodes |
+| Conductor | Phase-current pathway |
+| Resistance | Voltage-current proportionality |
+| Source | Electrical energy supply |
+| State | Instantaneous electrical configuration |
+| Parameter | Fixed or variable model coefficient |
+| SwitchState | Discrete connection configuration |
+| Generator | Rule producing successive states |
+| Constraint | Equation or condition restricting states |
+| Relation | Typed connection between objects |
+| Path | Composable sequence of relations |
+| Invariant | Quantity or structure preserved under declared transformation |
+| Residual | Unresolved or unpreserved construction information |
+
+### Variables
+
+| Symbol | Type | Definition |
+|---|---|---|
+| $R,S,T$ | Conductors | Three phase lines |
+| $R_0$ | Resistance | Star-connected phase resistance |
+| $3R_0$ | Resistance | Equivalent delta branch resistance |
+| $X(t)$ | Resistance | Time-dependent switched resistance |
+| $G$ | Source | Direct-current supply |
+| $R$ | Resistance | Source-side resistance; distinguishes it from conductor R |
+| $n$ | Node | Common star connection |
+| $v_R,v_S,v_T$ | Voltage | Phase terminal potentials |
+| $v_n$ | Voltage | Star-node potential |
+| $i_R,i_S,i_T$ | Current | Phase currents |
+| $r_R,r_S,r_T$ | Resistance | Effective phase resistances |
+| $\chi_R,\chi_S,\chi_T$ | Binary selector | Variable-resistance phase selection |
+| $i(t)$ | Current | Waveform |
+| $t$ | Time | Temporal coordinate |
+| $J$ | Current scale | Apparent waveform amplitude notation; uncertain |
+| $K$ | Component | Rotary contact structure; exact role uncertain |
+
+### Fundamentals
+1. Kirchhoff's current law: algebraic current sum at a node is zero.
+2. Ohm's law: voltage drop equals resistance times current.
+3. Star/delta equivalence preserves terminal behavior under specified conditions.
+4. Switching changes circuit topology and effective resistance.
+5. Periodic switching can generate periodic current.
+6. Three-phase balance requires explicit phase and amplitude conditions.
+7. Approximate sinusoidal behavior does not establish exact sinusoidal output.
+8. Symbolic reconstruction does not establish empirical performance.
+9. Mathematical representations must preserve source distinctions and constraints.
+10. Generative reconstruction and reverse verification are separate operations.
+
+## Convention Model
+
+**Assumptions:** Resistive, quasistatic circuit; floating star node; one selected variable-resistance branch; no additional phase load.
+
+### Phase Currents
+
+$$
+i_k(t)=\frac{v_k(t)-v_n(t)}{r_k(t)},\qquad k\in\{R,S,T\}
+$$
+
+### Kirchhoff Current Constraint
+
+$$
+i_R+i_S+i_T=0
+$$
+
+Substitution gives:
+
+$$
+\frac{v_R-v_n}{r_R}+\frac{v_S-v_n}{r_S}+\frac{v_T-v_n}{r_T}=0
+$$
+
+Solving:
+
+$$
+v_n=\frac{v_R/r_R+v_S/r_S+v_T/r_T}{1/r_R+1/r_S+1/r_T}
+$$
+
+### Switched Resistance
+The selectors encode a single selected variable-resistance phase. Source polarity and switching chronology remain separate construction requirements.
+
+$$
+r_k(t)=R_0+\chi_k(t)X(t)
+$$
+
+$$
+\chi_k(t)\in\{0,1\}
+$$
+
+$$
+\chi_R+\chi_S+\chi_T=1
+$$
+
+### Star/Delta Equivalence
+
+For equal delta branches:
+
+$$
+R_\Delta=3R_0
+$$
+
+$$
+R_Y=\frac{R_\Delta^2}{3R_\Delta}=\frac{R_\Delta}{3}=R_0
+$$
+
+## Construction
+
+### Typed Domains
+
+```text
+Node = {R,S,T,n,p,m}
+Branch subseteq Node x Node
+State = (v_R,v_S,v_T,v_n,i_R,i_S,i_T)
+Parameter = (R_0,X,chi_R,chi_S,chi_T)
+SwitchState = (chi_R,chi_S,chi_T)
+```
+
+### Constraint Carrier
+Here $I_R$ is the polynomial ideal generated by the displayed balance equations for fixed switching parameters. Resistance positivity is retained separately from the polynomial ideal. The carrier represents the declared nodal model, not the complete switching mechanism.
+
+$$
+I_R=\langle
+r_Ri_R-v_R+v_n,\,
+r_Si_S-v_S+v_n,\,
+r_Ti_T-v_T+v_n,\,
+i_R+i_S+i_T
+\rangle
+$$
+
+Additional constraints:
+
+$$
+r_k>0,\qquad \chi_k^2-\chi_k=0
+$$
+
+$$
+\chi_R+\chi_S+\chi_T-1=0
+$$
+
+## Generative Construction
+
+### Types
+- $G=(Obj,Rel)$: Typed relational circuit construction.
+- $SID.S$: Structural and definitional relations.
+- $SID.I$: Operational interaction relations.
+- $SID.D$: Completed relational paths under declared dynamic rules.
+
+### Structure
+
+$$
+S(G)=\{R,S,T,n,p,m;\text{branch definitions and resistance constraints}\}
+$$
+
+Structural content:
+- Three phase conductors.
+- Common star node.
+- Source terminals.
+- Resistance relationships.
+- Star/delta equivalence.
+
+### Interaction
+The path completion is structural; physical current direction requires voltage and switching-state evaluation.
+
+$$
+I(G)=S(G)\cup\{\text{Ohm relations, KCL constraints, switching dependencies}\}
+$$
+
+Operational relations:
+
+$$
+v_k-v_n=r_ki_k
+$$
+
+$$
+\sum_{k\in\{R,S,T\}}i_k=0
+$$
+
+### Dynamics
+Elementary path completion is constructed; full switching-state closure and minimality remain unexplored. For declared composable paths:
+
+$$
+(R\to n)\land(n\to S)\Rightarrow(R\leadsto S)
+$$
+
+Required nesting:
+
+$$
+S(G)\subseteq I(G)\subseteq D(G)\subseteq G
+$$
+
+
+## **Sources**
+- [US2484867A](https://patents.google.com/patent/US2484867A/en)
