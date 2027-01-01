@@ -676,4 +676,88 @@ $$
 \Phi'\circ F'=T'\circ\Phi'
 $$
 
+## Appendix B. Q□ and Verified Q-Admissibility
+Q□ is the open admissibility condition; verified Q is an evaluated outcome. Neither numerical approximation nor provisional admissibility independently guarantees commutation or successful relational reconstruction.
+
+### Closure Principle
+
+1. Q□ preserves unresolved admissibility.
+2. Numerical optimization and relational verification are distinct.
+3. Forward/converse orientation does not establish algebraic inversion.
+4. Verified Q-admissibility requires explicit criteria.
+5. Commutation requires an independent sufficiency proof.
+6. Sealing occurs only after the required conditions are satisfied.
+
+### Types and Notation
+- $Q$: Quality Factor governing admissibility.
+- $\square$: Open, unresolved, or unsealed condition.
+- $Q_\square$: Quality Factor with unresolved admissibility; not a Boolean value.
+- $Q_{\mathrm{verified}}\in\{0,1\}$: Evaluated admissibility predicate.
+- $F:X\to X$: Source relational evolution.
+- $T:Y\to Y$: Projected evolution.
+- $\Phi:X\to Y$: Relational projection.
+- $C\in\{0,1\}$: Commutation predicate.
+- $r$: Reconstruction residual.
+- $\varepsilon\ge0$: Specified residual tolerance.
+
+### Fundamental Distinction
+
+Q□ represents unresolved admissibility, not acceptance or rejection.
+
+$$
+Q_\square\ne Q_{\mathrm{verified}}
+$$
+
+$$
+Q_\square\not\implies Q_{\mathrm{verified}}=1
+$$
+
+Admissibility evaluation:
+
+$$
+Q_\square\xrightarrow{\text{explicit tests}}Q_{\mathrm{verified}}
+$$
+
+Commutation:
+
+$$
+C(x,F,T,\Phi)=1\iff\Phi(F(x))=T(\Phi(x))
+$$
+
+The research hypothesis is:
+
+$$
+Q_{\mathrm{verified}}=1\stackrel{?}{\implies}C=1
+$$
+
+Verification of admissibility does not establish commutation unless the tested conditions are proven sufficient.
+
+### Numerical Approximation Versus Relational Closure
+
+Least-squares reconstruction minimizes:
+
+$$
+x^*=\arg\min_x\|Ax-b\|_2^2
+$$
+
+Residual:
+
+$$
+r=b-Ax^*
+$$
+
+A proposed numerical admissibility condition is:
+
+$$
+\|r\|_2\le\varepsilon
+$$
+
+However:
+
+$$
+\|r\|_2\le\varepsilon\not\implies C=1
+$$
+
+Residual minimization establishes approximation quality under the chosen norm, not relational reconstruction, commutation, or Q-closure.
+
 
