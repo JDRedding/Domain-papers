@@ -74,20 +74,20 @@ These variables provide optional analytical notation, not universal measurements
 
 | Symbol | Type | Definition |
 |---|---|---|
-| E_i | Event | Historical event or occurrence |
-| S_i | Source | Documentary, material, or recorded evidence |
-| A_i | Artifact | Physical or informational historical object |
-| C_i | Claim | Historical proposition requiring evaluation |
-| t_i | Time | Date or temporal position of an event |
-| Δt | Duration | Temporal separation between events |
-| x_i | Location | Spatial reference or geographical position |
-| R_ij | Relation | Defined relationship between entities |
-| P_i | Provenance | Recorded origin and transmission information |
-| Q_i | Quality | Defined evidence-quality assessment |
-| H_i | Hypothesis | Proposed historical explanation |
-| N | Count | Number of observations, sources, or events |
-| w_i | Weight | Explicitly assigned analytical weight |
-| U_i | Uncertainty | Uncertainty associated with an estimate or claim |
+| $E_i$ | Event | Historical event or occurrence |
+| $S_i$ | Source | Documentary, material, or recorded evidence |
+| $A_i$ | Artifact | Physical or informational historical object |
+| $C_i$ | Claim | Historical proposition requiring evaluation |
+| $t_i$ | Time | Date or temporal position of an event |
+| $\delta t$ | Duration (Δt) | Temporal separation between events |
+| $x_i$ | Location | Spatial reference or geographical position |
+| $R_{ij}$ | Relation | Defined relationship between entities |
+| $P_i$ | Provenance | Recorded origin and transmission information |
+| $Q_i$ | Quality | Defined evidence-quality assessment |
+| $H_i$ | Hypothesis | Proposed historical explanation |
+| $N$ | Count | Number of observations, sources, or events |
+| $w_i$ | Weight | Explicitly assigned analytical weight |
+| $U_i$ | Uncertainty | Uncertainty associated with an estimate or claim |
 
 ## Historical Research Method
 
