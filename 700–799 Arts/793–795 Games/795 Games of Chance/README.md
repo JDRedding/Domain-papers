@@ -49,7 +49,7 @@ Game or historical artifact
 
 Models are constructed from explicit rules and assumptions. Mathematical expectations are distinguished from realized outcomes, and historical claims are evaluated using their sources and context.
 
-## Core Mathematical Relationships
+## Relationships
 For a finite sample space with equally likely outcomes:
 
 $$
