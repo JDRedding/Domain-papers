@@ -79,7 +79,7 @@ These variables provide optional analytical notation, not universal measurements
 | $A_i$ | Artifact | Physical or informational historical object |
 | $C_i$ | Claim | Historical proposition requiring evaluation |
 | $t_i$ | Time | Date or temporal position of an event |
-| $\delta t$ | Duration (Δt) | Temporal separation between events |
+| $\delta t$ or (Δt)| Duration | Temporal separation between events |
 | $x_i$ | Location | Spatial reference or geographical position |
 | $R_{ij}$ | Relation | Defined relationship between entities |
 | $P_i$ | Provenance | Recorded origin and transmission information |
