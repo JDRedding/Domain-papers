@@ -76,22 +76,22 @@ These variables provide optional analytical notation, not universal measurements
 |---|---|---|
 | $x_i$ | Small thing_instance | Lesser concept reference instance relation |
 | $X_i$ | Large thing_instance | Greater concept reference instance relation |
-| $E_i$ | Event | Historical event or occurrence |
-| $D_i$ | Documentary | Source, material, or recorded evidence |
-| $A_i$ | Artifact | Physical or informational historical object |
-| $S_i$ | Structure | Structural informational object |
-| $I_i$ | Interaction | Interaction informational  object |
+| $E_i$ | Event | Historical event or occurrence instance |
+| $D_i$ | Documentary | Source, material, or recorded evidence instance |
+| $A_i$ | Artifact | Physical or informational historical object instance |
+| $S_i$ | Structure | Structural informational object instance |
+| $I_i$ | Interaction | Interaction informational object instance |
 | $D_i$ | Dynamic | Dynamical informational object |
-| $C_i$ | Claim | Historical proposition requiring evaluation |
-| $t_i$ | Time | Date or temporal position of an event |
-| $\Delta t$| Duration | Temporal separation between events |
-| $R_{ij}$ | Relation | Defined relationship between entities |
-| $P_i$ | Provenance | Recorded origin and transmission information |
-| $Q_i$ | Quality | Defined evidence-quality assessment |
-| $H_i$ | Hypothesis | Proposed historical explanation |
-| $N$ | Count | Number of observations, sources, or events |
-| $w_i$ | Weight | Explicitly assigned analytical weight |
-| $U_i$ | Uncertainty | Uncertainty associated with an estimate or claim |
+| $C_i$ | Claim | Historical proposition instance requiring evaluation |
+| $t_i$ | Time | Date instance or temporal position of an event |
+| $\Delta t$| Duration | Temporal instance separation between events |
+| $R_{ij}$ | Relation | Defined instance relationship between entities |
+| $P_i$ | Provenance | Recorded origin instance and transmission information |
+| $Q_i$ | Quality | Defined evidence-quality assessment instance |
+| $H_i$ | Hypothesis | Proposed historical explanation instance |
+| $N$ | Count | Number of observation instances, source instances, or event instances |
+| $w_i$ | Weight | Explicitly assigned analytical weight instance|
+| $U_i$ | Uncertainty | Uncertainty associated with an estimate or claim instance |
 
 ## Historical Research Method
 
