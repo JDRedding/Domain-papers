@@ -1,4 +1,8 @@
 # Mathematics, Physics, and Generative Reconstruction
+- 501 — Philosophy and Theory of Science
+- 511 — General principles of mathematics
+- 530 — Physics, if developed primarily as a physical theory
+
 Mathematics should make its constructions, assumptions, generative relationships, reconstruction paths, and physical correspondence independently inspectable. Mathematical consistency alone does not establish physical existence, and explanatory progress requires more than classification or proof.
 
 ## Introduction
