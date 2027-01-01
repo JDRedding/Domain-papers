@@ -8,11 +8,11 @@ Games of chance are systems in which random events substantially influence outco
 ```text
 795 Games of Chance/
  ├── 795.1 Dice Games/
- │   └── Relational Dice Game Analysis/
+ │    └── Relational Dice Game Analysis/
  ├── 795.3 Numbers, Counters & Tile (NCT) Games/
- │   ├── 795.32 Dominoes/
- │   ├── 795.34 Mahjong/
- │   └── Relational NCT Game Analysis/
+ │    ├── 795.32 Dominoes/
+ │    ├── 795.34 Mahjong/
+ │    └── Relational NCT Game Analysis/
  └── 795.4 Card Games/
       ├── Card Rules & Strategy/
       ├── 795.41 Games of Skill/
