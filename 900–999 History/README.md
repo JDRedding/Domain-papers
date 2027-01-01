@@ -304,10 +304,10 @@ The appendix extends the main historical Types and Variables table without redef
 - $G_n$: Relational structure at generative iteration $n$.
 - $K$: Declared assumptions, domains, and constraints.
 - $F$: Typed generative or transformation rule.
-- $\operatorname{Inv}$: Invariant extraction or evaluation function.
-- $\operatorname{Proj}$: Projection or representation function.
-- $\operatorname{Hist}$: Construction and transmission history.
-- $\operatorname{Rec}$: Reverse-reconstruction procedure.
+- ${Inv}$: Invariant extraction or evaluation function.
+- ${Proj}$: Projection or representation function.
+- ${Hist}$: Construction and transmission history.
+- ${Rec}$: Reverse-reconstruction procedure.
 - $\widehat{G}$: Reconstructed relational structure.
 - $\widehat{A}_i$: Reconstructed historical artifact instance.
 - $d_G$: Declared structural difference measure.
@@ -364,7 +364,7 @@ The generator $F$ constructs a subsequent relational state from the current stat
 **3. Invariant preservation:**
 
 $$
-\operatorname{Inv}(F(G;K))=\operatorname{Inv}(G)
+{Inv}(F(G;K))={Inv}(G)
 $$
 
 This equality is conditional on the specified invariant, generator, admissible domain, and constraints. Not every generative transformation preserves every invariant.
@@ -372,7 +372,7 @@ This equality is conditional on the specified invariant, generator, admissible d
 **4. Projection:**
 
 $$
-\operatorname{Proj}:G\rightarrow\operatorname{Proj}(G)
+{Proj}:G\rightarrow{Proj}(G)
 $$
 
 A projection produces a representation of the relational structure. It may preserve selected properties while discarding other information.
@@ -380,7 +380,7 @@ A projection produces a representation of the relational structure. It may prese
 **5. Reverse reconstruction:**
 
 $$
-\widehat{G}=\operatorname{Rec}(\operatorname{Proj}(G),K,\operatorname{Hist})
+\widehat{G}={Rec}({Proj}(G),K,{Hist})
 $$
 
 Reconstruction depends on the projected representation, declared constraints, and available construction history.
@@ -416,7 +416,7 @@ The difference measure must be explicitly defined. Structural equivalence, isomo
 **8. Historical artifact reconstruction:**
 
 $$
-\widehat{A}_i=\operatorname{Rec}(\operatorname{Proj}(A_i),K,\operatorname{Hist})
+\widehat{A}_i={Rec}({Proj}(A_i),K,{Hist})
 $$
 
 **Artifact reconstruction target:**
