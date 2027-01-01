@@ -52,22 +52,22 @@ The relative contribution of each factor depends on the game's mechanics and con
 - Team Trivia: Knowledge recall, communication, collective reasoning.
 
 ## Variables and Types
-- N: Player count [integer]
-- K: Team count [integer]
-- R: Number of rounds [integer]
-- D: Round duration [s]
-- T: Total play duration [min]
-- S: Available space [m²]
-- M: Materials and equipment [set]
-- A: Player age or age range [years]
-- C: Cognitive difficulty [ordinal]
-- F: Physical difficulty [ordinal]
-- E: Physical exertion [ordinal]
-- Q: Task accuracy [0,1]
-- V: Performance speed [tasks/s]
-- P: Score [points]
-- W: Win condition [predicate]
-- H: Safety constraints [set]
+- $N$: Player count [integer]
+- $K$: Team count [integer]
+- $R$: Number of rounds [integer]
+- $D$: Round duration [s]
+- $T$: Total play duration [min]
+- $S$: Available space [m²]
+- $M$: Materials and equipment [set]
+- $A$: Player age or age range [years]
+- $C$: Cognitive difficulty [ordinal]
+- $F$: Physical difficulty [ordinal]
+- $E$: Physical exertion [ordinal]
+- $Q$: Task accuracy [0,1]
+- $V$: Performance speed [tasks/s]
+- $P$: Score [points]
+- $W$: Win condition [predicate]
+- $H$: Safety constraints [set]
 
 ## Core Fundamentals
 - Skill: Performance influenced by learned ability, practice, and decision-making.
