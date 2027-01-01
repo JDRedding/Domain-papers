@@ -270,8 +270,8 @@ The Mathematical Archaeology Protocol provides an artifact-first method for iden
 
 ### Types and Notation
 - `A`: Historical artifact or source.
-- `S`: Source evidence and provenance.
-- `O`: Objects, entities, and primitives.
+- `O`: Objects primitives.
+- `E`: Entity primitives.
 - `R`: Typed relations among objects.
 - `G = (O,R)`: Relational structure.
 - `K`: Assumptions, domains, and constraints.
