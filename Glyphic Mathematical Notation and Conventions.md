@@ -134,7 +134,7 @@ The same glyph may appear in other mathematical literature with different meanin
 
 Such external usage does not invalidate the present convention.
 
-## . Reconstructibility
+## Reconstructibility
 
 Every abbreviated mathematical expression should be reconstructible from:
 
