@@ -80,7 +80,7 @@ These variables provide optional analytical notation, not universal measurements
 | $C_i$ | Claim | Historical proposition requiring evaluation |
 | $t_i$ | Time | Date or temporal position of an event |
 | $\Delta t$| Duration | Temporal separation between events |
-| $x_i$ | Location | Concept reference or object relation |
+| $x_i$ | Thing | Concept reference or object relation |
 | $R_{ij}$ | Relation | Defined relationship between entities |
 | $P_i$ | Provenance | Recorded origin and transmission information |
 | $Q_i$ | Quality | Defined evidence-quality assessment |
