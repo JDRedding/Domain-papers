@@ -77,7 +77,7 @@ These variables provide optional analytical notation, not universal measurements
 | $X_i$ | Large entity | Greater concept reference instance relation ( ${Entity}_{instance}$ ) |
 | $x_i$ | Small entity | Lesser concept reference instance relation ( ${entity}_{instance}$ ) |
 | $E_i$ | Event | Historical event or occurrence instance |
-| $D_i$ | Documentary | Source, material, or recorded evidence instance |
+| $M_i$ | Documentary | Source material or recorded evidence instance |
 | $A_i$ | Artifact | Physical or informational historical object instance |
 | $S_i$ | Structure | Structural informational object instance |
 | $I_i$ | Interaction | Interaction informational object instance |
