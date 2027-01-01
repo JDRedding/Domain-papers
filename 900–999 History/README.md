@@ -74,10 +74,11 @@ These variables provide optional analytical notation, not universal measurements
 
 | Symbol | Type | Definition |
 |---|---|---|
+| $x_i$ | Small thing_instance | Lesser concept reference instance relation |
+| $X_i$ | Large thing_instance | Greater concept reference instance relation |
 | $E_i$ | Event | Historical event or occurrence |
 | $D_i$ | Documentary | Source, material, or recorded evidence |
 | $A_i$ | Artifact | Physical or informational historical object |
-| $x_i$ | Thing_instance | Concept reference or object relation |
 | $S_i$ | Structure | Structural informational object |
 | $I_i$ | Interaction | Interaction informational  object |
 | $D_i$ | Dynamic | Dynamical informational object |
