@@ -29,7 +29,7 @@ where $Q_{\mathrm{fiber}}$ enforces fiber preservation and $Q_{\mathrm{compatibl
 
 This guarantees commutation but does not establish independence from the commutation condition.
 
-The unresolved RDG-MFE-Q question is whether independently generated SID/PED constraints provide these sufficient conditions without directly encoding the desired equality.
+The unresolved question is whether independently generated SID/PED constraints provide these sufficient conditions without directly encoding the desired equality.
 
 ## 1. Problem
 
@@ -324,9 +324,9 @@ $$
 \forall n\ge0,\quad\Phi(F^n(x))=T^n(\Phi(x))
 $$
 
-## 10. RDG-MFE-Q Interpretation
+## 10. Interpretation
 
-Within the proposed RDG-MFE-Q framework:
+Within the proposed framework:
 
 - RDG: Relational geometry and structural evolution.
 - SID: Structural decomposition and relational invariants.
@@ -401,7 +401,7 @@ Fiber preservation is necessary for global commutation and sufficient for constr
 
 For a prescribed projected evolution T, compatibility with that induced evolution is additionally necessary and sufficient.
 
-The unresolved RDG-MFE-Q problem is whether independently generated relational admissibility constraints guarantee these conditions without defining Q through the desired commutation equality.
+The unresolved problem is whether independently generated relational admissibility constraints guarantee these conditions without defining Q through the desired commutation equality.
 
 Established:
 
