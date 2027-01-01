@@ -74,8 +74,8 @@ These variables provide optional analytical notation, not universal measurements
 
 | Symbol | Type | Definition |
 |---|---|---|
-| $X_i$ | Large thing | Greater concept reference instance relation ( ${Thing}_{instance}$ ) |
-| $x_i$ | Small thing | Lesser concept reference instance relation ( ${thing}_{instance}$ ) |
+| $X_i$ | Large entity | Greater concept reference instance relation ( ${Entity}_{instance}$ ) |
+| $x_i$ | Small entity | Lesser concept reference instance relation ( ${entity}_{instance}$ ) |
 | $E_i$ | Event | Historical event or occurrence instance |
 | $D_i$ | Documentary | Source, material, or recorded evidence instance |
 | $A_i$ | Artifact | Physical or informational historical object instance |
@@ -85,7 +85,7 @@ These variables provide optional analytical notation, not universal measurements
 | $C_i$ | Claim | Historical proposition instance requiring evaluation |
 | $t_i$ | Time | Date instance or temporal position of an event |
 | $\Delta t$| Duration | Temporal instance separation between events |
-| $R_{ij}$ | Relation | Defined instance relationship between entities |
+| $R_{ij}$ | Relation | Defined instance relationship ( ${entity}_{i}, {entity}_{j}$ ) |
 | $P_i$ | Provenance | Recorded origin instance and transmission information |
 | $Q_i$ | Quality | Defined evidence-quality assessment instance |
 | $H_i$ | Hypothesis | Proposed historical explanation instance |
