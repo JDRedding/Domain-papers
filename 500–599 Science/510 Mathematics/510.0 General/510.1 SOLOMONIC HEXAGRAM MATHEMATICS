@@ -1,588 +1,391 @@
-SOLOMONIC HEXAGRAM MATHEMATICS
-MASTER NOTATION AND MATHEMATICAL REFERENCE
-Version 1.0
-Proposed Modern Formalism
-510.1 — General and philosophical foundations of mathematics.
+# Solomonic Hexagram Mathematics
+## Master Notation and Mathematical Reference
+**Version:** 1.0  
+**Type:** Proposed Modern Formalism  
+**DDC:** 510.1 — General and Philosophical Foundations of Mathematics
 
-==================================================
-I. FOUNDATIONAL NOTATION
-==================================================
+Solomonic Hexagram Mathematics is a proposed modern classification formalism for extracting, organizing, and comparing mathematical relationships associated with Solomonic textual and symbolic artifacts.
 
-GENERAL FORM
+The temple dimensions provide the primary numerical artifact. Their normalized proportions generate exact geometric, harmonic, and number-theoretic relationships. Modular arithmetic supplies a separate general mathematical comparison, while hexagram geometry supplies a distinct structural artifact.
 
-✡[Artifact]_<Relationship>^<Field>
+The formalism preserves three independent levels:
 
-READING ORDER
+1. **Historical artifact:** What the source actually records.
+2. **Mathematical derivation:** What follows rigorously from the recorded quantities and stated assumptions.
+3. **Comparative interpretation:** What numerical or structural correspondences may suggest, without treating them as evidence of historical intention.
 
-1. ✡               Solomonic mathematical family
-2. [Artifact]      Artifact or mathematical construct
-3. ^Field          Mathematical field or domain
-4. _Relationship   Specific mathematical relationship
+The classification system is extensible, while source provenance, mathematical validity, and historical interpretation remain distinct.
 
-The superscript is read before the subscript.
-
-Example:
-
-✡[Temple]_Ratio^Geometry
-
-Read as:
-
-Solomonic Temple Geometry Ratio
-
-NOTATIONAL PRINCIPLE
-
-The artifact is identified before its mathematical
-classification.
-
-The mathematical field is identified before the
-specific relationship.
-
-The source citation remains independent of the
-mathematical notation.
-
-==================================================
-II. SOURCE ARTIFACT
-==================================================
-
-ARTIFACT
-
-Temple.Dimensions
-
-PRIMARY TEXTUAL SOURCE
-
-1 Kings 6:2
-
-RECORDED DIMENSIONS
-
-L = 60 cubits
-W = 20 cubits
-H = 30 cubits
-
-L = Length
-W = Width
-H = Height
-
-NORMALIZED DIMENSIONS
-
-L:W:H = 60:20:30 = 6:2:3
-
-SCALE PARAMETER
-
-k = 10 cubits
-
-(L,W,H) = k(6,2,3)
-
-==================================================
-III. GEOMETRY
-==================================================
-
-1. ARCHITECTURAL PROPORTION
-
-✡[Temple.Dimensions]_Ratio^Geometry = 6:2:3
-
-2. LENGTH-TO-WIDTH
-
-✡[Temple.Dimensions]_LW^Geometry
-    = L/W
-    = 60/20
-    = 3
-
-3. HEIGHT-TO-WIDTH
-
-✡[Temple.Dimensions]_HW^Geometry
-    = H/W
-    = 30/20
-    = 3/2
-
-4. LENGTH-TO-HEIGHT
-
-✡[Temple.Dimensions]_LH^Geometry
-    = L/H
-    = 60/30
-    = 2
-
-5. RELATIONAL IDENTITY
-
-L/W = (L/H)(H/W)
-
-3 = 2(3/2)
-
-6. DIMENSIONAL RECONSTRUCTION
-
-L = 6k
-W = 2k
-H = 3k
-
-7. NORMALIZED RECTANGULAR VOLUME
-
-V_0 = 6(2)(3) = 36
-
-8. NORMALIZED RECTANGULAR SURFACE AREA
-
-A_0 = 2(6*2 + 6*3 + 2*3)
-
-A_0 = 72
-
-For the normalized cuboid:
-
-A_0 = 2V_0
-
-This equality applies numerically to the
-unit-scale cuboid, not as a dimensionally
-valid equality between physical area and volume.
-
-==================================================
-IV. HARMONIC MATHEMATICS
-==================================================
-
-1. HARMONIC MEAN
-
-HM(a,b) = 2ab/(a+b)
-
-✡[Temple.Dimensions]_Mean^Harmonics
-    = HM(L,W)
-    = 2LW/(L+W)
-    = 30
-
-Therefore:
-
-H = HM(L,W)
-
-2. NORMALIZED HARMONIC MEAN
-
-HM(2,6) = 2(2)(6)/(2+6) = 3
-
-3. HARMONIC PROGRESSION
-
-✡[Temple.Dimensions]_HP^Harmonics
-    = (W,H,L)
-    = (20,30,60)
-
-Normalized:
-
-(2,3,6)
-
-4. RECIPROCAL PROGRESSION
-
-1/W - 1/H = 1/H - 1/L
-
-1/20 - 1/30 = 1/30 - 1/60
-
-1/60 = 1/60
-
-5. HARMONIC CLOSURE
-
-2/H = 1/W + 1/L
-
-==================================================
-V. NUMBER THEORY
-==================================================
-
-1. PRIME FACTORIZATION
-
-✡[Temple.Dimensions]_PF^NumberTheory
-    = 6
-    = 2 * 3
-
-2. MULTIPLICATIVE RELATIONSHIP
-
-✡[Temple.Dimensions]_Product^NumberTheory(2,3)
-    = 6
-
-3. PERFECT NUMBER
-
-✡[Temple.Dimensions]_Perfect^NumberTheory
-    = 6
-
-Proper divisors:
-
-1 + 2 + 3 = 6
-
-4. FACTORIAL RELATIONSHIP
-
-✡[Temple.Dimensions]_Factorial^NumberTheory
-    = 3!
-    = 6
-
-5. TRIANGULAR NUMBER
-
-✡[Temple.Dimensions]_Triangular^NumberTheory
-    = 1 + 2 + 3
-    = 6
-
-6. RECIPROCAL UNITY
-
-✡[Temple.Dimensions]_Reciprocal^NumberTheory
-    = 1/6 + 1/3 + 1/2
-    = 1
-
-7. EGYPTIAN FRACTION IDENTITY
-
-✡[Temple.Dimensions]_EgyptianFraction^NumberTheory
-    = 1/2
-    = 1/3 + 1/6
-
-==================================================
-VI. MODULAR ARITHMETIC
-==================================================
-
-1. MODULAR RESIDUES
-
-✡[Temple.Dimensions]_Residue^ModularArithmetic(n)
-    = n mod 6
-
-Residue classes:
-
-{0,1,2,3,4,5}
-
-2. PRIME RESIDUE CONDITION
-
-For prime p > 3:
-
-✡[Temple.Dimensions]_Prime^ModularArithmetic(p)
-    = p mod 6 in {1,5}
-
-Equivalent condition:
-
-p = 6n +/- 1
-
-where n is an integer.
-
-This is necessary but not sufficient for primality.
-
-==================================================
-VII. HEXAGRAM GEOMETRY
-==================================================
-
-1. REGULAR HEXAGRAM
-
-Two overlapping equilateral triangles.
-
-2. GEOMETRIC COUNTS
-
-Constituent triangles = 2
-Sides per triangle = 3
-Outer points = 6
-
-3. STRUCTURAL CORRESPONDENCE
-
-6 = 2 * 3
-
-4. ANGULAR RELATIONSHIP
-
-theta = 60 degrees = pi/3 radians
-
-6theta = 360 degrees = 2pi
-
-5. STAR POLYGON NOTATION
-
-{6/2}
-
-This identifies the regular hexagram as a
-star polygon construction.
-
-It is distinct from the architectural
-dimension ratio 6:2:3.
-
-==================================================
-VIII. UNIFIED CLASSIFICATION INDEX
-==================================================
-
-GEOMETRY
-
-✡[Temple.Dimensions]_Ratio^Geometry
-✡[Temple.Dimensions]_LW^Geometry
-✡[Temple.Dimensions]_HW^Geometry
-✡[Temple.Dimensions]_LH^Geometry
-
-HARMONICS
-
-✡[Temple.Dimensions]_Mean^Harmonics
-✡[Temple.Dimensions]_HP^Harmonics
-
-NUMBER THEORY
-
-✡[Temple.Dimensions]_PF^NumberTheory
-✡[Temple.Dimensions]_Product^NumberTheory
-✡[Temple.Dimensions]_Perfect^NumberTheory
-✡[Temple.Dimensions]_Factorial^NumberTheory
-✡[Temple.Dimensions]_Triangular^NumberTheory
-✡[Temple.Dimensions]_Reciprocal^NumberTheory
-✡[Temple.Dimensions]_EgyptianFraction^NumberTheory
-
-MODULAR ARITHMETIC
-
-✡[Temple.Dimensions]_Residue^ModularArithmetic
-✡[Temple.Dimensions]_Prime^ModularArithmetic
-
-==================================================
-IX. SOURCE AND ATTRIBUTION
-==================================================
-
-SOURCE ARTIFACT
-
-Temple.Dimensions
-
-PRIMARY TEXTUAL REFERENCE
-
-1 Kings 6:2
-
-TEXTUAL MEASUREMENTS
-
-60 x 20 x 30 cubits
-
-MATHEMATICAL EXTRACTION
-
-6:2:3
-
-SYMBOLIC IDENTIFIER
-
-✡ = Hexagram
-
-HISTORICAL STATUS
-
-The hexagram is associated with Solomon
-through later symbolic traditions.
-
-Its use as the identifying mathematical
-glyph is a proposed modern convention.
-
-No claim is made that the notation was
-used by Solomon or the temple builders.
-
-==================================================
-X. MATHEMATICAL STATUS
-==================================================
-
-1. The biblical dimensions constitute the
-   source data.
-
-2. The architectural ratios follow directly
-   from the source measurements.
-
-3. The harmonic relationships are exact
-   mathematical consequences.
-
-4. The number-theoretic properties are
-   properties of the normalized integers.
-
-5. The modular relationships are general
-   mathematical properties of modulus 6.
-
-6. The hexagram geometry is a separate
-   geometric artifact used for comparison.
-
-7. Numerical correspondence does not
-   independently establish historical
-   transmission or design intention.
-
-8. The notation is intended to accommodate
-   additional Solomonic mathematical artifacts.
-
-==================================================
-XI. EXTENSIBILITY
-==================================================
-
-GENERAL FORM
-
-✡[Artifact.Construct]_<Relationship>^<Field>
-
-EXISTING ARTIFACT
-
-✡[Temple.Dimensions]_Ratio^Geometry
-
-FUTURE ARTIFACTS
-
-✡[Artifact2.Construct]_Relation^Field
-
-✡[Artifact3.Construct]_Relation^Field
-
-Each artifact receives an independent
-source record and mathematical analysis.
-
-The classification system remains unchanged.
-
-==================================================
-XII. CORE MATHEMATICAL IDENTITIES
-==================================================
-
-L:W:H = 6:2:3
-
-L/W = 3
-
-H/W = 3/2
-
-L/H = 2
-
-L/W = (L/H)(H/W)
-
-H = 2LW/(L+W)
-
-6 = 2 * 3
-
-6 = 1 + 2 + 3
-
-6 = 3!
-
-1/6 + 1/3 + 1/2 = 1
-
-1/2 = 1/3 + 1/6
-
-p > 3 prime => p mod 6 in {1,5}
-
-Hexagram star polygon = {6/2}
-
-==================================================
-END OF MASTER REFERENCE
-==================================================
-
-==================================================
-APPENDIX
-==================================================
-
-## Solomonic Glyph Assignment
-
-The hexagram is assigned as the identifying glyph for the Solomonic mathematical family.
-
-$$
-\text{✡} \coloneqq \text{Solomonic Mathematical Family}
-$$
-
-Unicode:
-
-```text
-✡ = U+2721
-```
-
-The hexagram is historically associated with Solomon through later symbolic traditions.
-
-Its adoption here does not imply that Solomon or the biblical authors employed the hexagram as mathematical notation.
-
-## Artifact Identification
-
-Square brackets identify the artifact or construct being examined.
+## Foundational Notation
 
 General form:
 
-```text
-Glyph[Artifact]
-```
+`✡[Artifact.Construct]_<Relationship>^<Field>`
 
-Examples:
+- `✡`: Solomonic mathematical family; Unicode U+2721.
+- `Artifact`: Historical or mathematical object under examination.
+- `Construct`: Specific component of the artifact.
+- `Field`: Mathematical domain, expressed as a superscript.
+- `Relationship`: Mathematical property or operation, expressed as a subscript.
+- `:=` or `≔`: Defined as.
+- `=`: Mathematical equality.
+- `^`: Superscript marker in plain-text notation.
+- `_`: Subscript marker in plain-text notation.
 
-```text
-✡[Temple]
-✡[Temple.Dimensions]
-✡[Temple.Pillars]
-✡[Temple.Furnishings]
-```
-
-The period separates an artifact identifier from a more specific component.
-
-These identifiers are descriptive labels, not claims about historical terminology.
-
-## Classification
-
-Superscripts identify mathematical fields.
-
-Subscripts identify relationships within those fields.
-
-Examples:
-
-```text
-✡[Temple.Dimensions]_Ratio^Geometry
-
-✡[Temple.Dimensions]_Mean^Harmonics
-
-✡[Temple.Dimensions]_PF^NumberTheory
-
-✡[Temple.Dimensions]_Residue^ModularArithmetic
-```
-
-These expressions are read as:
-
-```text
-Solomonic Temple Dimensions Geometry Ratio
-
-Solomonic Temple Dimensions Harmonics Mean
-
-Solomonic Temple Dimensions Number Theory
-Prime Factorization
-
-Solomonic Temple Dimensions Modular Arithmetic
-Residue
-```
-
-## Local Abbreviation
-
-A complete identifier may be abbreviated after its scope has been declared.
-
-The definitional operator is:
-
-$$
-\coloneqq
-$$
-
-Meaning:
-
-```text
-:=  Is defined as
-```
+Reading order: Glyph → Artifact → Field → Relationship. The superscript is read before the subscript, although the subscript is written first.
 
 Example:
 
+`✡[Temple.Dimensions]_Ratio^Geometry`
+
+Read as: Solomonic Temple Dimensions Geometry Ratio.
+
+Principles:
+1. Identify the artifact before its mathematical classification.
+2. Identify the field before its specific relationship.
+3. Maintain source attribution independently of mathematical notation.
+4. Treat the glyph as a modern identifier, not historical mathematical notation.
+5. Declare local abbreviations before use; redefine them when scope changes.
+
+### Local Abbreviation
+
 $$
-\text{✡}_{R}^{G}
-\coloneqq
+\text{✡}_{R}^{G}\coloneqq
 \text{✡}[\mathrm{Temple.Dimensions}]_{\mathrm{Ratio}}^{\mathrm{Geometry}}
 $$
 
-Where:
+Where `R = Ratio` and `G = Geometry`.
 
-```text
-R = Ratio
-G = Geometry
-```
-
-Subsequent expressions may use:
+Within the declared scope:
 
 $$
 \text{✡}_{R}^{G}=6:2:3
 $$
 
-The abbreviated expression inherits its artifact context from the declared local scope.
+## Source Artifact and Variables
 
-An abbreviation must be redefined when its scope changes.
+**Artifact:** `Temple.Dimensions`  
+**Primary textual source:** 1 Kings 6:2  
+**Source measurements:** 60 × 20 × 30 cubits.
 
-## Source Attribution
+| Symbol | Type | Definition | Value |
+|---|---|---|---|
+| `L` | Positive length | Temple length | 60 cubits |
+| `W` | Positive length | Temple width | 20 cubits |
+| `H` | Positive length | Temple height | 30 cubits |
+| `k` | Positive length | Normalization scale | 10 cubits |
+| `l,w,h` | Positive reals | Dimensionless normalized dimensions | 6,2,3 |
+| `V` | Volume | Rectangular-prism volume | `LWH` |
+| `A` | Area | Rectangular-prism surface area | `2(LW+LH+WH)` |
+| `V_0` | Dimensionless | Normalized volume | 36 |
+| `A_0` | Dimensionless | Normalized surface-area coefficient | 72 |
+| `a,b` | Positive reals | Harmonic-mean arguments | Variable |
+| `HM` | Function | Harmonic mean | `2ab/(a+b)` |
+| `m` | Positive integer | Modulus | 6 |
+| `n` | Integer | Modular quotient parameter | Variable |
+| `p` | Prime integer | Prime under examination | `p>3` |
+| `r` | Integer | Modular residue | `0,...,5` |
+| `θ` | Angle | Equilateral-triangle interior angle | `π/3` |
 
-Mathematical notation and source attribution are maintained separately.
+Dimensional normalization:
 
-For the present study:
+$$
+(L,W,H)=k(l,w,h)=k(6,2,3)
+$$
+
+$$
+k=10\ \mathrm{cubits},\qquad L:W:H=6:2:3
+$$
+
+The normalized triple is dimensionless. Ratios do not determine absolute scale without `k`.
+
+## Geometric Relationships
+
+### Architectural Proportions
+
+$$
+\text{✡}[\mathrm{Temple.Dimensions}]_{\mathrm{Ratio}}^{\mathrm{Geometry}}=6:2:3
+$$
+
+$$
+\frac{L}{W}=\frac{60}{20}=3
+$$
+
+$$
+\frac{H}{W}=\frac{30}{20}=\frac32
+$$
+
+$$
+\frac{L}{H}=\frac{60}{30}=2
+$$
+
+Relational identity:
+
+$$
+\frac{L}{W}=\frac{L}{H}\frac{H}{W}
+=2\left(\frac32\right)=3
+$$
+
+Dimensional reconstruction:
+
+$$
+L=6k,\qquad W=2k,\qquad H=3k
+$$
+
+### Rectangular-Prism Model
+
+Assuming the dimensions describe an ideal rectangular prism:
+
+$$
+V=LWH=36k^3=36{,}000\ \mathrm{cubits}^3
+$$
+
+$$
+A=2(LW+LH+WH)=72k^2=7{,}200\ \mathrm{cubits}^2
+$$
+
+Normalized coefficients:
+
+$$
+V_0=lwh=6(2)(3)=36
+$$
+
+$$
+A_0=2(lw+lh+wh)=2(12+18+6)=72
+$$
+
+Therefore:
+
+$$
+A_0=2V_0
+$$
+
+This is a numerical equality of dimensionless coefficients for the chosen normalization, not a physical equality between area and volume.
+
+## Harmonic Mathematics
+
+### Harmonic Mean
+
+For `a,b>0`:
+
+$$
+HM(a,b)=\frac{2ab}{a+b}
+$$
+
+Temple relationship:
+
+$$
+\text{✡}[\mathrm{Temple.Dimensions}]_{\mathrm{Mean}}^{\mathrm{Harmonics}}=HM(L,W)
+$$
+
+$$
+HM(60,20)=\frac{2(60)(20)}{60+20}=30
+$$
+
+Hence:
+
+$$
+H=HM(L,W)=\frac{2LW}{L+W}
+$$
+
+Normalized:
+
+$$
+HM(6,2)=\frac{2(6)(2)}{6+2}=3
+$$
+
+### Harmonic Progression
+
+$$
+\text{✡}[\mathrm{Temple.Dimensions}]_{\mathrm{HP}}^{\mathrm{Harmonics}}=(W,H,L)
+$$
+
+$$
+(W,H,L)=(20,30,60)\sim(2,3,6)
+$$
+
+A harmonic progression is a sequence whose reciprocals form an arithmetic progression.
+
+$$
+\frac1W-\frac1H=\frac1H-\frac1L
+$$
+
+$$
+\frac1{20}-\frac1{30}=\frac1{30}-\frac1{60}=\frac1{60}
+$$
+
+Harmonic closure:
+
+$$
+\frac2H=\frac1W+\frac1L
+$$
+
+This is algebraically equivalent to the harmonic-mean identity.
+
+## Number Theory
+
+The following identities concern the normalized integer `6`, not the original dimensions as physical quantities.
+
+### Prime Factorization and Multiplication
+
+$$
+\text{✡}[\mathrm{Temple.Dimensions}]_{\mathrm{PF}}^{\mathrm{NumberTheory}}=6=2\cdot3
+$$
+
+$$
+\text{✡}[\mathrm{Temple.Dimensions}]_{\mathrm{Product}}^{\mathrm{NumberTheory}}(2,3)=6
+$$
+
+### Perfect Number
+
+A positive integer is perfect when the sum of its proper positive divisors equals itself.
+
+$$
+\operatorname{Div}^{*}(6)=\{1,2,3\}
+$$
+
+$$
+\text{✡}[\mathrm{Temple.Dimensions}]_{\mathrm{Perfect}}^{\mathrm{NumberTheory}}=1+2+3=6
+$$
+
+### Factorial
+
+$$
+\text{✡}[\mathrm{Temple.Dimensions}]_{\mathrm{Factorial}}^{\mathrm{NumberTheory}}=3!=3\cdot2\cdot1=6
+$$
+
+### Triangular Number
+
+$$
+T_n=\frac{n(n+1)}2
+$$
+
+$$
+\text{✡}[\mathrm{Temple.Dimensions}]_{\mathrm{Triangular}}^{\mathrm{NumberTheory}}=T_3=\frac{3(4)}2=6
+$$
+
+### Reciprocal Unity
+
+$$
+\text{✡}[\mathrm{Temple.Dimensions}]_{\mathrm{Reciprocal}}^{\mathrm{NumberTheory}}=\frac16+\frac13+\frac12=1
+$$
+
+### Egyptian Fraction Identity
+
+An Egyptian fraction decomposition expresses a positive rational number as a sum of distinct unit fractions.
+
+$$
+\text{✡}[\mathrm{Temple.Dimensions}]_{\mathrm{EgyptianFraction}}^{\mathrm{NumberTheory}}=\frac12=\frac13+\frac16
+$$
+
+These are exact identities. Their correspondence with normalized dimensions does not independently establish historical design intention.
+
+## Modular Arithmetic
+
+Modulus:
+
+$$
+m=6
+$$
+
+Residue function:
+
+$$
+\text{✡}[\mathrm{Temple.Dimensions}]_{\mathrm{Residue}}^{\mathrm{ModularArithmetic}}(n)=n\bmod6
+$$
+
+Residue classes:
+
+$$
+\mathbb Z/6\mathbb Z=\{[0],[1],[2],[3],[4],[5]\}
+$$
+
+For any integer `n`, there are unique integers `q,r` satisfying:
+
+$$
+n=6q+r,\qquad 0\le r<6
+$$
+
+### Prime Residue Condition
+
+For every prime `p>3`:
+
+$$
+\text{✡}[\mathrm{Temple.Dimensions}]_{\mathrm{Prime}}^{\mathrm{ModularArithmetic}}(p)\in\{1,5\}
+$$
+
+Equivalently:
+
+$$
+p\equiv1\pmod6\quad\text{or}\quad p\equiv5\pmod6
+$$
+
+$$
+p=6n\pm1,\qquad n\in\mathbb Z
+$$
+
+Reason: A prime greater than 3 cannot be divisible by 2 or 3, leaving only residues 1 and 5 modulo 6.
+
+This condition is necessary, not sufficient. For example, `25≡1 (mod 6)` but 25 is composite.
+
+## Hexagram Geometry
+
+A regular hexagram consists of two overlapping equilateral triangles.
+
+Structural counts:
+- Constituent equilateral triangles: 2.
+- Sides per constituent triangle: 3.
+- Outer points: 6.
+- Interior angle of each constituent triangle: 60°.
+
+ASCII schematic (topological, not to scale):
 
 ```text
-Artifact: Temple.Dimensions
-
-Primary textual source: 1 Kings 6:2
-
-Length: 60 cubits
-Width: 20 cubits
-Height: 30 cubits
-
-Normalized dimensions:
-
-L:W:H = 6:2:3
+          /\
+         /  \
+    ____/____\____
+    \  /      \  /
+     \/        \/
+     /\        /\
+    /__\______/__\
+         \  /
+          \/
 ```
 
-The textual measurements constitute the source data.
+Structural identity:
 
-The normalized ratios and mathematical identities are derived from those measurements.
+$$
+6=2\cdot3
+$$
 
-The glyph provides a modern classification identifier.
+Angular identity:
 
-## Field Registry
+$$
+\theta=60^\circ=\frac\pi3
+$$
 
-The following abbreviations are available for local use.
+$$
+6\theta=360^\circ=2\pi
+$$
+
+### Star-Polygon Classification
+
+$$
+\{6/2\}
+$$
+
+In Schläfli notation, `{6/2}` is a compound of two equilateral triangles when the six vertices are equally spaced on a circle. It is not a single connected primitive star polygon.
+
+Distinctions:
+- `{6/2}`: Geometric star-polygon compound.
+- `6:2:3`: Normalized architectural dimensions.
+- `6=2×3`: Arithmetic and structural correspondence.
+
+These are distinct mathematical objects and relationships. Numerical agreement alone does not establish historical connection.
+
+## Classification Registry
+
+### Field Registry
 
 | Field | Abbreviation |
 |---|---|
@@ -597,11 +400,7 @@ The following abbreviations are available for local use.
 | Graph Theory | GT |
 | Measurement Theory | MT |
 
-These abbreviations are local conventions.
-
-They are not asserted to be universally standardized mathematical symbols.
-
-## Relationship Registry
+### Relationship Registry
 
 | Relationship | Abbreviation |
 |---|---|
@@ -617,182 +416,151 @@ They are not asserted to be universally standardized mathematical symbols.
 | Modular Residue | Residue |
 | Prime Residue Condition | Prime |
 | Dimensional Proportion | DP |
+| Length/Width | LW |
+| Height/Width | HW |
+| Length/Height | LH |
+| Egyptian Fraction | EgyptianFraction |
 
-The registry may be extended as additional mathematical structures are extracted.
+These registries define local conventions, not universally standardized mathematical symbols.
 
-## Solomonic Geometry
+### Unified Notation Index
 
-Source dimensions:
+```text
+Geometry:
+✡[Temple.Dimensions]_Ratio^Geometry
+✡[Temple.Dimensions]_LW^Geometry
+✡[Temple.Dimensions]_HW^Geometry
+✡[Temple.Dimensions]_LH^Geometry
 
-$$
-L=60,\qquad W=20,\qquad H=30
-$$
+Harmonics:
+✡[Temple.Dimensions]_Mean^Harmonics
+✡[Temple.Dimensions]_HP^Harmonics
 
-Normalized ratio:
+Number Theory:
+✡[Temple.Dimensions]_PF^NumberTheory
+✡[Temple.Dimensions]_Product^NumberTheory
+✡[Temple.Dimensions]_Perfect^NumberTheory
+✡[Temple.Dimensions]_Factorial^NumberTheory
+✡[Temple.Dimensions]_Triangular^NumberTheory
+✡[Temple.Dimensions]_Reciprocal^NumberTheory
+✡[Temple.Dimensions]_EgyptianFraction^NumberTheory
 
-$$
-L:W:H=6:2:3
-$$
+Modular Arithmetic:
+✡[Temple.Dimensions]_Residue^ModularArithmetic
+✡[Temple.Dimensions]_Prime^ModularArithmetic
+```
 
-Local notation:
+## Source Attribution and Historical Status
 
-$$
-\text{✡}_{R}^{G}=6:2:3
-$$
+**Primary textual artifact:** 1 Kings 6:2.
 
-Individual relationships:
+Source record:
 
-$$
-\frac{L}{W}=3
-$$
+```text
+Artifact: Temple.Dimensions
+Source: 1 Kings 6:2
+Length: 60 cubits
+Width: 20 cubits
+Height: 30 cubits
+Normalized dimensions: 6:2:3
+Glyph: ✡ (U+2721)
+Classification: Proposed modern mathematical notation
+```
 
-$$
-\frac{H}{W}=\frac32
-$$
+The hexagram is associated with Solomon through later symbolic traditions. Its use as the mathematical family identifier is a proposed modern convention.
 
-$$
-\frac{L}{H}=2
-$$
+No claim is made that Solomon, the biblical authors, or the temple builders used this notation or incorporated a hexagram into the original architectural design.
 
-Relational identity:
+## Mathematical and Evidentiary Status
 
-$$
-\frac{L}{W} =
-\frac{L}{H}\frac{H}{W}
-$$
+1. **Source data:** The dimensions are recorded in 1 Kings 6:2.
+2. **Direct derivation:** The ratios `6:2:3`, `3`, `3/2`, and `2` follow from the measurements.
+3. **Harmonic consequence:** `H=HM(L,W)` and `(W,H,L)` is a harmonic progression.
+4. **Integer properties:** The normalized integers exhibit prime-factorization, perfect-number, factorial, triangular-number, and reciprocal identities.
+5. **Modular properties:** The prime residue condition follows from general arithmetic modulo 6.
+6. **Independent geometric artifact:** The regular hexagram has its own geometric definition and properties.
+7. **Correspondence:** Shared numerical structure permits mathematical comparison but does not establish causation, transmission, or intentional design.
+8. **Modern formalism:** The glyph and classification registry are proposed organizational conventions.
+9. **Model assumption:** Rectangular-prism volume and area calculations describe an idealized geometric model.
+10. **Scope:** Every additional artifact requires its own source record, variables, assumptions, and mathematical derivation.
 
-## Solomonic Harmonics
+## Extensibility
 
-The harmonic mean of two positive quantities is:
+General form:
 
-$$
-HM(a,b)=\frac{2ab}{a+b}
-$$
+`✡[Artifact.Construct]_<Relationship>^<Field>`
 
-For the temple dimensions:
+Examples:
 
-$$
-HM(60,20)=30
-$$
+```text
+✡[Temple]
+✡[Temple.Dimensions]
+✡[Temple.Pillars]
+✡[Temple.Furnishings]
 
-Therefore:
+✡[Temple.Dimensions]_Ratio^Geometry
+✡[Artifact2.Construct]_Relation^Field
+✡[Artifact3.Construct]_Relation^Field
+```
 
-$$
-H=HM(L,W)
-$$
+Extension rules:
+1. Assign a distinct artifact identifier.
+2. Preserve source provenance and original measurements.
+3. Declare variables, types, units, and assumptions.
+4. Derive normalized relationships without discarding source values.
+5. Separate direct mathematical consequences from analogies.
+6. Preserve the field and relationship registries.
+7. Declare new abbreviations explicitly.
+8. Record historical interpretations separately from mathematical proofs.
 
-Normalized:
+## aPPENDIX: Core Mathematical Reference
 
-$$
-HM(2,6)=3
-$$
+```text
+SOURCE:
+(L,W,H) = (60,20,30) cubits
+k = 10 cubits
+(l,w,h) = (6,2,3)
 
-The ordered dimensions:
+GEOMETRY:
+L:W:H = 6:2:3
+L/W = 3
+H/W = 3/2
+L/H = 2
+L/W = (L/H)(H/W)
+(L,W,H) = k(6,2,3)
+V = LWH = 36k^3
+A = 2(LW+LH+WH) = 72k^2
+V_0 = 36
+A_0 = 72 = 2V_0
 
-$$
-(W,H,L)=(20,30,60)
-$$
+HARMONICS:
+HM(a,b) = 2ab/(a+b)
+H = HM(L,W)
+(W,H,L) = (20,30,60)
+1/W - 1/H = 1/H - 1/L
+2/H = 1/W + 1/L
 
-form a harmonic progression because their reciprocals form an arithmetic progression.
+NUMBER THEORY:
+6 = 2*3
+6 = 1+2+3
+6 = 3!
+6 = 3(3+1)/2
+1/6+1/3+1/2 = 1
+1/2 = 1/3+1/6
 
-## Solomonic Number Theory
+MODULAR ARITHMETIC:
+m = 6
+n = 6q+r, 0 <= r < 6
+p > 3 prime => p mod 6 in {1,5}
+p > 3 prime => p = 6n +/- 1
+Converse is false.
 
-Prime factorization:
-
-$$
-6=2\times3
-$$
-
-Perfect number identity:
-
-$$
-6=1+2+3
-$$
-
-Factorial identity:
-
-$$
-6=3!
-$$
-
-Triangular number identity:
-
-$$
-6=\frac{3(3+1)}2
-$$
-
-Reciprocal unity:
-
-$$
-\frac16+\frac13+\frac12=1
-$$
-
-Egyptian fraction identity:
-
-$$
-\frac12=\frac13+\frac16
-$$
-
-These are established mathematical identities involving the normalized dimensions.
-
-They do not independently establish historical design intention.
-
-## Solomonic Modular Arithmetic
-
-The modulus is:
-
-$$
-m=6
-$$
-
-Residue classes:
-
-$$
-\mathbb{Z}/6\mathbb{Z}
-$$
-
-For every prime $p>3$:
-
-$$
-p\equiv1\pmod6
-$$
-
-or:
-
-$$
-p\equiv5\pmod6
-$$
-
-Equivalently:
-
-$$
-p\equiv\pm1\pmod6
-$$
-
-This is a necessary condition for primality, not a sufficient condition.
-
-## Hexagram Geometry
-
-The regular hexagram may be represented by the star-polygon notation:
-
-$$
-\{6/2\}
-$$
-
-It consists of two overlapping equilateral triangles.
-
-The construction contains six outer points.
-
-The numerical identity:
-
-$$
-6=2\times3
-$$
-
-provides a mathematical correspondence between the construction counts and the normalized temple dimensions.
-
-This correspondence does not establish that the hexagram was used in the temple's original design.
-
-==================================================
-END OF APPENDIX
-==================================================
+HEXAGRAM:
+Constituent triangles = 2
+Sides per triangle = 3
+Outer points = 6
+6 = 2*3
+theta = pi/3
+6theta = 2pi
+Schlafli notation = {6/2}
+```
