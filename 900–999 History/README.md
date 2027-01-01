@@ -245,3 +245,107 @@ uncertainty: Known limitations
 related: Cross-referenced documents
 ```
 
+## Appendix: Mathematical Archaeology Protocol
+See also: _Mathematical Archaeology.md.
+
+The Mathematical Archaeology Protocol provides an artifact-first method for identifying, cataloging, extracting, reconstructing, and comparing mathematical, logical, relational, geometric, and dynamic structures in historical sources.
+
+**Governing principle:** Understand the artifact before evaluating it. Preserve the construction, not merely its projection. Interpret and argue only after evidence,
+
+### Core Principles
+1. Observe before interpreting; extract before evaluating.
+2. Preserve original notation, terminology, provenance, and context.
+3. Distinguish documented evidence from inference and reconstruction.
+4. Identify primitives, relations, generators, constraints, and invariants.
+5. Reconstruct conventional mathematics before translating into other formalisms.
+6. Preserve contradictions, omissions, uncertainties, and residuals.
+7. Verify correspondence and reverse reconstruction before claiming equivalence.
+8. Separate mathematical consistency, historical interpretation, and empirical validation.
+
+### Types and Notation
+- `A`: Historical artifact or source.
+- `S`: Source evidence and provenance.
+- `O`: Objects, entities, and primitives.
+- `R`: Typed relations among objects.
+- `G = (O,R)`: Relational structure.
+- `K`: Assumptions, domains, and constraints.
+- `I`: Invariants or conserved structures.
+- `F`: Generative or transformation rules.
+- `H`: Construction and transmission history.
+- `P`: Projection or representation.
+- `D_rec`: Reverse-reconstruction procedure.
+- `A_hat`: Reconstructed artifact.
+- `Delta`: Residual or information difference.
+
+### Reconstruction Fundamentals
+
+Relational structure:
+
+$$
+G=(O,R),\qquad R\subseteq O\times O
+$$
+
+Generative construction:
+
+$$
+G_{n+1}=F(G_n;K)
+$$
+
+Invariant preservation test:
+
+$$
+I(F(G;K))=I(G)
+$$
+
+Projection and reconstruction:
+
+$$
+P:G\rightarrow P(G)
+$$
+
+$$
+\widehat G=D_{\mathrm{rec}}(P(G),K,H)
+$$
+
+Exact reconstruction target:
+
+$$
+\widehat G=G
+$$
+
+These are general analytical representations. Their applicability and equality conditions must be established for each artifact.
+
+### Research Workflow
+
+```text
+Artifact
+  -> Identify and Catalog
+  -> Establish Provenance
+  -> Compare and Cross-Reference
+  -> Extract Relational Structure
+  -> Reconstruct Conventional Equations
+  -> Apply Typed Generators
+  -> Test Correspondence
+  -> Reverse Reconstruct
+  -> Verify and Record Residuals
+  -> Interpret
+  -> Explore Generative Extensions
+```
+
+### RDG-MFE-Q Integration
+
+Where applicable, the protocol extends conventional reconstruction through:
+- RDGA: Typed relational and algebraic construction.
+- SID: Structural, interaction, and dynamic geometry.
+- MFE: Complete bipolar momentum-flux generation.
+- PED: Power, Evaluation, and Dynamic-slice construction.
+- Q: Admissibility and projection control.
+- Gamma: Declared state or horizon transformations.
+
+SID.D and PED.D-slice remain distinct typed constructions connected through tested correspondence and shared reconstruction machinery.
+
+### Verification
+
+Classify results as `VERIFIED`, `CONDITIONAL`, `FAILED`, `BLOCKED`, `UNATTEMPTED`, `INTERRUPTED`, or `UNRESOLVED`.
+
+Incomplete execution is not proof of mathematical impossibility. Preserve intermediate constructions, source provenance, rejected candidates, and residuals for subsequent investigation.
