@@ -3,7 +3,26 @@
 - Parent: 793–795 Games
 - Division: 700–799 Arts
 
-Games of chance are systems in which random events substantially influence outcomes. This collection examines their mathematical foundations, historical development, game mechanics, and relationships among probability, skill, decision-making, and risk. The emphasis is on understanding how uncertain outcomes are generated, measured, evaluated, and interpreted, rather than on gambling strategies or predictions of individual results. This directory provides a foundation for studying games of chance as mathematical, historical, and decision-based systems. Its goal is to connect observable game mechanisms with formal probability models while preserving the distinction between uncertainty, expectation, strategy, and realized outcomes.
+Games of chance are systems in which random events substantially influence outcomes. This collection examines their mathematical foundations, historical development, game mechanics, and relationships among probability, skill, decision-making, and risk. The emphasis is on understanding how uncertain outcomes are generated, measured, evaluated, and interpreted, rather than on gambling strategies or predictions of individual results. 
+
+```text
+795 Games of Chance/
+ ├── 795.1 Dice Games/
+ │   └── Relational Dice Game Analysis/
+ ├── 795.3 Numbers, Counters & Tile (NCT) Games/
+ │   ├── 795.32 Dominoes/
+ │   ├── 795.34 Mahjong/
+ │   └── Relational NCT Game Analysis/
+ └── 795.4 Card Games/
+      ├── Card Rules & Strategy/
+      ├── 795.41 Games of Skill/
+      │    └── 795.412 Poker/
+      ├── 795.42 Games of Chance/
+      ├── 795.43 Solitaire & Patience/
+      └── Relational Card Game Analysis/
+```
+
+This directory provides a foundation for studying games of chance as mathematical, historical, and decision-based systems. Its goal is to connect observable game mechanisms with formal probability models while preserving the distinction between uncertainty, expectation, strategy, and realized outcomes.
 
 ## Scope
 - Random events: Dice, cards, wheels, draws, and random-number generators.
