@@ -1,5 +1,4 @@
 # 794 Indoor Games of Skill
-- Dewey Decimal Classification: 794 — Indoor Games of Skill
 - Parent: 793–795 Games
 - Division: 700–799 Arts
 
