@@ -1,11 +1,10 @@
 # THE PATH OF THE PRIMES
-
-Classification: Mathematics / Number Theory
-Scope: First 40 primes, 2 through 173
-Method: Catalog -> Compare -> Cross-reference -> Extract -> Interpret
-Framework: RDGA -> SID -> PED -> Q -> MFE
-Status: Exact arithmetic and sieve reconstruction; proposed relational
-interpretation
+- 512.7 — Number theory
+- Classification: Mathematics / Number Theory
+- Scope: First 40 primes, 2 through 173
+- Method: Catalog -> Compare -> Cross-reference -> Extract -> Interpret
+- Framework: RDGA -> SID -> PED -> Q -> MFE
+- Status: Exact arithmetic and sieve reconstruction; proposed relational interpretation
 
 ## 1. INTRODUCTION
 
