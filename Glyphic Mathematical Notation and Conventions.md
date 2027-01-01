@@ -2,7 +2,32 @@
 
 ## Purpose
 
-This appendix defines a reusable glyphic notation system for mathematical archaeology, historical mathematics, and relational analysis.
+This appendix defines a reusable glyphic notation system for mathematical archaeology, historical mathematics, and relational analysis. The proposed glyphic notation follows:
+
+$$
+\boxed{
+\mathcal{G}[\mathcal{A}]_{\mathcal{R}}^{\mathcal{F}}
+}
+$$
+
+Its reading order is:
+
+```text
+Glyph -> Artifact -> Field -> Relationship
+```
+
+Its principal commitments are:
+
+1. Historical grounding.
+2. Explicit mathematical definitions.
+3. Collision minimization.
+4. Independent source attribution.
+5. Local abbreviation.
+6. Reconstructibility.
+7. Extensibility.
+8. Voluntary adoption.
+
+The notation provides a compact symbolic reference to mathematical structures while preserving the distinction between source artifacts, mathematical relationships, and historical interpretations.
 
 The notation provides compact identifiers for mathematical relationships extracted from historical, textual, architectural, scientific, and symbolic artifacts.
 
@@ -178,32 +203,3 @@ Researchers may:
 The mathematical relationships remain independent of the selected symbolic representation.
 
 The purpose of the notation is compression, classification, and clarity, not exclusive control over mathematical expression.
-
-## A.21. Summary
-
-The proposed glyphic notation follows:
-
-$$
-\boxed{
-\mathcal{G}[\mathcal{A}]_{\mathcal{R}}^{\mathcal{F}}
-}
-$$
-
-Its reading order is:
-
-```text
-Glyph -> Artifact -> Field -> Relationship
-```
-
-Its principal commitments are:
-
-1. Historical grounding.
-2. Explicit mathematical definitions.
-3. Collision minimization.
-4. Independent source attribution.
-5. Local abbreviation.
-6. Reconstructibility.
-7. Extensibility.
-8. Voluntary adoption.
-
-The notation provides a compact symbolic reference to mathematical structures while preserving the distinction between source artifacts, mathematical relationships, and historical interpretations.
