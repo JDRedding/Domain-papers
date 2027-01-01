@@ -75,12 +75,15 @@ These variables provide optional analytical notation, not universal measurements
 | Symbol | Type | Definition |
 |---|---|---|
 | $E_i$ | Event | Historical event or occurrence |
-| $S_i$ | Source | Documentary, material, or recorded evidence |
+| $D_i$ | Documentary | Source, material, or recorded evidence |
 | $A_i$ | Artifact | Physical or informational historical object |
+| $x_i$ | Thing_instance | Concept reference or object relation |
+| $S_i$ | Structure | Structural informational object |
+| $I_i$ | Interaction | Interaction informational  object |
+| $D_i$ | Dynamic | Dynamical informational object |
 | $C_i$ | Claim | Historical proposition requiring evaluation |
 | $t_i$ | Time | Date or temporal position of an event |
 | $\Delta t$| Duration | Temporal separation between events |
-| $x_i$ | Thing | Concept reference or object relation |
 | $R_{ij}$ | Relation | Defined relationship between entities |
 | $P_i$ | Provenance | Recorded origin and transmission information |
 | $Q_i$ | Quality | Defined evidence-quality assessment |
