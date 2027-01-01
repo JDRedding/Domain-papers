@@ -252,11 +252,12 @@ related: Cross-referenced documents
 ```
 
 ## Appendix: Mathematical Archaeology Protocol
-See also: _Mathematical Archaeology.md.
+
+See also: _Mathematical Archaeology.md
 
 The Mathematical Archaeology Protocol provides an artifact-first method for identifying, cataloging, extracting, reconstructing, and comparing mathematical, logical, relational, geometric, and dynamic structures in historical sources.
 
-**Governing principle:** Understand the artifact before evaluating it. Preserve the construction, not merely its projection. Interpret and argue only after evidence,
+**Governing principle:** Understand the artifact before evaluating it. Preserve its construction, not merely its projection. Interpret and argue only after examining the evidence, structure, provenance, and reconstruction.
 
 ### Core Principles
 1. Observe before interpreting; extract before evaluating.
@@ -269,89 +270,240 @@ The Mathematical Archaeology Protocol provides an artifact-first method for iden
 8. Separate mathematical consistency, historical interpretation, and empirical validation.
 
 ### Types and Notation
-- `A`: Historical artifact or source.
-- `O`: Objects primitives.
-- `E`: Entity primitives.
-- `R`: Typed relations among objects.
-- `G = (O,R)`: Relational structure.
-- `K`: Assumptions, domains, and constraints.
-- `I`: Invariants or conserved structures.
-- `F`: Generative or transformation rules.
-- `H`: Construction and transmission history.
-- `P`: Projection or representation.
-- `D_rec`: Reverse-reconstruction procedure.
-- `A_hat`: Reconstructed artifact.
-- `Delta`: Residual or information difference.
+
+The appendix extends the main historical Types and Variables table without redefining its symbols. Indexed historical variables represent instances; appendix-level symbols represent sets, structures, generators, and reconstruction procedures.
+
+**Historical Instance Types:**
+- $X_i$: Large entity or greater concept reference instance.
+- $x_i$: Small entity or lesser concept reference instance.
+- $E_i$: Historical event instance.
+- $M_i$: Documentary source instance.
+- $A_i$: Historical artifact instance.
+- $S_i$: Structural informational instance.
+- $I_i$: Interaction informational instance.
+- $D_i$: Dynamical informational instance.
+- $C_i$: Historical claim instance.
+- $t_i$: Temporal position or date instance.
+- $\Delta t$: Temporal separation or duration.
+- $R_i$: Monad or point entity instance.
+- $R_{ij}$: Dyadic relationship instance.
+- $R_{ijk}$: Triadic relationship instance.
+- $P_i$: Provenance instance.
+- $Q_i$: Evidence-quality assessment instance.
+- $H_i$: Historical hypothesis instance.
+- $N$: Number of observation, source, or event instances.
+- $w_i$: Assigned analytical weight.
+- $U_i$: Uncertainty associated with an estimate or claim.
+
+**Mathematical Construction Types:**
+- $O$: Set of object primitives.
+- $O^k$: Cartesian product of $k$ copies of $O$.
+- $R^{(k)}$: Set of $k$-ary relational tuples.
+- $\mathcal{R}$: Family of typed relational sets.
+- $G$: Relational structure.
+- $G_n$: Relational structure at generative iteration $n$.
+- $K$: Declared assumptions, domains, and constraints.
+- $F$: Typed generative or transformation rule.
+- $\operatorname{Inv}$: Invariant extraction or evaluation function.
+- $\operatorname{Proj}$: Projection or representation function.
+- $\operatorname{Hist}$: Construction and transmission history.
+- $\operatorname{Rec}$: Reverse-reconstruction procedure.
+- $\widehat{G}$: Reconstructed relational structure.
+- $\widehat{A}_i$: Reconstructed historical artifact instance.
+- $d_G$: Declared structural difference measure.
+- $\Delta_G$: Structural reconstruction residual.
+- $n\in\mathbb{N}$: Generative iteration index.
+- $k\in\mathbb{N}_{\geq1}$: Relational arity.
+
+Historical instance symbols and mathematical construction symbols occupy distinct analytical levels. Their correspondence must be explicitly established rather than assumed.
 
 ### Reconstruction Fundamentals
 
-Relational structure:
+**1. Relational structure:**
 
 $$
-G=(O,R),\qquad R\subseteq O\times O
+G=(O,\mathcal{R})
 $$
 
-Generative construction:
+$$
+\mathcal{R}=\{R^{(k)}\mid k\geq1\}
+$$
+
+$$
+R^{(k)}\subseteq O^k
+$$
+
+**Monadic relations:**
+
+$$
+R^{(1)}\subseteq O
+$$
+
+**Dyadic relations:**
+
+$$
+R^{(2)}\subseteq O\times O
+$$
+
+**Triadic relations:**
+
+$$
+R^{(3)}\subseteq O\times O\times O
+$$
+
+The indexed historical instances $R_i$, $R_{ij}$, and $R_{ijk}$ may be represented through corresponding monadic, dyadic, and triadic relational constructions. Membership and interpretation require declared entity mappings and relation types.
+
+**2. Generative construction:**
 
 $$
 G_{n+1}=F(G_n;K)
 $$
 
-Invariant preservation test:
+The generator $F$ constructs a subsequent relational state from the current state under declared constraints $K$.
+
+**3. Invariant preservation:**
 
 $$
-I(F(G;K))=I(G)
+\operatorname{Inv}(F(G;K))=\operatorname{Inv}(G)
 $$
 
-Projection and reconstruction:
+This equality is conditional on the specified invariant, generator, admissible domain, and constraints. Not every generative transformation preserves every invariant.
+
+**4. Projection:**
 
 $$
-P:G\rightarrow P(G)
+\operatorname{Proj}:G\rightarrow\operatorname{Proj}(G)
+$$
+
+A projection produces a representation of the relational structure. It may preserve selected properties while discarding other information.
+
+**5. Reverse reconstruction:**
+
+$$
+\widehat{G}=\operatorname{Rec}(\operatorname{Proj}(G),K,\operatorname{Hist})
+$$
+
+Reconstruction depends on the projected representation, declared constraints, and available construction history.
+
+**6. Exact structural reconstruction:**
+
+$$
+\widehat{G}=G
+$$
+
+Exact reconstruction requires preservation or recoverability of the information necessary to reproduce the original relational structure.
+
+**7. Structural reconstruction residual:**
+
+$$
+\Delta_G=d_G(G,\widehat{G})
+$$
+
+**Exactness criterion:**
+
+$$
+\widehat{G}=G\implies\Delta_G=0
+$$
+
+If $d_G$ is a separating difference measure, then:
+
+$$
+\Delta_G=0\iff\widehat{G}=G
+$$
+
+The difference measure must be explicitly defined. Structural equivalence, isomorphism, and literal equality are distinct reconstruction criteria.
+
+**8. Historical artifact reconstruction:**
+
+$$
+\widehat{A}_i=\operatorname{Rec}(\operatorname{Proj}(A_i),K,\operatorname{Hist})
+$$
+
+**Artifact reconstruction target:**
+
+$$
+\widehat{A}_i=A_i
+$$
+
+Exact artifact reconstruction requires an explicitly defined equality criterion. Reconstructing an artifact's mathematical structure does not independently establish physical identity, documentary authenticity, or historical accuracy.
+
+**9. Historical correspondence:**
+
+$$
+\phi:A_i\rightarrow G_i
+$$
+
+Here, $\phi$ is a declared extraction procedure mapping an artifact instance to its reconstructed relational structure $G_i$.
+
+**Correspondence test:**
+
+$$
+\phi(\widehat{A}_i)=\widehat{G}_i
 $$
 
 $$
-\widehat G=D_{\mathrm{rec}}(P(G),K,H)
+\widehat{G}_i=G_i
 $$
 
-Exact reconstruction target:
-
-$$
-\widehat G=G
-$$
-
-These are general analytical representations. Their applicability and equality conditions must be established for each artifact.
+These equalities are verification targets, not assumed properties. They must be tested against the original artifact, its provenance, notation, and declared reconstruction criteria.
 
 ### Research Workflow
 
 ```text
-Artifact
+Historical Artifact A_i
   -> Identify and Catalog
-  -> Establish Provenance
+  -> Establish Provenance P_i
   -> Compare and Cross-Reference
-  -> Extract Relational Structure
+  -> Extract Relational Structure G_i
   -> Reconstruct Conventional Equations
-  -> Apply Typed Generators
-  -> Test Correspondence
-  -> Reverse Reconstruct
-  -> Verify and Record Residuals
-  -> Interpret
+  -> Identify Constraints K
+  -> Apply Typed Generator F
+  -> Test Invariants Inv
+  -> Construct Projection Proj
+  -> Reverse Reconstruct Rec
+  -> Evaluate Residual Delta_G
+  -> Verify Correspondence
+  -> Interpret Historical Evidence
   -> Explore Generative Extensions
 ```
 
 ### RDG-MFE-Q Integration
 
-Where applicable, the protocol extends conventional reconstruction through:
-- RDGA: Typed relational and algebraic construction.
-- SID: Structural, interaction, and dynamic geometry.
-- MFE: Complete bipolar momentum-flux generation.
-- PED: Power, Evaluation, and Dynamic-slice construction.
-- Q: Admissibility and projection control.
-- Gamma: Declared state or horizon transformations.
+Where applicable, the protocol extends conventional mathematical reconstruction through:
+
+- **RDGA:** Typed relational and algebraic construction.
+- **SID:** Structural, Interaction, and Dynamic geometry.
+- **MFE:** Complete bipolar momentum-flux generation.
+- **PED:** Power, Evaluation, and Dynamic-slice construction.
+- **Q:** Admissibility and projection control.
+- **$\Gamma$:** Declared state or relational-horizon transformations.
+
+The historical variables $S_i$, $I_i$, and $D_i$ describe structural, interaction, and dynamic informational instances. Their correspondence with SID constructions requires an explicit typed mapping.
+
+Likewise, the historical evidence-quality variable $Q_i$ is distinct from the RDG-MFE-Q admissibility controller $Q$.
 
 SID.D and PED.D-slice remain distinct typed constructions connected through tested correspondence and shared reconstruction machinery.
 
 ### Verification
 
-Classify results as `VERIFIED`, `CONDITIONAL`, `FAILED`, `BLOCKED`, `UNATTEMPTED`, `INTERRUPTED`, or `UNRESOLVED`.
+Classify results as:
 
-Incomplete execution is not proof of mathematical impossibility. Preserve intermediate constructions, source provenance, rejected candidates, and residuals for subsequent investigation.
+- `VERIFIED`: Reconstruction satisfies the declared verification criteria.
+- `CONDITIONAL`: Reconstruction holds under explicitly stated assumptions.
+- `FAILED`: A completed test contradicts the required condition.
+- `BLOCKED`: Required evidence, definitions, or dependencies are unavailable.
+- `UNATTEMPTED`: Verification has not begun.
+- `INTERRUPTED`: Verification began but did not complete.
+- `UNRESOLVED`: Available evidence does not establish a determination.
+
+Verification must distinguish:
+1. Historical authenticity and provenance.
+2. Mathematical consistency.
+3. Structural correspondence.
+4. Generative reconstruction.
+5. Projection and reverse-reconstruction fidelity.
+6. Empirical correspondence, where applicable.
+
+Incomplete execution is not proof of mathematical impossibility. Preserve intermediate constructions, source provenance, rejected candidates, contradictions, and residuals for subsequent investigation.
+
+**Final principle:** Historical evidence constrains reconstruction; mathematical consistency constrains formal interpretation; successful reconstruction does not independently establish historical or physical truth.
