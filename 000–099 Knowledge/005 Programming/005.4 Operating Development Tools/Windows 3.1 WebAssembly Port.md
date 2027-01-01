@@ -6,14 +6,6 @@
 - 004.22	Computer architecture	Memory and execution architecture
 - 511.3	Mathematical logic	Formal state-transition and correspondence models
 
-Best placement in your Domain-papers repository:
-
-000–099 Computer Science/005 Programming/005.43 Windows 3.1 WebAssembly Port - Mathematical Reconstruction.md
-
-Use 005.43 as the primary classification because the document reconstructs operating-system behavior, with WebAssembly, graphics, and mathematics as supporting subjects.
-
-
-
 A reconstruction of the runtime, memory, framebuffer, window geometry, rendering, scheduling, and native-to-WebAssembly correspondence of a browser-executed graphical operating environment. These are derived models, not verified equations extracted from the implementation.
 
 1. State evolution: runtime behavior is represented by successive input-dependent transitions.
