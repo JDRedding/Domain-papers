@@ -1,6 +1,6 @@
 # Glyphic Mathematical Notation and Conventions
 
-## A.1. Purpose
+## Purpose
 
 This appendix defines a reusable glyphic notation system for mathematical archaeology, historical mathematics, and relational analysis.
 
@@ -19,7 +19,7 @@ Its objectives are:
 
 The notation is a proposed modern convention, not a claim that the historical subjects used these mathematical symbols.
 
-## A.2. General Notational Structure
+## General Notational Structure
 
 The general form is:
 
@@ -65,7 +65,7 @@ The reading order is a declared convention of this notation system.
 
 It does not imply that conventional mathematical notation universally follows this order.
 
-## A.3. Glyph Selection Principles
+## Glyph Selection Principles
 
 Glyphs should be selected according to the following preferences.
 
@@ -102,360 +102,8 @@ Every selected glyph must be defined within the paper or its accompanying notati
 
 The notation does not assert ownership over historical symbols or require adoption by other researchers.
 
-## A.4. Solomonic Glyph Assignment
 
-The hexagram is assigned as the identifying glyph for the Solomonic mathematical family.
-
-$$
-\text{✡} \coloneqq \text{Solomonic Mathematical Family}
-$$
-
-Unicode:
-
-```text
-✡ = U+2721
-```
-
-The hexagram is historically associated with Solomon through later symbolic traditions.
-
-Its adoption here does not imply that Solomon or the biblical authors employed the hexagram as mathematical notation.
-
-## A.5. Artifact Identification
-
-Square brackets identify the artifact or construct being examined.
-
-General form:
-
-```text
-Glyph[Artifact]
-```
-
-Examples:
-
-```text
-✡[Temple]
-✡[Temple.Dimensions]
-✡[Temple.Pillars]
-✡[Temple.Furnishings]
-```
-
-The period separates an artifact identifier from a more specific component.
-
-These identifiers are descriptive labels, not claims about historical terminology.
-
-## A.6. Mathematical Classification
-
-Superscripts identify mathematical fields.
-
-Subscripts identify relationships within those fields.
-
-Examples:
-
-```text
-✡[Temple.Dimensions]_Ratio^Geometry
-
-✡[Temple.Dimensions]_Mean^Harmonics
-
-✡[Temple.Dimensions]_PF^NumberTheory
-
-✡[Temple.Dimensions]_Residue^ModularArithmetic
-```
-
-These expressions are read as:
-
-```text
-Solomonic Temple Dimensions Geometry Ratio
-
-Solomonic Temple Dimensions Harmonics Mean
-
-Solomonic Temple Dimensions Number Theory
-Prime Factorization
-
-Solomonic Temple Dimensions Modular Arithmetic
-Residue
-```
-
-## A.7. Local Abbreviation
-
-A complete identifier may be abbreviated after its scope has been declared.
-
-The definitional operator is:
-
-$$
-\coloneqq
-$$
-
-Meaning:
-
-```text
-:=  Is defined as
-```
-
-Example:
-
-$$
-\text{✡}_{R}^{G}
-\coloneqq
-\text{✡}[\mathrm{Temple.Dimensions}]_{\mathrm{Ratio}}^{\mathrm{Geometry}}
-$$
-
-Where:
-
-```text
-R = Ratio
-G = Geometry
-```
-
-Subsequent expressions may use:
-
-$$
-\text{✡}_{R}^{G}=6:2:3
-$$
-
-The abbreviated expression inherits its artifact context from the declared local scope.
-
-An abbreviation must be redefined when its scope changes.
-
-## A.8. Source Attribution
-
-Mathematical notation and source attribution are maintained separately.
-
-For the present study:
-
-```text
-Artifact: Temple.Dimensions
-
-Primary textual source: 1 Kings 6:2
-
-Length: 60 cubits
-Width: 20 cubits
-Height: 30 cubits
-
-Normalized dimensions:
-
-L:W:H = 6:2:3
-```
-
-The textual measurements constitute the source data.
-
-The normalized ratios and mathematical identities are derived from those measurements.
-
-The glyph provides a modern classification identifier.
-
-## A.9. Mathematical Field Registry
-
-The following abbreviations are available for local use.
-
-| Field | Abbreviation |
-|---|---|
-| Geometry | GEO |
-| Number Theory | NT |
-| Harmonic Mathematics | HM |
-| Modular Arithmetic | MOD |
-| Algebra | ALG |
-| Arithmetic | AR |
-| Topology | TOP |
-| Combinatorics | COMB |
-| Graph Theory | GT |
-| Measurement Theory | MT |
-
-These abbreviations are local conventions.
-
-They are not asserted to be universally standardized mathematical symbols.
-
-## A.10. Relationship Registry
-
-| Relationship | Abbreviation |
-|---|---|
-| Ratio | R |
-| Prime Factorization | PF |
-| Harmonic Mean | Mean |
-| Harmonic Progression | HP |
-| Multiplication | Product |
-| Reciprocal Identity | Rec |
-| Perfect Number | Perfect |
-| Factorial | Fact |
-| Triangular Number | Tri |
-| Modular Residue | Residue |
-| Prime Residue Condition | Prime |
-| Dimensional Proportion | DP |
-
-The registry may be extended as additional mathematical structures are extracted.
-
-## A.11. Solomonic Geometry
-
-Source dimensions:
-
-$$
-L=60,\qquad W=20,\qquad H=30
-$$
-
-Normalized ratio:
-
-$$
-L:W:H=6:2:3
-$$
-
-Local notation:
-
-$$
-\text{✡}_{R}^{G}=6:2:3
-$$
-
-Individual relationships:
-
-$$
-\frac{L}{W}=3
-$$
-
-$$
-\frac{H}{W}=\frac32
-$$
-
-$$
-\frac{L}{H}=2
-$$
-
-Relational identity:
-
-$$
-\frac{L}{W} =
-\frac{L}{H}\frac{H}{W}
-$$
-
-## A.12. Solomonic Harmonics
-
-The harmonic mean of two positive quantities is:
-
-$$
-HM(a,b)=\frac{2ab}{a+b}
-$$
-
-For the temple dimensions:
-
-$$
-HM(60,20)=30
-$$
-
-Therefore:
-
-$$
-H=HM(L,W)
-$$
-
-Normalized:
-
-$$
-HM(2,6)=3
-$$
-
-The ordered dimensions:
-
-$$
-(W,H,L)=(20,30,60)
-$$
-
-form a harmonic progression because their reciprocals form an arithmetic progression.
-
-## A.13. Solomonic Number Theory
-
-Prime factorization:
-
-$$
-6=2\times3
-$$
-
-Perfect number identity:
-
-$$
-6=1+2+3
-$$
-
-Factorial identity:
-
-$$
-6=3!
-$$
-
-Triangular number identity:
-
-$$
-6=\frac{3(3+1)}2
-$$
-
-Reciprocal unity:
-
-$$
-\frac16+\frac13+\frac12=1
-$$
-
-Egyptian fraction identity:
-
-$$
-\frac12=\frac13+\frac16
-$$
-
-These are established mathematical identities involving the normalized dimensions.
-
-They do not independently establish historical design intention.
-
-## A.14. Solomonic Modular Arithmetic
-
-The modulus is:
-
-$$
-m=6
-$$
-
-Residue classes:
-
-$$
-\mathbb{Z}/6\mathbb{Z}
-$$
-
-For every prime $p>3$:
-
-$$
-p\equiv1\pmod6
-$$
-
-or:
-
-$$
-p\equiv5\pmod6
-$$
-
-Equivalently:
-
-$$
-p\equiv\pm1\pmod6
-$$
-
-This is a necessary condition for primality, not a sufficient condition.
-
-## A.15. Hexagram Geometry
-
-The regular hexagram may be represented by the star-polygon notation:
-
-$$
-\{6/2\}
-$$
-
-It consists of two overlapping equilateral triangles.
-
-The construction contains six outer points.
-
-The numerical identity:
-
-$$
-6=2\times3
-$$
-
-provides a mathematical correspondence between the construction counts and the normalized temple dimensions.
-
-This correspondence does not establish that the hexagram was used in the temple's original design.
-
-## A.16. Historical and Mathematical Separation
+## Historical and Mathematical Separation
 
 The following categories must remain distinct:
 
@@ -472,7 +120,7 @@ Historical symbolic association does not establish mathematical equivalence.
 
 A modern glyph assignment does not imply ancient usage.
 
-## A.17. Notational Scope and Collision Management
+## Notational Scope and Collision Management
 
 Glyph assignments should remain stable within a declared mathematical namespace.
 
@@ -486,7 +134,7 @@ The same glyph may appear in other mathematical literature with different meanin
 
 Such external usage does not invalidate the present convention.
 
-## A.18. Reconstructibility
+## . Reconstructibility
 
 Every abbreviated mathematical expression should be reconstructible from:
 
@@ -499,7 +147,7 @@ Every abbreviated mathematical expression should be reconstructible from:
 
 A reader should be able to recover the complete mathematical classification without relying on unstated assumptions.
 
-## A.19. Extension to Other Historical Subjects
+## Extension to Other Historical Subjects
 
 The general structure remains:
 
@@ -515,7 +163,7 @@ The mathematical field and relationship retain their defined roles.
 
 Future studies may introduce additional glyphs without modifying the underlying classification structure.
 
-## A.20. Adoption and Interoperability
+## Adoption and Interoperability
 
 This notation is offered as an optional mathematical convention.
 
