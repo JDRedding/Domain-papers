@@ -74,8 +74,8 @@ These variables provide optional analytical notation, not universal measurements
 
 | Symbol | Type | Definition |
 |---|---|---|
-| $x_i$ | Small thing_instance | Lesser concept reference instance relation |
-| $X_i$ | Large thing_instance | Greater concept reference instance relation |
+| $X_i$ | Large thing | Greater concept reference instance relation ( ${Thing}_{instance}$ ) |
+| $x_i$ | Small thing | Lesser concept reference instance relation ( ${thing}_{instance}$ ) |
 | $E_i$ | Event | Historical event or occurrence instance |
 | $D_i$ | Documentary | Source, material, or recorded evidence instance |
 | $A_i$ | Artifact | Physical or informational historical object instance |
