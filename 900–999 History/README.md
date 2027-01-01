@@ -24,6 +24,7 @@ History is reconstructed from surviving evidence rather than observed directly. 
 ```
 
 ## Classification Reference
+These are repository categories, not an exhaustive reproduction of DDC subdivisions.
 
 | Code | Category | Scope |
 |---|---|---|
@@ -34,8 +35,6 @@ History is reconstructed from surviving evidence rather than observed directly. 
 | 940 | European history | European societies, institutions, conflicts |
 | 960 | African history | African societies, cultures, historical developments |
 | 970 | North American history | Indigenous histories, settlement, regional developments |
-
-These are repository categories, not an exhaustive reproduction of DDC subdivisions.
 
 ## Organization Principles
 
@@ -71,6 +70,7 @@ These are repository categories, not an exhaustive reproduction of DDC subdivisi
 - Mathematical archaeology: Extraction and comparison of formal, quantitative, or relational structures from historical artifacts.
 
 ## Types and Variables
+These variables provide optional analytical notation, not universal measurements of historical truth.
 
 | Symbol | Type | Definition |
 |---|---|---|
@@ -89,8 +89,6 @@ These are repository categories, not an exhaustive reproduction of DDC subdivisi
 | w_i | Weight | Explicitly assigned analytical weight |
 | U_i | Uncertainty | Uncertainty associated with an estimate or claim |
 
-These variables provide optional analytical notation, not universal measurements of historical truth.
-
 ## Historical Research Method
 
 ### Research Pipeline
@@ -108,8 +106,6 @@ Historical Artifacts
   -> Historical Argument
   -> Revision
 ```
-
-
 
 ### 1. Catalog
 
@@ -197,7 +193,7 @@ Unresolved questions, missing evidence, and possible research directions.
 
 ## Chronology and Timeline
 
-The *901.4 Timeline.md* provides a supplementary chronological reference.
+The *901.4 Timeline.md* provides a supplementary chronological reference. Historical periods are analytical classifications rather than necessarily discrete natural boundaries.
 
 Chronological analysis should distinguish:
 - Event date.
@@ -207,9 +203,8 @@ Chronological analysis should distinguish:
 - Uncertain or approximate dating.
 - Relative versus absolute chronology.
 
-Historical periods are analytical classifications rather than necessarily discrete natural boundaries.
-
 ## Mathematical and Quantitative Methods
+Numerical measurements require defined units, observation methods, source provenance, and explicit assumptions. Formal consistency does not independently establish historical accuracy.
 
 Quantitative historical analysis may include:
 - Chronological intervals and event frequency.
@@ -220,11 +215,8 @@ Quantitative historical analysis may include:
 - Statistical uncertainty and source agreement.
 - Comparative rates of historical change.
 
-Numerical measurements require defined units, observation methods, source provenance, and explicit assumptions.
-
-Formal consistency does not independently establish historical accuracy.
-
 ## Source Criticism
+A historically significant artifact may contain unreliable claims. Its value as evidence of a belief, institution, or historical practice must be distinguished from the truth of its assertions.
 
 Historical evidence must be evaluated through:
 1. Authenticity: Is the artifact what it claims to be?
@@ -235,9 +227,8 @@ Historical evidence must be evaluated through:
 6. Completeness: What information is missing or inaccessible?
 7. Interpretation: What conclusions are justified by the available evidence?
 
-A historically significant artifact may contain unreliable claims. Its value as evidence of a belief, institution, or historical practice must be distinguished from the truth of its assertions.
-
 ## Suggested Document Metadata
+These are recommended metadata fields, not mandatory repository variables.
 
 ```text
 title: Historical subject
@@ -254,4 +245,3 @@ uncertainty: Known limitations
 related: Cross-referenced documents
 ```
 
-These are recommended metadata fields, not mandatory repository variables.
