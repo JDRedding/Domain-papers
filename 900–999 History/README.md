@@ -85,8 +85,8 @@ These variables provide optional analytical notation, not universal measurements
 | $C_i$ | Claim | Historical proposition instance requiring evaluation |
 | $t_i$ | Time | Date instance or temporal position of an event |
 | $\Delta t$| Duration | Temporal instance separation between events |
-| $R_{ij}$ | Dyad relation | Defined dual entity instance relationship |
-| $R_{ijk}$ | Tuple relation | Defined triple entity instance relationship |
+| $R_{ij}$ | Dyad | Defined dual entity instance relationship |
+| $R_{ijk}$ | Tuple | Defined triple entity instance relationship |
 | $P_i$ | Provenance | Recorded origin instance and transmission information |
 | $Q_i$ | Quality | Defined evidence-quality assessment instance |
 | $H_i$ | Hypothesis | Proposed historical explanation instance |
