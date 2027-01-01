@@ -86,6 +86,7 @@ These variables provide optional analytical notation, not universal measurements
 | $t_i$ | Time | Date instance or temporal position of an event |
 | $\Delta t$| Duration | Temporal instance separation between events |
 | $R_{ij}$ | Relation | Defined dual entity instance relationship |
+| $R_{ijk}$ | Relation | Defined triple entity instance relationship |
 | $P_i$ | Provenance | Recorded origin instance and transmission information |
 | $Q_i$ | Quality | Defined evidence-quality assessment instance |
 | $H_i$ | Hypothesis | Proposed historical explanation instance |
