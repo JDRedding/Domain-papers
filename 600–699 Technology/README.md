@@ -7,25 +7,15 @@
 
 The 600–699 Technology collection catalogs applied sciences, engineering systems, historical technologies, manufacturing methods, and practical constructions without assuming that every mathematical representation corresponds to a validated physical implementation.
 
-The collection supports complementary investigative approaches.
+Technology applies scientific knowledge, mathematical methods, practical experience, and engineering design to construct systems, processes, materials, devices, and services. The collection supports complementary investigative approaches.
 
-**Historical:** Recover technologies, materials, construction methods, and original operating contexts.
-
-**Scientific:** Identify the physical, chemical, and biological principles relevant to a system.
-
-**Mathematical:** Specify variables, constraints, equations, and predicted behavior.
-
-**Engineering:** Design, construct, test, and improve systems.
-
-**Structural:** Identify components, interfaces, dependencies, and failure modes.
-
-**Comparative:** Evaluate alternative technologies under specified requirements.
-
-**Relational:** Investigate how interactions and constraints generate system behavior and observable stability.
-
-## 1. Introduction
-
-Technology applies scientific knowledge, mathematical methods, practical experience, and engineering design to construct systems, processes, materials, devices, and services.
+- **Historical:** Recover technologies, materials, construction methods, and original operating contexts.
+- **Scientific:** Identify the physical, chemical, and biological principles relevant to a system.
+- **Mathematical:** Specify variables, constraints, equations, and predicted behavior.
+- **Engineering:** Design, construct, test, and improve systems.
+- **Structural:** Identify components, interfaces, dependencies, and failure modes.
+- **Comparative:** Evaluate alternative technologies under specified requirements.
+- **Relational:** Investigate how interactions and constraints generate system behavior and observable stability.
 
 The 600–699 Technology collection documents applied science, medicine, engineering, agriculture, household technologies, management, chemical processing, manufacturing, and construction.
 
@@ -54,7 +44,7 @@ Technology is investigated as an evolving relationship among materials, energy, 
 - **Comparative:** Evaluate alternative designs and implementations.
 - **Relational:** Investigate how interactions and constraints generate system behavior.
 
-## 2. Dewey Classification
+## Dewey Classification
 
 | Number | Standard Subject |
 |---|---|
@@ -71,7 +61,7 @@ Technology is investigated as an evolving relationship among materials, energy, 
 
 Repository headings are preserved for navigation. Exact decimal subdivisions should be verified against the adopted DDC edition.
 
-## 3. Categorized Directory Index
+## Categorized Directory Index
 
 ### 600 General Technology
 
@@ -251,7 +241,7 @@ Research subjects:
 - `MULTIMETER USE` - Electrical measurement fundamentals and procedures.
 - `MULTIMETER USE.jpg` - Associated visual reference.
 
-## 4. Fundamental Engineering Types
+## Fundamental Engineering Types
 
 | Type | Definition |
 |---|---|
@@ -279,7 +269,7 @@ Research subjects:
 | Residual | Difference between prediction and observation |
 | Failure mode | Defined manner in which a system fails to satisfy requirements |
 
-## 5. Shared Notation
+## Shared Notation
 
 | Symbol | Definition |
 |---|---|
@@ -311,9 +301,9 @@ Research subjects:
 
 Notation is local to each document. Identical symbols do not imply identical physical or mathematical meanings.
 
-## 6. Engineering and Mathematical Fundamentals
+## Engineering and Mathematical Fundamentals
 
-### 6.1 Newtonian Mechanics
+### Newtonian Mechanics
 
 Newton's second law:
 
@@ -335,7 +325,7 @@ $$
 K=\frac{1}{2}mv^2
 $$
 
-### 6.2 Work and Power
+### Work and Power
 
 Work under a constant force parallel to displacement:
 
@@ -355,7 +345,7 @@ $$
 P_{\mathrm{avg}}=\frac{\Delta W}{\Delta t}
 $$
 
-### 6.3 Mechanical Efficiency
+### Mechanical Efficiency
 
 $$
 \eta=\frac{E_{\mathrm{useful}}}{E_{\mathrm{input}}}
@@ -371,7 +361,7 @@ $$
 0\leq\eta\leq1
 $$
 
-### 6.4 Stress and Strain
+### Stress and Strain
 
 Normal stress:
 
@@ -436,7 +426,7 @@ Where:
 - $k$: Thermal conductivity
 - $\mathbf{q}$: Heat-flux density
 
-### 6.7 Fluid Flow
+### Fluid Flow
 
 Mass flow rate:
 
@@ -452,7 +442,7 @@ $$
 \dot V=Av
 $$
 
-### 6.8 Chemical Process Balance
+### Chemical Process Balance
 
 A general mass balance is:
 
@@ -462,7 +452,7 @@ $$
 
 For total mass in a closed chemical system, reactions conserve mass. Species balances may include generation and consumption terms.
 
-### 6.9 Measurement Error
+### Measurement Error
 
 Absolute error:
 
@@ -482,7 +472,7 @@ Where:
 - $x$: Reference value
 - $\hat x$: Measured or estimated value
 
-## 7. Engineering Design and Construction
+## Engineering Design and Construction
 
 ### Design Pipeline
 
@@ -511,7 +501,7 @@ Need
 7. Record failure modes and uncertainty.
 8. Revise designs using observed evidence.
 
-## 8. Relational-Generative Engineering
+## Relational-Generative Engineering
 
 Engineering systems may be modeled through interactions among components, materials, energy, information, and constraints.
 
@@ -543,7 +533,7 @@ A system's behavior depends on:
 
 Stable operation may represent continuing interactions that preserve observable invariants.
 
-## 9. Historical and Comparative Engineering
+## Historical and Comparative Engineering
 
 Historical technologies should be investigated as artifacts before their performance or significance is interpreted.
 
@@ -573,7 +563,7 @@ Take Note
 - Avoid inferring performance from appearance alone.
 - Preserve unresolved technical questions.
 
-## 10. Topic Connection Map
+## Topic Connection Map
 
 ```text
 General technology
@@ -642,7 +632,7 @@ Construction
 
 These connections identify technological and scientific relationships, not automatic equivalences between different systems.
 
-## 11. Classifications
+## Classifications
 
 | Existing Directory | State | Cross-link |
 |---|---|---|
@@ -667,7 +657,7 @@ These connections identify technological and scientific relationships, not autom
 8. **670/680 Manufacturing:** Separate general production processes from manufacture of products for specific uses.
 9. **690 Construction:** Preserve building materials, structural methods, and historical construction context.
 
-## 12. Cross-Disciplinary Index
+## Cross-Disciplinary Index
 
 ```text
 000 Knowledge and Information
