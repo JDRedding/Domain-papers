@@ -1,6 +1,11 @@
 CONSTRUCTION CHECKLIST — 1.0 N·m STEPPER-WINDER
 =====================================================================
-620.84 Machine Construction
+621.83	Gears, ratchets, cams	Best primary classification
+621.82	Bearings and shafting	Frame, shaft, bearings
+621.81	Principles of mechanisms	General mechanical design
+621.8	Machine engineering	Suitable parent category
+629.8	Automatic control	Secondary relevance to electronic actuation
+
 ---
 TOOLS REQUIRED
 - Hacksaw, files, Dremel or angle grinder
