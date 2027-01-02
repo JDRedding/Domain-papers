@@ -1,0 +1,61 @@
+# Automotive Electrical and Electronic Systems Overview
+- **DDC:** 629.254 — Automotive Electrical and Electronic Systems
+- **Type:** Technical Overview / Automotive Engineering / Electrical and Electronic Control
+
+## 1. Introduction
+Automotive electrical and electronic systems integrate power sources, wiring, sensors, actuators, electronic control units (ECUs), communication networks, and software to operate, monitor, and regulate vehicle functions. These systems support propulsion, safety, stability, diagnostics, comfort, and infotainment.
+
+## 2. Core System Categories
+| Category | Components | Functions |
+|---|---|---|
+| Powertrain | ECU, ignition, fuel injection, transmission control, exhaust after-treatment, BMS, traction inverter | Propulsion, efficiency, emissions, energy management |
+| Chassis | ABS, TCS, ESC, power steering, tire-pressure monitoring, suspension control | Stability, braking, steering, traction |
+| Safety and Security | Airbags, pretensioners, immobilizers, ADAS | Occupant protection, theft prevention, driver assistance |
+| Infotainment | Audio, navigation, connectivity, displays, voice recognition | Information, communication, entertainment |
+| Body and Comfort | Lighting, HVAC, windows, locks, seats | Comfort, visibility, convenience |
+
+## 3. Components and Types
+- **Battery:** Stores electrical energy; typically low-voltage auxiliary batteries or high-voltage traction packs.
+- **Alternator:** Converts mechanical energy into electrical energy in conventional combustion-engine vehicles.
+- **DC/DC Converter:** Converts one DC voltage level to another, commonly supplying low-voltage systems from a traction battery.
+- **Wiring Harness:** Conductors, connectors, insulation, shielding, and protective routing connecting electrical components.
+- **Fuse/Circuit Breaker:** Protects circuits against excessive current.
+- **Relay/Contactor:** Electrically controlled switching device; contactors commonly switch higher-power circuits.
+- **ECU:** Embedded controller processing sensor inputs and commanding actuators.
+- **Sensor:** Converts a physical quantity into an electrical or digital signal.
+- **Actuator:** Converts an electrical command into physical action.
+- **Communication Bus:** Shared data network connecting electronic modules.
+- **Ground/Return:** Reference potential and intended current-return path.
+
+### Electrical System Types
+| Type | Typical Application |
+|---|---|
+| 12 V DC | Conventional passenger-vehicle auxiliary systems |
+| 24 V DC | Many commercial and heavy-duty vehicles |
+| 48 V DC | Mild-hybrid and higher-power auxiliary systems |
+| High-voltage DC | EV traction batteries and power electronics; architecture-dependent, often hundreds of volts |
+| Three-phase AC | Electric traction motors driven by inverters |
+
+Voltage classifications and operating ranges depend on vehicle architecture and applicable standards.
+
+## 4. System Architecture
+```text
+           ENERGY SOURCES
+      Battery / Alternator / HV Pack
+                  |
+          Power Distribution
+                  |
+        Fuses / Relays / DC-DC
+                  |
+      +-----------+-----------+
+      |           |           |
+    Sensors      ECUs      Actuators
+      |           |           ^
+      +---------->|-----------+
+                  |
+        Communication Network
+        CAN / LIN / Ethernet
+                  |
+          Other Controllers
+                  |
+       Diagnostics / Gateway
