@@ -15,15 +15,6 @@ Its purpose is to preserve engineering knowledge, connect historical and contemp
            621.3 Electrical Engineering & Related Technologies/
             ├── 621.30 General Works & Historical Treatment/
             ├── 621.31 Electric Power Engineering/
-            │   ├── 621.311 Power Generation/
-            │   ├── 621.312 Electric Generators & Power Sources/
-            │   ├── 621.313 Electric Motors & Machines/
-            │   ├── 621.314 Transformers & Power Conversion/
-            │   ├── 621.315 Electrical Conductors & Insulation/
-            │   ├── 621.316 Electrical Control & Switching/
-            │   ├── 621.317 Electrical Measurement/
-            │   ├── 621.318 Applied Magnetism/
-            │   └── 621.319 Electric Power Transmission & Distribution/
             ├── 621.32 Electric Lighting/
             ├── 621.33 Electric Railways & Traction/
             ├── 621.34 Magnets & Electromagnets/
