@@ -308,7 +308,7 @@ G_R^F := G[A]_R^F
 Formally:
 
 $$
-\operatorname{Resolve}(\mathcal{N}_{local},\mathcal{C})
+{Resolve}(\mathcal{N}_{local},\mathcal{C})
 =\mathcal{N}_{canonical}
 $$
 
@@ -358,7 +358,7 @@ This association does not automatically assert that $E$ is true.
 When an expression is evaluated under declared parameters:
 
 $$
-\operatorname{Eval}(E,\theta)=v
+{Eval}(E,\theta)=v
 $$
 
 Where:
@@ -536,13 +536,13 @@ A translation should preserve:
 
 ### 11.2. Semantic Preservation
 
-Let $\operatorname{Sem}$ denote the declared mathematical meaning of an identifier.
+Let ${Sem}$ denote the declared mathematical meaning of an identifier.
 
 A meaning-preserving translation satisfies:
 
 $$
-\operatorname{Sem}'(\mathcal{T}(\mathcal{N}))
-=\operatorname{Sem}(\mathcal{N})
+{Sem}'(\mathcal{T}(\mathcal{N}))
+={Sem}(\mathcal{N})
 $$
 
 This equality is a preservation requirement, not an automatic property of every translation.
@@ -657,7 +657,7 @@ denote the namespace and registry context at version $v$.
 An identifier is interpreted relative to its declared context:
 
 $$
-\operatorname{Resolve}(\mathcal{N},\mathcal{C}_v)
+{Resolve}(\mathcal{N},\mathcal{C}_v)
 $$
 
 ### 14.1. Compatibility Rules
@@ -793,7 +793,7 @@ Where:
 Contextual resolution:
 
 $$
-\operatorname{Resolve}(\mathcal{N}_{local},\mathcal{C})
+{Resolve}(\mathcal{N}_{local},\mathcal{C})
 =\mathcal{N}_{canonical}
 $$
 
@@ -802,8 +802,8 @@ Where $\mathcal{C}$ defines the applicable namespace, artifact binding, and loca
 Semantic preservation under translation:
 
 $$
-\operatorname{Sem}'(\mathcal{T}(\mathcal{N}))
-=\operatorname{Sem}(\mathcal{N})
+{Sem}'(\mathcal{T}(\mathcal{N}))
+={Sem}(\mathcal{N})
 $$
 
 Where $\mathcal{T}$ is a meaning-preserving translation between notation systems.
