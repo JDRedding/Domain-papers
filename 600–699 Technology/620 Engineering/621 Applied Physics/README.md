@@ -15,6 +15,15 @@ Files and subdirectories are grouped by their principal engineering subject. Cro
 ```text
        621 Applied Physics/
         ├── 621.0 General Engineering Works/
+        │   ├── 621.1 Steam Engineering/
+        │   ├── 621.2 Hydraulic Machinery/
+        │   ├── 621.3 Electrical Engineering/
+        │   ├── 621.4 Heat Engineering & Engines/
+        │   ├── 621.5 Pneumatic Machinery & Refrigeration/
+        │   ├── 621.6 Fans, Blowers & Pumps/
+        │   ├── 621.7 Production Engineering/
+        │   ├── 621.8 Machine Engineering/
+        │   └── 621.9 Machine Tools/
         ├── 621.1 Steam Engineering/
         ├── 621.2 Hydraulic Machinery/
         ├── 621.3 Electrical Engineering/
