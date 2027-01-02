@@ -1,4 +1,4 @@
-# Glyphic Mathematical Notation and Conventions
+# Glyphic Mathematical Notation and Conventions [GMN]
 
 **Type:** General mathematical notation standard
 **Status:** Proposed, extensible, nonexclusive convention
