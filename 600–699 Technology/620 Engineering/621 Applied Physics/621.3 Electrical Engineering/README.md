@@ -12,11 +12,7 @@ This directory serves as a classified technical reference and research archive f
 Its purpose is to preserve engineering knowledge, connect historical and contemporary technologies, support reproducible mathematical and experimental analysis, and provide a foundation for further investigation into electrical, electromagnetic, electronic, and computational systems.
 
 ```text
-621.3 Electrical Engineering: Dewey Directory Structure
-600–699 Technology/
-└── 620 Engineering/
-    └── 621 Applied Physics/
-        └── 621.3 Electrical Engineering & Related Technologies/
+           621.3 Electrical Engineering & Related Technologies/
             ├── 621.30 General Works & Historical Treatment/
             ├── 621.31 Electric Power Engineering/
             │   ├── 621.311 Power Generation/
