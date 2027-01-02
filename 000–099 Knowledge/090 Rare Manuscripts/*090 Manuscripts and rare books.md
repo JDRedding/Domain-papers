@@ -6,7 +6,7 @@
 
 Across these forms, **bindings** and **illustration** shape how books look and are used, while **provenance**—the record of origin and ownership—can make a particular copy historically, scholarly, or financially more important than its text alone. Authority has also tried to control what may circulate: **prohibited works**, **forgeries**, and **hoaxes** show how belief, authorship, and credulity collide on the page. Some books go further still, making **format** itself—typography, folds, cuts, paths, and mixed media—part of the meaning.
 
-# Rare Manuscripts, Historical Archives, and Digital Collections
+# Rare Manuscripts, Archives, and Collections
 
 Rare manuscripts and historical archives preserve evidence of intellectual, cultural, political, scientific, and social development. National repositories, regional heritage networks, Presidential Libraries, universities, museums, and specialized collections provide complementary access to these materials.
 
