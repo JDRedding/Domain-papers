@@ -6,6 +6,64 @@
 
 Across these forms, **bindings** and **illustration** shape how books look and are used, while **provenance**—the record of origin and ownership—can make a particular copy historically, scholarly, or financially more important than its text alone. Authority has also tried to control what may circulate: **prohibited works**, **forgeries**, and **hoaxes** show how belief, authorship, and credulity collide on the page. Some books go further still, making **format** itself—typography, folds, cuts, paths, and mixed media—part of the meaning.
 
+# Rare Manuscripts, Historical Archives, and Digital Collections
+
+Rare manuscripts and historical archives preserve evidence of intellectual, cultural, political, scientific, and social development. National repositories, regional heritage networks, Presidential Libraries, universities, museums, and specialized collections provide complementary access to these materials.
+
+A reliable research workflow begins with discovery and cataloging, proceeds through comparison and source criticism, and reserves interpretation for the point at which the artifact's provenance, structure, context, and evidentiary limitations have been established.
+
+This directory is a research starting point, not an exhaustive inventory. Links, holdings, access conditions, and digitization coverage should be checked against the responsible institutions. Rare manuscripts and historical archives preserve primary evidence of cultural, intellectual, scientific, religious, literary, and political development. This directory catalogs major research libraries, digitized manuscript collections, regional U.S. archives, Presidential Libraries, professional organizations, and antiquarian resources, emphasizing free public discovery and digital access.
+
+## Classification
+- **DDC 091:** Manuscripts
+- **DDC 025.17:** Archives and special collections
+- **DDC 027:** General libraries and archives
+- **DDC 069:** Museums
+- **DDC 973:** United States history
+- **DDC 900:** History and geography
+
+## Types and Definitions
+| Type | Definition |
+|---|---|
+| Manuscript | Handwritten, typed, or otherwise unpublished textual artifact. |
+| Rare Book | Printed work valued for scarcity, historical importance, provenance, or distinctive characteristics. |
+| Incunabulum | Book printed before 1501. |
+| Illuminated Manuscript | Manuscript containing decorative illustrations, initials, or ornamentation. |
+| Archival Record | Document created or received during personal, institutional, or governmental activity. |
+| Primary Source | Evidence originating from the period, event, or activity under investigation. |
+| Finding Aid | Structured description of archival holdings and their organization. |
+| Catalog Record | Metadata identifying and describing a collection or item. |
+| Digital Surrogate | Digital representation of a physical artifact. |
+| Transcription | Written reproduction of textual content from an original source. |
+| Provenance | Documented origin, custody, ownership, and transmission history. |
+| IIIF | International Image Interoperability Framework for presenting and exchanging digital images. |
+| Open Access | Public availability without a subscription or access fee, subject to applicable restrictions. |
+
+## Core Research Variables
+| Symbol | Definition |
+|---|---|
+| A | Original artifact |
+| R | Repository or holding institution |
+| C | Collection |
+| I | Item or catalog identifier |
+| M | Descriptive metadata |
+| P | Provenance record |
+| D | Digital surrogate |
+| T | Transcription |
+| V | Textual variant |
+| H | Historical context |
+| L | License or reuse conditions |
+| Q | Research evaluation criteria |
+
+**Fundamental distinctions:**
+- Artifact != catalog description.
+- Digital surrogate != physical original.
+- Transcription != original inscription.
+- Provenance claim != authenticated provenance.
+- Free discovery != free reproduction.
+- Catalog availability != digitized availability.
+- Formal authenticity != historical accuracy of textual claims.
+
 ## Manuscripts
 
 Manuscripts are documents written by hand rather than printed. Before printing became widespread, they were the primary means of recording texts. They include religious writings, literary works, legal documents, scientific treatises, maps, and letters.
