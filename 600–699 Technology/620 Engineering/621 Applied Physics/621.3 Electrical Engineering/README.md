@@ -13,6 +13,12 @@ Its purpose is to preserve engineering knowledge, connect historical and contemp
 
 ```text
            621.3 Electrical Engineering & Related Technologies/
+            ├── 621.30 General Electrical Engineering/
+            │   ├── Electrical Fundamentals/
+            │   ├── Electrical Symbols & Drawings/
+            │   ├── Electrical Tools & Assembly/
+            │   ├── Circuit Protection & Safety/
+            │   └── Relational Electrical Analysis/
             ├── 621.30 General Works & Historical Treatment/
             ├── 621.31 Electric Power Engineering/
             ├── 621.32 Electric Lighting/
