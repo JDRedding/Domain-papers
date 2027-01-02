@@ -11,6 +11,42 @@ This directory serves as a classified technical reference and research archive f
 
 Its purpose is to preserve engineering knowledge, connect historical and contemporary technologies, support reproducible mathematical and experimental analysis, and provide a foundation for further investigation into electrical, electromagnetic, electronic, and computational systems.
 
+```text
+621.3 Electrical Engineering: Dewey Directory Structure
+600–699 Technology/
+└── 620 Engineering/
+    └── 621 Applied Physics/
+        └── 621.3 Electrical Engineering & Related Technologies/
+            ├── 621.30 General Works & Historical Treatment/
+            ├── 621.31 Electric Power Engineering/
+            │   ├── 621.311 Power Generation/
+            │   ├── 621.312 Electric Generators & Power Sources/
+            │   ├── 621.313 Electric Motors & Machines/
+            │   ├── 621.314 Transformers & Power Conversion/
+            │   ├── 621.315 Electrical Conductors & Insulation/
+            │   ├── 621.316 Electrical Control & Switching/
+            │   ├── 621.317 Electrical Measurement/
+            │   ├── 621.318 Applied Magnetism/
+            │   └── 621.319 Electric Power Transmission & Distribution/
+            ├── 621.32 Electric Lighting/
+            ├── 621.33 Electric Railways & Traction/
+            ├── 621.34 Magnets & Electromagnets/
+            ├── 621.35 Batteries & Superconductivity/
+            ├── 621.36 Optical Engineering/
+            ├── 621.37 Electrical Measurement Instruments/
+            ├── 621.38 Electronics & Communications Engineering/
+            │   ├── 621.381 Electronics/
+            │   │   └── 621.3815 Electronic Circuits/
+            │   ├── 621.382 Communications Engineering/
+            │   ├── 621.383 Specific Communications Systems/
+            │   ├── 621.384 Radio & Radar/
+            │   ├── 621.385 Telephony/
+            │   ├── 621.386 Telephone Terminal Equipment/
+            │   ├── 621.387 Telephone Transmission Equipment/
+            │   ├── 621.388 Television/
+            │   └── 621.389 Other Communications Systems/
+            └── 621.39 Computer Engineering/
+```
 
 ## Related Domains
 
