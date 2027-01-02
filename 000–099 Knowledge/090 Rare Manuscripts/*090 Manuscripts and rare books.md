@@ -157,3 +157,65 @@ Unusual format does not replace literature; it extends it. It can immerse, add m
 Manuscripts, block books, incunabula, later rare printed books, fine bindings, illustrated editions, experimental formats, and well-provenanced copies are fragile cultural-heritage artifacts. Sound preservation depends on stable temperature and humidity, careful handling (often with clean hands or gloves), protection from direct sunlight, and archival storage. Pop-ups, die-cuts, and mixed-media books are especially vulnerable to tears and lost parts. Libraries and archives typically house rare material in special collections or rare-book rooms that balance security with scholarly access. Conservation or rebinding is sometimes necessary, but it should preserve historical integrity rather than erase it—including marks of ownership, banned stamps, or experimental structures that are part of the object’s meaning.
 
 Together these objects document the history of writing, carving, printing, binding, illustration, collecting, censorship, deceit, and bookmaking. They reveal the intellectual, aesthetic, and social contexts of their time and remain indispensable resources for historians, researchers, artists, and collectors. Printing changed who could read and what could circulate. Bindings and pictures show how books were made to be held and shown. Provenance shows who cared for them afterward. Bans, forgeries, and hoaxes show who feared or faked them. Experimental formats show that the book is still being reinvented. From the handwritten page to the cradle of print and the decorated, illustrated, documented, and structurally inventive volume, they remain among the most influential artifacts of human learning and craft.
+
+## Historical and Manuscript Research Methodology
+
+### Artifact-First Workflow
+1. **Discover:** Locate repositories, collections, catalog records, and finding aids.
+2. **Catalog:** Record identifiers, titles, dates, materials, languages, and custodians.
+3. **Examine:** Identify physical structure, scripts, annotations, and textual content.
+4. **Compare:** Cross-reference related manuscripts, editions, translations, and records.
+5. **Evaluate:** Assess provenance, dating, authenticity, and evidentiary limitations.
+6. **Interpret:** Reconstruct historical context, relationships, and development.
+7. **Preserve:** Maintain source references, images, metadata, and research notes.
+
+### Core Evaluation Criteria
+| Criterion | Research Question |
+|---|---|
+| Provenance | Where did the artifact originate, and how was it transmitted? |
+| Chronology | When was it produced, copied, modified, or acquired? |
+| Material | What physical materials and techniques were used? |
+| Paleography | What does the handwriting reveal about script and period? |
+| Codicology | How was the manuscript constructed and organized? |
+| Textual History | How does the text compare with other surviving witnesses? |
+| Authenticity | What independent evidence supports attribution? |
+| Context | What historical conditions shaped its production and use? |
+| Preservation | What physical or digital transformations occurred? |
+| Accessibility | What portions are cataloged, digitized, transcribed, or restricted? |
+
+## Digital Access and Reuse
+- Public discovery does not guarantee complete digitization.
+- Free viewing does not imply unrestricted redistribution.
+- Copyright, privacy, cultural heritage, and institutional policies may apply.
+- Original manuscripts and digital surrogates must remain distinguishable.
+- Metadata should preserve provenance and repository identifiers.
+- Transcriptions should identify uncertain readings, omissions, and editorial interventions.
+- IIIF availability does not automatically establish reuse permission.
+- Physical research access may require registration, appointments, or separate fees.
+
+## Recommended Citation Metadata
+| Field | Description |
+|---|---|
+| Repository | Holding institution |
+| Collection | Archival collection or manuscript group |
+| Identifier | Shelfmark, accession number, or catalog ID |
+| Title | Supplied or established artifact title |
+| Creator | Author, scribe, compiler, or issuing institution |
+| Date | Production date or estimated date range |
+| Material | Physical medium and format |
+| Language | Language and script |
+| Provenance | Documented ownership and custody |
+| URL | Persistent catalog or digital-object link |
+| Access Date | Date digital resource was consulted |
+| Rights | Copyright, license, and reproduction restrictions |
+
+## Research Fundamentals
+Historical research should preserve the distinction between evidence, representation, and interpretation.
+
+- A manuscript is an artifact, not a self-validating historical claim.
+- A catalog description is a scholarly representation, not the original object.
+- Independent corroboration strengthens provisional historical conclusions.
+- Textual variants and contradictions are research evidence, not merely errors.
+- Provenance and material examination should precede interpretive argument.
+- Digitization improves accessibility but cannot replace all physical examination.
+- Historical interpretations remain constrained by surviving evidence and its limitations.
