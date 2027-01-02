@@ -12,6 +12,31 @@ Documents may include historical engineering references, patent reconstructions,
 
 Files and subdirectories are grouped by their principal engineering subject. Cross-disciplinary material may reference related classifications without duplicating the original document.
 
+```text
+       621 Applied Physics/
+        ├── 621.0 General Engineering Works/
+        ├── 621.1 Steam Engineering/
+        ├── 621.2 Hydraulic Machinery/
+        ├── 621.3 Electrical Engineering/
+        ├── 621.4 Heat Engineering & Engines/
+        │   ├── 621.42 Stirling Engines/
+        │   ├── 621.43 Internal Combustion Engines/
+        │   ├── 621.46 Electric Motors/
+        │   ├── 621.47 Solar Energy Engineering/
+        │   └── 621.48 Nuclear Engineering/
+        ├── 621.5 Pneumatic Machinery & Refrigeration/
+        │   └── 621.56 Refrigeration/
+        ├── 621.6 Fans, Blowers & Pumps/
+        │   └── 621.67 Pumps/
+        ├── 621.7 Production Engineering/
+        │   └── 621.791 Welding/
+        ├── 621.8 Machine Engineering & Elements/
+        │   ├── 621.87 Hoisting & Lifting Equipment/
+        │   └── 621.88 Fasteners/
+        └── 621.9 Machine Tools & Machining/
+            └── 621.93 Cutting & Sawing Tools/
+```
+
 ## Index Highlights
 
 - **621.0 Mechanical Engineering:** Mechanical systems, tolerances, design principles, and engineering methods.
