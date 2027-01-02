@@ -8,3 +8,27 @@
              ├── 621.317 Electrical Measurement/
              ├── 621.318 Applied Magnetism/
              └── 621.319 Electric Power Transmission & Distribution/
+
+            621.31 Electric Power Engineering/
+             ├── Alternating Current & Three-Phase Power/
+             ├── Power Generation Plants/
+             ├── 621.312 Electric Power Sources/
+             │   ├── Batteries & Electrochemical Systems/
+             │   ├── Generators & Energy Conversion/
+             │   └── Relational Energy Conversion Analysis/
+             ├── 621.313 Electrical Machines/
+             │   ├── Motors & Generators/
+             │   ├── Transformers/
+             │   ├── Electrostatic Machines/
+             │   ├── Historical Electrical Machines/
+             │   └── Relational Electromechanical Analysis/
+             ├── 621.319 Electrical Conductors & Distribution/
+             │   ├── Conductors & Resistivity/
+             │   ├── Underground Cables & Insulation/
+             │   ├── Power Distribution/
+             │   └── 621.3192 Transmission Lines/
+             │       ├── Three-Phase Line Geometry/
+             │       └── Relational Transmission Analysis/
+             └── Experimental Field & Propulsion Systems/
+                 ├── Electromagnetic Propulsion/
+                 └── Magnetohydrodynamic Systems/
