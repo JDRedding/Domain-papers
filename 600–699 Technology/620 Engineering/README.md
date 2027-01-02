@@ -2,6 +2,28 @@
 
 Engineering applies mathematics, physical principles, materials, and technical methods to the design, construction, operation, analysis, and maintenance of systems. This directory collects engineering papers, historical technologies, patent reconstructions, formulas, technical references, diagrams, and practical documentation.
 
+```text
+600–699 Technology/
+└── 620 Engineering/
+    ├── 620.0 General Engineering/
+    ├── 620.1 Engineering Mechanics & Materials/
+    ├── 620.2 Engineering Design & Analysis/
+    ├── 620.3 Mechanical Vibrations/
+    ├── 620.4 Human Factors & Ergonomics/
+    ├── 620.5 Nanotechnology/
+    ├── 620.8 Engineering for Specific Groups/
+    ├── 620.9 Engineering History & Biography/
+    ├── 621 Applied Physics/
+    ├── 622 Mining & Related Operations/
+    ├── 623 Military & Nautical Engineering/
+    ├── 624 Civil Engineering/
+    ├── 625 Railroad & Road Engineering/
+    ├── 626 Unassigned/
+    ├── 627 Hydraulic Engineering/
+    ├── 628 Environmental & Sanitary Engineering/
+    └── 629 Other Branches of Engineering/
+```
+
 Classification numbers provide subject-based navigation. Documents may remain at the 620 level when their subject spans multiple engineering disciplines. More specialized material is grouped into the appropriate subdirectory.
 
 ## Research Method
