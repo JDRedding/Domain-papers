@@ -4,6 +4,85 @@
 **Status:** Proposed, extensible, nonexclusive convention
 **Scope:** Mathematics, mathematical archaeology, historical analysis, scientific modeling, relational analysis, and comparative research
 
+Canonical notation:
+
+$$
+\boxed{\mathcal{G}[\mathcal{A}]_{\mathcal{R}}^{\mathcal{F}}}
+$$
+
+ASCII-stable form:
+
+```text
+Glyph[Artifact]_Relationship^Field
+```
+
+Reading order:
+
+```text
+Glyph -> Artifact -> Field -> Relationship
+```
+
+Formal classification:
+
+$$
+\mathcal{N}\leftrightarrow(\mathcal{G},\mathcal{A},\mathcal{F},\mathcal{R})
+$$
+
+Where:
+
+- $\mathcal{N}$ = Complete classification identifier.
+- $\mathcal{G}$ = Mathematical family glyph.
+- $\mathcal{A}$ = Artifact or construct identifier.
+- $\mathcal{F}$ = Mathematical field.
+- $\mathcal{R}$ = Mathematical relationship.
+
+Associated records:
+
+$$
+\mathcal{E}(\mathcal{N}),\qquad
+\mathcal{S}(\mathcal{N}),\qquad
+\mathcal{I}(\mathcal{N})
+$$
+
+Where:
+
+- $\mathcal{E}$ = Mathematical expression records.
+- $\mathcal{S}$ = Source and provenance records.
+- $\mathcal{I}$ = Interpretation and hypothesis records.
+
+Contextual resolution:
+
+$$
+{Resolve}(\mathcal{N}_{local},\mathcal{C})
+=\mathcal{N}_{canonical}
+$$
+
+Where $\mathcal{C}$ defines the applicable namespace, artifact binding, and local aliases.
+
+Semantic preservation under translation:
+
+$$
+{Sem}'(\mathcal{T}(\mathcal{N}))
+={Sem}(\mathcal{N})
+$$
+
+Where $\mathcal{T}$ is a meaning-preserving translation between notation systems.
+
+### Core Commitments
+
+1. Explicit mathematical definitions.
+2. Stable canonical identifiers.
+3. Namespace-controlled meaning.
+4. Independent mathematical and historical records.
+5. Scoped local abbreviations.
+6. Symbolic and semantic collision management.
+7. Registry-based reconstructibility.
+8. Semantic preservation across translations.
+9. Extensibility and version compatibility.
+10. Voluntary adoption and interoperability.
+
+GMN is a general-purpose symbolic classification convention for mathematical relationships, artifacts, and constructs. It provides compact, reconstructible identifiers while preserving the independence of mathematical content, source evidence, symbolic representation, and interpretation. The convention does not privilege any particular mathematical theory.
+
 ## 1. Purpose
 
 Glyphic Mathematical Notation (GMN) defines a reusable symbolic classification system for identifying mathematical families, artifacts, constructs, fields, and relationships.
@@ -741,86 +820,3 @@ Researchers may:
 The mathematical content remains independent of whether GMN is adopted.
 
 No exclusive symbolic ownership or universal standardization is asserted.
-
-## 18. Summary
-
-Canonical notation:
-
-$$
-\boxed{\mathcal{G}[\mathcal{A}]_{\mathcal{R}}^{\mathcal{F}}}
-$$
-
-ASCII-stable form:
-
-```text
-Glyph[Artifact]_Relationship^Field
-```
-
-Reading order:
-
-```text
-Glyph -> Artifact -> Field -> Relationship
-```
-
-Formal classification:
-
-$$
-\mathcal{N}\leftrightarrow(\mathcal{G},\mathcal{A},\mathcal{F},\mathcal{R})
-$$
-
-Where:
-
-- $\mathcal{N}$ = Complete classification identifier.
-- $\mathcal{G}$ = Mathematical family glyph.
-- $\mathcal{A}$ = Artifact or construct identifier.
-- $\mathcal{F}$ = Mathematical field.
-- $\mathcal{R}$ = Mathematical relationship.
-
-Associated records:
-
-$$
-\mathcal{E}(\mathcal{N}),\qquad
-\mathcal{S}(\mathcal{N}),\qquad
-\mathcal{I}(\mathcal{N})
-$$
-
-Where:
-
-- $\mathcal{E}$ = Mathematical expression records.
-- $\mathcal{S}$ = Source and provenance records.
-- $\mathcal{I}$ = Interpretation and hypothesis records.
-
-Contextual resolution:
-
-$$
-{Resolve}(\mathcal{N}_{local},\mathcal{C})
-=\mathcal{N}_{canonical}
-$$
-
-Where $\mathcal{C}$ defines the applicable namespace, artifact binding, and local aliases.
-
-Semantic preservation under translation:
-
-$$
-{Sem}'(\mathcal{T}(\mathcal{N}))
-={Sem}(\mathcal{N})
-$$
-
-Where $\mathcal{T}$ is a meaning-preserving translation between notation systems.
-
-### Core Commitments
-
-1. Explicit mathematical definitions.
-2. Stable canonical identifiers.
-3. Namespace-controlled meaning.
-4. Independent mathematical and historical records.
-5. Scoped local abbreviations.
-6. Symbolic and semantic collision management.
-7. Registry-based reconstructibility.
-8. Semantic preservation across translations.
-9. Extensibility and version compatibility.
-10. Voluntary adoption and interoperability.
-
-GMN is a general-purpose symbolic classification convention for mathematical relationships, artifacts, and constructs. It provides compact, reconstructible identifiers while preserving the independence of mathematical content, source evidence, symbolic representation, and interpretation.
-
-The convention does not privilege any particular mathematical theory.
